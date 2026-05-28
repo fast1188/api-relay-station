@@ -1,0 +1,35 @@
+﻿# 服务器采购方案 — SkillAI API中转站
+# 日期: 2026-05-28
+
+======================================================================
+推荐方案：阿里云轻量应用服务器
+======================================================================
+
+配置: 2核2G | 50GB SSD | 3Mbps带宽 | 500GB月流量
+价格: ¥188/年（新用户）
+系统: Ubuntu 22.04 或 CentOS 7.9
+购买: https://www.aliyun.com/product/swas
+
+为什么选这个:
+- 够用：日活<500人，2核2G跑FastAPI+SQLite完全够
+- 够便宜：¥188/年，月均¥15.6，日均¥0.52
+- 够简单：轻量服务器自带应用镜像，一条命令部署
+- 够稳：阿里云国内机房延迟低，用户体感好
+
+备选方案（如果需要更高配置）:
+- 2核4G ¥288/年 → 日活<1000人
+- 4核8G ¥588/年 → 日活>1000人，需要开Redis缓存
+
+部署命令（购买后执行）:
+1. ssh登录
+2. git clone https://github.com/fast1188/api-relay-station.git
+3. cd api-relay-station && pip install -r requirements.txt
+4. python -m uvicorn app.main:app --host 0.0.0.0 --port 80
+5. 配置Nginx反向代理 + SSL证书(Let's Encrypt)
+6. 域名api.skillai.top A记录指向服务器IP
+
+域名DNS:
+- skillai.top → Vercel（网站）
+- api.skillai.top → 阿里云服务器（API服务）
+
+======================================================================
