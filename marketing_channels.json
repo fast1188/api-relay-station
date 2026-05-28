@@ -1,0 +1,82 @@
+{
+  "summary": "根据 TOP 10 竞品调研，引流渠道效果排序如下",
+  "channels": [
+    {
+      "rank": 1,
+      "channel": "闲鱼/淘宝上架",
+      "cost": "免费",
+      "effort": "低",
+      "conversion_rate": "15-25%",
+      "time_to_first_user": "1-3天",
+      "monthly_estimated_users": "20-50",
+      "suitable_for": "你最适合（已有200+好评）",
+      "tips": "标题用 'API中转 包月不限量 ¥1体验' 避开审核"
+    },
+    {
+      "rank": 2,
+      "channel": "QQ群/微信群运营",
+      "cost": "免费",
+      "effort": "中",
+      "conversion_rate": "20-30%",
+      "time_to_first_user": "3-7天",
+      "monthly_estimated_users": "30-80",
+      "suitable_for": "所有阶段",
+      "tips": "老拉新送7天试用，群内每天发AI资讯维持活跃"
+    },
+    {
+      "rank": 3,
+      "channel": "GitHub 开源项目",
+      "cost": "免费",
+      "effort": "高",
+      "conversion_rate": "5-10%",
+      "time_to_first_user": "7-30天",
+      "monthly_estimated_users": "50-200（长期）",
+      "suitable_for": "有技术输出能力",
+      "tips": "开源一个工具，README放推广链接，ChatAnywhere 靠8k Star起家"
+    },
+    {
+      "rank": 4,
+      "channel": "知乎技术文章",
+      "cost": "免费",
+      "effort": "中",
+      "conversion_rate": "8-15%",
+      "time_to_first_user": "3-14天",
+      "monthly_estimated_users": "10-30",
+      "suitable_for": "有写作能力",
+      "tips": "关键词: ChatGPT API中转、国内使用OpenAI、API代理推荐"
+    },
+    {
+      "rank": 5,
+      "channel": "B站/抖音短视频",
+      "cost": "免费",
+      "effort": "高",
+      "conversion_rate": "10-20%",
+      "time_to_first_user": "7-30天",
+      "monthly_estimated_users": "20-100",
+      "suitable_for": "有视频制作能力",
+      "tips": "做AI工具推荐类视频，评论区引导私信"
+    },
+    {
+      "rank": 6,
+      "channel": "Telegram 频道",
+      "cost": "免费",
+      "effort": "低",
+      "conversion_rate": "5-12%",
+      "time_to_first_user": "7-14天",
+      "monthly_estimated_users": "10-30",
+      "suitable_for": "有海外用户群",
+      "tips": "发AI资讯+推广链接，适合搭配群组运营"
+    },
+    {
+      "rank": 7,
+      "channel": "百度竞价（付费）",
+      "cost": "¥5-20/点击",
+      "effort": "低（花钱）",
+      "conversion_rate": "3-8%",
+      "time_to_first_user": "即时",
+      "monthly_estimated_users": "30-100（烧钱）",
+      "suitable_for": "用户量500+后考虑",
+      "tips": "前期不建议，ROI不一定正"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "api2d.com": {
+    "name": "api2d.com",
+    "url": "https://api2d.com/pricing",
+    "title": "API2D",
+    "timestamp": "2026-05-28T02:03:06.741Z",
+    "pricing_texts": [
+      "3.5元"
+    ],
+    "model_list": [
+      "claude",
+      "gpt-4"
+    ],
+    "visible_text_snapshot": "我们做什么\n可用应用\n计费\n开通\nFAQ\nAPI文档\n登录 · 注册\n像用电一样用API\n注册、充值、填Key即用\n流式、快速、全兼容|\n一分钟开通\n新手教学视频\nAPI2D做什么\n为用户提供无需关心技术、「填Key即用」的省心体验；为开发者提供参数兼容的全球精选API，及云端增强\nAI API\n内容安全\nChat API\nImage API\n检索增强\n工具支持\nAPI2D API\nAPI2D Key / Forward Key\nOpenAI\nStableDiffusion\n腾讯云\nClaude\n向量数据库\nTools\nApi2D\n大量SDK/AI应用\n😃 用户\nReact Flow\n可用应用\n支持填写API URL的GPT3.5/4应用基本都可以使用 API2D 的 API，以下是其中很小一部分\n聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署\n聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便\n聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad\n聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载\n代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码\n翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文\n工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点\n工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4\n计费说明\n无需昂贵的月费，API2D按实际使用的Token数量收费，聊天接口价格约为OpenAI的1.5倍（3.5元充值档位除外）。\n✲ 每次调用最低消耗1P，命中缓存免费。重复率高的聊天场景，甚至比OpenAI官方接口更省钱\n虽然Token和字符数并非一一对应，但你可以通过Token计算器来估算费用\n✲ 很多聊天工具为了让GPT了解上下文，会发送聊天记录从而导致费用增加。建议换话题时新建对话或者清空历史。\n一分钟开通\n简单三步 —— 注册、充值、复制Key\n1\n2\n3\n立刻注册\nFAQ\n哪些软件、网站和SDK可以使用API2D？\n\n所有使用OpenAI接口，又支持设置自定义API域名/地址的软件、网站和SDK都可以使用API2D。您可以在登录后左侧菜单的「兼容应用」页面找到数十种应用的使用教程。\n\nAPI2D 如何收费？\nAPI2D 支持哪些模型和接口？\nAPI2D 是否支持哪些充值方式？\n为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？\n我可以代理销售你们的API吗？\n为什么 GPT-4 不知道自己是 GPT-4？\n点数有效期过期后会如何消失吗？\n支付成功但点数没有更新怎么办？\n为什么多次请求返回的内容是一样的？\nAPI2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？\n小狐狸平台报错【key 已用尽，请等待平台处理】\nlangchain 设置\nAPI2D.com © 版权所有\nAPI文档\n·\n联系我们"
+  },
+  "zzztoken.cn": {
+    "name": "zzztoken.cn",
+    "url": "https://zzztoken.cn/",
+    "title": "New API",
+    "timestamp": "2026-05-28T02:03:11.649Z",
+    "pricing_texts": [
+      "0.020 元",
+      "0.0001 元",
+      "0.00001元"
+    ],
+    "model_list": [],
+    "visible_text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n统一的\n大模型接口网关\n\n更好的价格，更好的稳定性，只需要将模型基址替换为：\n\n/v1/chat/completions\n/v1/responses\n/v1/responses/compact\n/v1/messages\n/v1beta/models\n/v1/embeddings\n/v1/rerank\n/v1/images/generations\n/v1/images/edits\n/v1/images/variations\n/v1/audio/speech\n/v1/audio/transcriptions\n/v1/audio/translations\n/v1/chat/completions\n/v1/responses\n/v1/responses/compact\n/v1/messages\n/v1beta/models\n/v1/embeddings\n/v1/rerank\n/v1/images/generations\n/v1/images/edits\n/v1/images/variations\n/v1/audio/speech\n/v1/audio/transcriptions\n/v1/audio/translations\n获取密钥\n文档\n支持众多的大模型供应商\n30+\n© 2026 New API. 版权所有\n设计与开发由 New API\n系统公告\n通知\n系统公告\n\n🎉 重大喜讯！雷总送福利啦：MiMo-V2.5-Pro 限时“白菜价” 🎉\n\n尊敬的用户：\n\n感谢您对 zzztoken 平台的长期支持！\n\n雷总豪气放送，平台决定于 2026年5月17日 00:00 起，限时开启史无前例的超低价狂欢，截止至 2026年6月26日 23:59，价格直接“脚踝斩”！\n\n🚀 MiMo-V2.5-Pro 由 xiaomi-token-plan-sgp 提供的高性能 AI 模型 支持 OpenAI 兼容接口：POST /v1/chat/completions\n\n原价 0.020 元/次 限时惊爆价：仅需 0.0001 元/次 👉 相当于免费！ 直降 99.5%！雷总真的在请客！\n\n✨ MiMo-V2.5（标准版） 同步限时特惠，同样仅需0.00001元/次\n\n⏰ 活动时间：2026.05.17 00:00 —— 2026.07.1 23:59 雷总说了：错过等一年，赶紧冲！\n\n立即体验 MiMo-V2.5-Pro，聪明又省钱，几乎不要钱 🚀\n\n今日关闭\n关闭公告"
+  },
+  "aihubmix.com": {
+    "name": "aihubmix.com",
+    "url": "https://aihubmix.com/pricing",
+    "title": "AIHubMix",
+    "timestamp": "2026-05-28T02:03:25.302Z",
+    "pricing_texts": [
+      "$0.009",
+      "$0.007",
+      "$0.005",
+      "$0.003"
+    ],
+    "model_list": [
+      "qwen3",
+      "gpt-5.5",
+      "gpt-chat",
+      "deepseek-v4-flash",
+      "deepseek-v4-pro",
+      "deepseek-v4-flash-think",
+      "gpt-image",
+      "claude-opus-4-7-think",
+      "claude-opus-4-7",
+      "glm-5",
+      "glm-5v-turbo",
+      "glm-ocr",
+      "gpt-5.4",
+      "glm-5-turbo",
+      "claude",
+      "glm",
+      "gpt-5.3",
+      "qwen3-coder-next",
+      "claude-sonnet-4-6",
+      "claude-sonnet-4-6-think",
+      "gpt-4o",
+      "claude-opus-4-6",
+      "claude-opus-4-6-think",
+      "qwen3-max-2026-01-23",
+      "glm-4",
+      "gpt-5.2",
+      "deepseek-v3",
+      "deepseek-math-v2",
+      "claude-opus-4-5-20251101",
+      "gpt-5.1",
+      "qwen3-max-preview",
+      "qwen3-max-thinking",
+      "deepseek-ai",
+      "deepseek-ocr",
+      "qwen",
+      "qwen3-vl-30b-a3b-instruct",
+      "claude-haiku-4-5",
+      "qwen3-vl-30b-a3b-thinking",
+      "claude-sonnet-4-5-20250929",
+      "gpt-5",
+      "qwen3-max",
+      "qwen3-vl-plus",
+      "qwen3-vl-235b-a22b-thinking",
+      "qwen3-vl-235b-a22b-instruct",
+      "qwen-image-edit",
+      "deepseek-chat",
+      "claude-opus-4-1-20250805",
+      "gpt-oss",
+      "qwen-flash",
+      "qwen3-coder-flash",
+      "qwen3-coder-480b-a35b-instruct",
+      "qwen3-235b-a22b-instruct-2507",
+      "deepseek-r1",
+      "deepseek-r1-0528",
+      "claude-sonnet-4-20250514",
+      "claude-opus-4-20250514",
+      "gpt-4.1",
+      "deepseek-prover-v2-671b",
+      "glm-z1-32b-0414",
+      "glm-4-32b-0414",
+      "glm-z1-9b-0414",
+      "glm-4-9b-0414",
+      "deepseek-v3-0324"
+    ],
+    "visible_text_snapshot": "AIHubMix\nModels\nPlayground\nAppStore\nDocs\nSkills Registry\nEnglish\nSign in\nSign Up\npage not exist\nThe page you are looking for does not exist or has been deleted. Please return to the homepage or contact the administrator.\nback to home\nAIHubMix\n\n© 2023 - 2026 AIHubMix, LLC\n\nProduct\nModels\nPricing\nSkills\nCompany\nData Privacy\nPrivacy\nTerms of Service\nSupport\nDeveloper\nDocumentation\nAPI Reference\nStatus\nConnect\nX\nGitHub\nBusiness\nNotice\n\nMay 21:model added: qwen3.7-max\n\nMay 20:model added: gemini-3.5-flash\n\nMay 18:model added: gpt-5.5-pro\n\nMay 10:model added: ernie-5.1,ernie-5.0,mimo-v2-omni-free,xiaomi-mimo-v2-pro-free,xiaomi-mimo-v2.5-free,xiaomi-mimo-v2.5-pro-free\n\nMay 8:model added: gemini-3.1-flash-lite,doubao-seed-2-0-lite-260428,doubao-seed-2-0-mini-260428\n\nMay 7:model added: gpt-chat-latest\n\nMay 1:model added: grok-4.3.grok-4.3\n\nApril 25: model added:happyhorse-1.0-t2v,happyhorse-1.0-i2v,happyhorse-1.0-r2v,happyhorse-1.0-video-edit\n\nApril 25: model added:gpt-5.5\n\nApril 24: model added:deepseek-v4-flash,deepseek-v4-pro,deepseek-v4-flash-think\n\nApril 23: model added:xiaomi-mimo-v2.5-pro,xiaomi-mimo-v2.5\n\nApril 22: model added:gpt-image-2,cohere-rerank-v4.0-pro,cohere-rerank-v4.0-fast\n\nApril 21: model added:qwen3.6-max-preview\n\nApril 20: model added:kimi-k2.6,qwen3.6-flash,qwen3.6-35b-a3b\n\nApril 16:model added: claude-opus-4-7-think,claude-opus-4-7\n\nApril 8: model added:glm-5.1\n\nApril 4: model added:wan2.7-t2v,wan2.7-i2v,wan2.7-r2v,wan2.7-videoedit\n\nApril 2: model added:glm-5v-turbo,qwen3.6-plus,doubao-seedance-2-0-fast-260128,doubao-seedance-2-0-fast-260128\n\nApril 1: model added:glm-ocr.\n\nMarch 22: Added a new open-source tool: wechat-agent-sdk, which makes it simple to connect any AI to WeChat. GitHub: https://github.com/AIhubmix/wechat-agent-sdk.\n\nMarch 22: model added:：minimax-m2.7\n\nMarch 19: model added:mimo-v2-pro,mimo-v2-omni\n\nMarch 18: model added: GPT-5.4 mini,GPT-5.4 nano\n\nMarch 16: model added:glm-5-turbo\n\n﻿March 15:AIHubmix has added edge-node request routing that automatically assigns the server location nearest to you. This feature is now available for preview at api.aihubmix.com. If your API requests usually feel slow or occasionally time out, try changing the base URL to api.aihubmix.com.\n\nMarch 12: model added:nvidia-nemotron-3-super-120b-a12b\n\nMarch 10: Added a unified Responses interface, which can be used to call models such as GPT, Claude, Gemini, GLM, etc.﻿\n\nMarch 7:Temporarily take the OpenAI Pro series off sale; it will be restored next week.\n\nMarch 1: model added:gemini-3.1-flash-lite-preview\n\nMarch 2: The Status page is now live at https://status.aihubmix.com/, offering real-time system monitoring and access to historical incident records. Subscribe to receive automatic incident notifications and live updates.\n\nMarch 1: Google will discontinue Gemini 3 Pro Preview on March 9. At 11:00 PM (UTC−8) on March 8, traffic will be automatically rerouted to Gemini 3.1 Pro Preview.\n\nMarch 1: model added:doubao-seedream-5.0-lite\n\nFebruary 25: model added:gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview-free\n\nFebruary 25: model added:gpt-5.3-codex,qwen3.5-flash,qwen3.5-122b-a10b,qwen3.5-27b,qwen3.5-35b-a3b\n\nFebruary 21: model added:qwen3-coder-next\n\nFebruary 20: model added:jina-embeddings-v5-text-nano,jina-embeddings-v5-text-small,gemini-3.1-pro-preview-customtools\n\nFebruary 19: model added:gemini-3.1-pro-preview\n\nFebruary 18: model added:claude-sonnet-4-6,claude-sonnet-4-6-think\n\nFebruary 16: model added:qwen3.5-plus,qwen3.5-397b-a17b\n\nFebruary 14: model added:doubao-seed-2-0-pro,doubao-seed-2-0-code-preview,doubao-seed-2-0-lite,doubao-seed-2-0-mini\n\nFebruary 8: Model deprecation notice — OpenAI will retire chatgpt-4o-latest on Feb 17, 2026. Requests will be automatically routed to gpt-4o-2024-11-20 after the shutdown\n\nFebruary 6: model added:claude-opus-4-6,claude-opus-4-6-think\n\nFebruary 2: model added: step-3.5-flash, step-3.5-flash-free\n\nJanuary 27:model added:kimi-k2.5,qwen3-max-2026-01-23\n\nJanuary 19:model added:glm-4.7-flash-free\n\nJanuary 13:model added:gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts\n\nDecember 23:model added:mimo-v2-flash,cc-glm-4.7,coding-glm-4.7,coding-glm-4.7-free,crush-glm-4.7-free,minimax-m2.1,coding-minimax-m2.1,coding-minimax-m2.1-free\n\nDecember 18: model added:mimo-v2-flash-free,doubao-seed-1-8\n\nDecember 17: model added:gpt-image-1.5,gemini-3-flash-preview\n\nDecember 15: New Feature: Google API Supports Files API\n\nDecember 12: model added:gpt-5.2,gpt-5.2-pro,gpt-5.2-chat-latest\n\nDecember 9: model added: deepseek-v3.2-fast,glm-4.6v\n\nDecember 2: model added: mistral-large-3,deepseek-math-v2,doubao-seedream-4-5\n\nDecember 2: model added: deepseek-v3.2, deepseek-v3.2-think\n\nDecember 1: model added: deepseek-v3.2-speciale\n\nNovember 27:model added: jimeng-3.0-pro, jimeng-3.0-720p, jimeng-3.0-1080p\n\nNovember 25: The login system was upgraded to support multiple sign-in methods, For any issues, please contact us.feedback@aihubmix.com\n\nNovember 25:mod"
+  },
+  "siliconflow": {
+    "name": "siliconflow",
+    "url": "https://account.siliconflow.cn/zh/login?redirect=https%3A%2F%2Fcloud.siliconflow.cn%2F%3F",
+    "title": "硅基流动统一登录",
+    "timestamp": "2026-05-28T02:03:33.303Z",
+    "pricing_texts": [],
+    "model_list": [],
+    "visible_text_snapshot": "CN\n硅基流动\n\n加速 AGI 普惠人类\n\n基于优秀的开源模型，提供高性价比的 GenAI 云服务\n\n文本对话 · 图像生成 · 视频生成 · 语音合成\n\n硅基流动「推荐官」计划开启\n\n邀请好友赢全平台通用代金券\n\n全模型随心用！立即邀请，奖励无限叠加！\n\n欢迎登录 SiliconFlow\n+86\n\t\n获取验证码\n我同意\n平台使用协议\n和\n隐私政策\n注册 / 登录\n30天内保持登录\n微信登录\n邮箱登录\n原 Google/GitHub 账号可直接用邮箱登录"
+  },
+  "deepseek-pricing": {
+    "name": "deepseek-pricing",
+    "url": "https://api-docs.deepseek.com/",
+    "title": "Your First API Call | DeepSeek API Docs",
+    "timestamp": "2026-05-28T02:03:37.849Z",
+    "pricing_texts": [],
+    "model_list": [
+      "deepseek",
+      "deepseek-v4-flash",
+      "deepseek-v4-pro",
+      "deepseek-chat",
+      "deepseek-reasoner",
+      "claude",
+      "deepseek_api_key"
+    ],
+    "visible_text_snapshot": "Skip to main content\nDeepSeek API Docs\nEnglish\nDeepSeek Platform\nQuick Start\nYour First API Call\nModels & Pricing\nToken & Token Usage\nRate Limit & Isolation\nError Codes\nAgent Integrations\nAPI Guides\nThinking Mode\nMulti-round Conversation\nChat Prefix Completion (Beta)\nFIM Completion (Beta)\nJSON Output\nTool Calls\nContext Caching\nAnthropic API\nAPI Reference\nNews\nOther Resources\nFAQ\nChange Log\nQuick StartYour First API Call\nYour First API Call\n\nThe DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to access the DeepSeek API.\n\nPARAM\tVALUE\nbase_url (OpenAI)\thttps://api.deepseek.com\nbase_url (Anthropic)\thttps://api.deepseek.com/anthropic\napi_key\tapply for an API key\nmodel*\tdeepseek-v4-flash\ndeepseek-v4-pro\ndeepseek-chat (to be deprecated on 2026/07/24)\ndeepseek-reasoner (to be deprecated on 2026/07/24)\n\n* The model names deepseek-chat and deepseek-reasoner will be deprecated on 2026/07/24. For compatibility, they correspond to the non-thinking mode and thinking mode of deepseek-v4-flash, respectively.\n\nIntegrate with Agent Tools​\n\nThe DeepSeek API is supported by many popular AI agent and coding assistant tools. If you use tools like Claude Code, GitHub Copilot, or OpenCode, you can use DeepSeek as the backend model directly — no code required.\n\nSee the Agent Integrations Guide for details.\n\nInvoke The Chat API​\n\nOnce you have obtained an API key, you can access the DeepSeek model using the following example scripts in the OpenAI API format. This is a non-stream example, you can set the stream parameter to true to get stream response.\n\nFor examples using the Anthropic API format, please refer to Anthropic API.\n\ncurl\npython\nnodejs\ncurl https://api.deepseek.com/chat/completions \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\\n  -d '{\n        \"model\": \"deepseek-v4-pro\",\n        \"messages\": [\n          {\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},\n          {\"role\": \"user\", \"content\": \"Hello!\"}\n        ],\n        \"thinking\": {\"type\": \"enabled\"},\n        \"reasoning_effort\": \"high\",\n        \"stream\": false\n      }'\n\nNext\nModels & Pricing\nIntegrate with Agent Tools\nInvoke The Chat API\nWeChat Official Account\nCommunity\nEmail\nDiscord\nTwitter\nMore\nGitHub\nCopyright © 2026 DeepSeek, Inc."
+  }
+}

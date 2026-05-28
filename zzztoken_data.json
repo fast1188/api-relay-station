@@ -1,0 +1,218 @@
+{
+  "首页": {
+    "title": "New API",
+    "url": "https://zzztoken.cn/",
+    "text_length": 1073,
+    "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n统一的\n大模型接口网关\n\n更好的价格，更好的稳定性，只需要将模型基址替换为：\n\n/v1/chat/completions\n/v1/responses\n/v1/responses/compact\n/v1/messages\n/v1beta/models\n/v1/embeddings\n/v1/rerank\n/v1/images/generations\n/v1/images/edits\n/v1/images/variations\n/v1/audio/speech\n/v1/audio/transcriptions\n/v1/audio/translations\n/v1/chat/completions\n/v1/responses\n/v1/responses/compact\n/v1/messages\n/v1beta/models\n/v1/embeddings\n/v1/rerank\n/v1/images/generations\n/v1/images/edits\n/v1/images/variations\n/v1/audio/speech\n/v1/audio/transcriptions\n/v1/audio/translations\n获取密钥\n文档\n支持众多的大模型供应商\n30+\n© 2026 New API. 版权所有\n设计与开发由 New API\n系统公告\n通知\n系统公告\n\n🎉 重大喜讯！雷总送福利啦：MiMo-V2.5-Pro 限时“白菜价” 🎉\n\n尊敬的用户：\n\n感谢您对 zzztoken 平台的长期支持！\n\n雷总豪气放送，平台决定于 2026年5月17日 00:00 起，限时开启史无前例的超低价狂欢，截止至 2026年6月26日 23:59，价格直接“脚踝斩”！\n\n🚀 MiMo-V2.5-Pro 由 xiaomi-token-plan-sgp 提供的高性能 AI 模型 支持 OpenAI 兼容接口：POST /v1/chat/completions\n\n原价 0.020 元/次 限时惊爆价：仅需 0.0001 元/次 👉 相当于免费！ 直降 99.5%！雷总真的在请客！\n\n✨ MiMo-V2.5（标准版） 同步限时特惠，同样仅需0.00001元/次\n\n⏰ 活动时间：2026.05.17 00:00 —— 2026.07.1 23:59 雷总说了：错过等一年，赶紧冲！\n\n立即体验 MiMo-V2.5-Pro，聪明又省钱，几乎不要钱 🚀\n\n今日关闭\n关闭公告",
+    "links": [
+      {
+        "text": "New API",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "首页",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "控制台",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "模型广场",
+        "href": "https://zzztoken.cn/pricing"
+      },
+      {
+        "text": "登录",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "注册",
+        "href": "https://zzztoken.cn/register"
+      },
+      {
+        "text": "获取密钥",
+        "href": "https://zzztoken.cn/console"
+      },
+      {
+        "text": "New API",
+        "href": "https://github.com/QuantumNous/new-api"
+      }
+    ]
+  },
+  "定价页": {
+    "title": "New API",
+    "url": "https://zzztoken.cn/pricing",
+    "text_length": 1587,
+    "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n筛选\n重置\n供应商\n全部供应商\n17\nMiniMax\n4\nOpenAI\n5\nXiaomi Token Plan (Singapore)\n8\n可用令牌分组\n全部分组\ndefault\n1x\nvip\n1x\n计费类型\n全部类型\n17\n按量计费\n0\n按次计费\n17\n标签\n全部标签\n17\n194k\n1\n1m\n2\n204.8k\n3\naudio\n1\nfiles\n2\nopen weights\n6\nreasoning\n5\ntools\n6\nvision\n1\n端点类型\n全部端点\n17\nanthropic\n4\nopenai\n17\n全部供应商\n共 17 个模型\n\n查看所有可用的AI模型供应商，包括众多知名供应商的模型。\n\n复制\n充值价格显示\n倍率\n表格视图\nM\ngpt-5.4\n模型价格 $0.200 / 次\n\n按次计费\ngpt-5.4-T\n模型价格 $0.330 / 次\n\n官方高速通道，价格较高\n\n按次计费\ngpt-5.5\n模型价格 $0.230 / 次\n\n按次计费\ngpt-5.5-T\n模型价格 $0.350 / 次\n\n官方高速通道，价格较高\n\n按次计费\ngpt-image-2\n模型价格 $0.500 / 次\n\n地表最强文生图模型\n\n按次计费\nMI\nmimo-v2-omni\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2-pro\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2-tts\n模型价格 $0.000 / 次\n\n按次计费\nX\nmimo-v2.5\n模型价格 $0.000 / 次\n\nMiMo-V2.5 is an AI model provided by xiaomi-token-plan-sgp.\n\n按次计费\nReasoning\nTools\nFiles\n+4\nX\nmimo-v2.5-pro\n模型价格 $0.000 / 次\n\nMiMo-V2.5-Pro is an AI model provided by xiaomi-token-plan-sgp.\n\n按次计费\nReasoning\nTools\nFiles\n+2\nMI\nmimo-v2.5-tts\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2.5-tts-voiceclone\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2.5-tts-voicedesign\n模型价格 $0.000 / 次\n\n按次计费\nMiniMax-M2.5\n模型价格 $0.010 / 次\n\nMiniMax M2.5 is an AI model provided by vultr.\n\n按次计费\nTools\nOpen Weights\n194K\nMiniMax-M2.5-highspeed\n模型价格 $0.010 / 次\n\nMiniMax-M2.5-highspeed is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\nMiniMax-M2.7\n模型价格 $0.010 / 次\n\nMiniMax-M2.7 is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\nMiniMax-M2.7-highspeed\n模型价格 $0.010 / 次\n\nMiniMax-M2.7-highspeed is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\n1\n每页条数：20",
+    "links": [
+      {
+        "text": "New API",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "首页",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "控制台",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "模型广场",
+        "href": "https://zzztoken.cn/pricing"
+      },
+      {
+        "text": "登录",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "注册",
+        "href": "https://zzztoken.cn/register"
+      }
+    ]
+  },
+  "模型广场": {
+    "title": "New API",
+    "url": "https://zzztoken.cn/models",
+    "text_length": 84,
+    "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n页面未找到，请检查您的浏览器地址是否正确\n© 2026 New API. 版权所有\n设计与开发由 New API",
+    "links": [
+      {
+        "text": "New API",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "首页",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "控制台",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "模型广场",
+        "href": "https://zzztoken.cn/pricing"
+      },
+      {
+        "text": "登录",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "注册",
+        "href": "https://zzztoken.cn/register"
+      },
+      {
+        "text": "New API",
+        "href": "https://github.com/QuantumNous/new-api"
+      }
+    ]
+  },
+  "用量": {
+    "title": "New API",
+    "url": "https://zzztoken.cn/usage",
+    "text_length": 84,
+    "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n页面未找到，请检查您的浏览器地址是否正确\n© 2026 New API. 版权所有\n设计与开发由 New API",
+    "links": [
+      {
+        "text": "New API",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "首页",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "控制台",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "模型广场",
+        "href": "https://zzztoken.cn/pricing"
+      },
+      {
+        "text": "登录",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "注册",
+        "href": "https://zzztoken.cn/register"
+      },
+      {
+        "text": "New API",
+        "href": "https://github.com/QuantumNous/new-api"
+      }
+    ]
+  },
+  "令牌": {
+    "title": "New API",
+    "url": "https://zzztoken.cn/token",
+    "text_length": 84,
+    "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n页面未找到，请检查您的浏览器地址是否正确\n© 2026 New API. 版权所有\n设计与开发由 New API",
+    "links": [
+      {
+        "text": "New API",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "首页",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "控制台",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "模型广场",
+        "href": "https://zzztoken.cn/pricing"
+      },
+      {
+        "text": "登录",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "注册",
+        "href": "https://zzztoken.cn/register"
+      },
+      {
+        "text": "New API",
+        "href": "https://github.com/QuantumNous/new-api"
+      }
+    ]
+  },
+  "个人中心": {
+    "title": "New API",
+    "url": "https://zzztoken.cn/user",
+    "text_length": 84,
+    "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n页面未找到，请检查您的浏览器地址是否正确\n© 2026 New API. 版权所有\n设计与开发由 New API",
+    "links": [
+      {
+        "text": "New API",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "首页",
+        "href": "https://zzztoken.cn/"
+      },
+      {
+        "text": "控制台",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "模型广场",
+        "href": "https://zzztoken.cn/pricing"
+      },
+      {
+        "text": "登录",
+        "href": "https://zzztoken.cn/login"
+      },
+      {
+        "text": "注册",
+        "href": "https://zzztoken.cn/register"
+      },
+      {
+        "text": "New API",
+        "href": "https://github.com/QuantumNous/new-api"
+      }
+    ]
+  }
+}

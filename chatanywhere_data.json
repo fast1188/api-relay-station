@@ -1,0 +1,166 @@
+{
+  "dashboard": "ChatAnywhere\n帮助文档\n价格\n购买/充值\n 公告\nAPI文档（可在线测试）: https://docs.chatanywhere.tech\n支持的Host列表:\napi.chatanywhere.tech (国内网络首选)\napi.chatanywhere.org (国外首选)\n欢迎加入ChatAnywhere官方QQ群：\n十六群：1080471642\n仅支持查询14天内最多10000条调用详情\n数据统计页面数据仅供参考，请按照实际扣费为准\ngpt-4o-ca、gpt-4.1-ca、gpt-5-ca等（CA系列价格为官方价格五六折左右）模型，CA系列模型指向AZURE OpenAI API，支持高并发，价格更低，模型支持functions参数，但可能比OpenAI API转发响应稍慢。 Claude系列模型, 价格为官方的六八折左右 Deepseek(除V4系列),GLM, MiniMax系列模型, 价格为官方的6折左右 Qwen, Kimi, 价格为官方的7折左右 另有Gemini等模型可以使用, 均低于官方定价\n购买或充值地址 ChatAnywhere商店\n🎉 限时特惠 🎉\n💰 满 100 元，享 95 折优惠！\n💰 满 1000 元，享 9 折优惠！\n活动时间有限，赶快抢购吧！",
+  "docs": "ChatAnywhere API 帮助文档\nCtrl+K\n帮助中心\n常用软件使用教程\n费用标准及模型列表\n常见问题及解决办法\n模型更新日志: 2026-05-21\n服务条款\n隐私政策\nAUP可接受使用政策\n模型接口\n发出请求\n模型（Models）\n聊天接口（Chat）\n自动补全接口（Completions）\n图像接口（Images）\n向量生成接口（Embeddings）\n音频接口（Audio）\n查询接口\n帮助中心\n复制页面\n常用软件使用教程\n📌\n支持Gpt, Claude, Gemini, Deepseek, qwen, kimi, MiniMax\nAPIKey需要搭配第三方软件或者插件使用，如浏览器插件ChatGPTSidebar, ChatBox, Cherry Studio等。\n支持国内使用，无需梯子！\n绝不乱计Token乱扣费\n费用\n👍\n标准模型价格折算后比OAI官方稍低\nCA系列模型折算后相当于OAI官方的五六折\nClaude系列模型价格为官方的六八折左右\nDeepseek,GLM, MiniMax系列模型价格为官方的六折\nQwen, Kimi, 价格为官方的七折\n💡\n关于标准模型和结尾带-ca模型区别\n标准模型提供 99% 以上可用性保障，CA模型提供 90% 以上可用性保障：\n标准模型来源OAI官方和Azure(微软), 我们自持有账户保证稳定性；\nCA模型来源第三方优质提供商；\n标准模型响应速度相对更快，CA模型可能相对慢一些；\nOpenAI和Azure返回的结果是否有区别: 没有区别, 返回的结果和模型性能都是一样的. 只不过这两个部署的地方不是同一个地方.\n模型价格如表格：\n所有模型均无速率限制\n以下为比较常用的模型价格[单位(CA币)：元]，如需查看所有支持的模型和价格请点击此处获取价格详情。\n模型（Model）\t请求（Input）\t回答（Output）\t是否支持\t特点\ndeepseek-v3-2\t0.0012 / 1K Tokens\t0.0018 / 1K Tokens\t支持\tdeepseek的聊天模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\ndeepseek-v4-flash\t0.0008 / 1K Tokens\t0.0016 / 1K Tokens\t支持\tdeepseek的聊天模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\ndeepseek-v4-pro\t0.0084 / 1K Tokens\t0.0168 / 1K Tokens\t支持\tdeepseek的聊天模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\nminimax-m2.5\t0.00126 / 1K Tokens\t0.00504 / 1K Tokens\t支持\tminimax的模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\nqwen3.5-plus\t0.00056 / 1K Tokens\t0.00336 / 1K Tokens\t支持\tqwen的模型, 此模型阶梯定价具体定价请查看文档最后的注释,此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\nglm-5.1\t0.0036 / 1K Tokens\t0.0144 / 1K Tokens\t支持\tglm模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\ngpt-5.5\t0.035 / 1K Tokens\t0.21 / 1K Tokens\t支持\t面向各行各业的编码和智能体任务的旗舰模型\ngpt-5.5-a\t0.02 / 1K Tokens\t0.12 / 1K Tokens\t支持\t第三方优质提供商提供的服务,优点价格便宜,但是稳定性没有非-ca的好, 模型返回和能力都是一样的\nclaude-sonnet-4-6\t0.015 / 1K Tokens\t0.075 / 1K Tokens\t支持\tclaude的模型, 此模型由第三方供应商提供，现在使用的为Claude code的逆向或官方逆向的渠道。\ngemini-3.1-pro-preview\t0.008 / 1K Tokens\t0.048 / 1K Tokens\t支持\tGoogle Gemini 的模型, 此模型由第三方供应商提供，有小概率可能会出现响应速度较慢或报错的情况。\n💡\n使用注意事项：\n转发APl无法直接向官方接口api.openai.com发起请求，需要将请求地址改为api.chatanywhere.tech才可以使用，大部分插件和软件都可以修改。一般来说不支持各种网页应用，因为没法改API请求地址。现在已经支持Gpt，Claude，Gemini等和图像生成模型。Token计算示例：https://tiktokenizer.vercel.app\n余额和使用记录查询（通知公告也会发在这里）：https://api.chatanywhere.org\n接口Host（接入点）：\n1.api.chatanywhere.tech（国内使用，延时更低）\n2.api.chatanywhere.org（国外使用）\nAPI文档\n💡\nhttps://chatanywhere.apifox.cn/\n常见软件/插件使用方法：\n以下所有插件均为我们实际体验后感觉不错的软件/插件，但不是我们的产品，我们不对以下产品的行为负责\nPython Open Al Host(AutoGPT)\n方法一：\nfrom openai import OpenAI\n\nclient = OpenAI(\n    # defaults to os.environ.get(\"OPENAI_API_KEY\")\n    api_key=\"YOUR API KEY\",\n    base_url=\"https://api.chatanywhere.tech/v1\"\n    # base_url=\"https://api.chatanywhere.org/v1\"\n)\n方法二：\n修改环境变量，各个系统怎么改环境变量请自行百度，修改环境变量后不起作用请重启系统。\nOPENAI_API_BASE = https://api.chatanywhere.tech/v1\n开源 gpt academic\n找到config.py文件中的API_URL_REDIRECT配置并修改为以下内容：\nAPI_URL_REDIRECT = {\"https://api.openai.com/v1/chat/completions\":\"https://api.chatanywhere.tech/v1/chat/completions\"}\nGomoon\nGomoon是一款开源的桌面大模型应用，支持mac和Windows平台。额外支持了解析文件、图片，本地知识库等能力。\n官网地址：https://gomoon.top\n使用方法，进入Gomoon设置页面(页面右上角)，如图在设置中填入密钥，并将代理设置为https://api.chatanywhere.tech/v1\nChatBox\nChatGPT开源桌面应用，支持全部桌面平台。\n下载链接：https://github.com/Bin-Huang/chatbox/releases\n网页版地址: https://web.chatboxai.app\nAPI主机的地方填写https://api.chatanywhere.tech\nCherry Studio (支持Gpt和Gemini的Image,支持知识库)\n官网: https://www.cherry-ai.com/\n使用方法如图所示\nCherry Studio中使用GPT-Image系列生图使用方法\n\n如遇到添加完之后没有模型则按照下图设置\nTrae和Trae Solo\n1) 首先先安装好Trae,如何安装请参考官方文档\n2) 打开设置找到模型然后添加模型\nClaude系列模型请求地址\nhttps://api.chatanywhere.tech/v1/messages\n\nOpenai,Gemini,Deepseek等模型请求地址\nhttps://api.chatanywhere.tech/v1/chat/completions\nClaude code\n1) 首先先安装好Claude code,如何安装请参考官方文档\n2) 找到配置文件\nWindows: %USERPROFILE%.claude\\settings.json\nmacOS/Linux: ~/.claude/settings.json\n3) 修改该配置文件,并保存即可使用\n{\n  \"env\": {\n    \"ANTHROPIC_BASE_URL\": \"https://api.chatanywhere.tech\",\n    \"ANTHROPIC_AUTH_TOKEN\": \"输入您自己的Key\",\n    \"CLAUDE_CODE_ATTRIBUTION_HEADER\": \"0\",\n    \"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC\": \"1\",\n    \"CLAUDE_CODE_DISABLE_TERMINAL_TITLE\": \"1\"\n  }\n}\n//如需使用Deepseek模型可按照这个设置deepseek-v4-flash可换成其他Deepseek模型,如想指定Claude的模型也可以按照这个方法来配置替换成你想用的Cluade模型即可\n{\n  \"env\": {\n    \"ANTHROPIC_AUTH_TOKEN\": \"输入您自己的Key\",\n    \"ANTHROPIC_BASE_URL\": \"https://api.chatanywhere.tech\",\n    \"ANTHROPIC_DEFAULT_HAIKU_MODEL\": \"deepseek-v4-flash\",\n    \"ANTHROPIC_DEFAULT_OPUS_MODEL\": \"deepseek-v4-flash\",\n    \"ANTHROPIC_DEFAULT_SONNET_MODEL\": \"deepseek-v4-flash\",\n    \"ANTHROPIC_REASONING_MODEL\": \"deepseek-v4-flash\",\n    \"ANTHROPIC_MODEL\": \"deepseek-v4-flash\"\n  }\n}\nCC Switch\n1)首先先安装好CC Switch,如何安装请参考官方文档\nChat接口的模型配置方法(Gpt,Gemini, kimi, qwen等设置方法)\n- Claude, Deepseek这两个模型直接使用Claude code即可不需要使用CC Switch体验更好\nOpenclaw\n此教程只是最简单的使用方法,需要有一定的代码能力才可以使用, 具体详细的使用方法请查看官方教程\n核心配置（3 步）\n1) 找到配置文件\nWindows：C:\\Users\\你的用户名\\.openclaw\\openclaw.json\nmacOS/Linux：~/.openclaw/openclaw.json\n2) 添加 Provider（关键：api 必须是 openai-completions）如未有provider需要手动添加\n{\n  \"models\": {\n    \"mode\": \"merge\",\n    \"providers\": {\n      \"chatanywhere\": {\n        \"baseUrl\": \"https://api.chatanywhere.tech/v1\",\n        \"apiKey\": \"sk-xxxxx\",\n        \"api\": \"openai-completions\",\n        \"models\": [\n          { \"id\": \"gpt-4.1\", \"name\": \"gpt-4.1\" ",
+  "doc_links": [
+    {
+      "text": "ChatAnywhere API 帮助文档",
+      "href": "https://docs.chatanywhere.tech/"
+    },
+    {
+      "text": "常用软件使用教程",
+      "href": "https://docs.chatanywhere.tech/doc-5547696"
+    },
+    {
+      "text": "费用标准及模型列表",
+      "href": "https://docs.chatanywhere.tech/doc-2694962"
+    },
+    {
+      "text": "常见问题及解决办法",
+      "href": "https://docs.chatanywhere.tech/doc-2664690"
+    },
+    {
+      "text": "模型更新日志: 2026-05-21",
+      "href": "https://docs.chatanywhere.tech/doc-6479345"
+    },
+    {
+      "text": "服务条款",
+      "href": "https://docs.chatanywhere.tech/doc-8793258"
+    },
+    {
+      "text": "隐私政策",
+      "href": "https://docs.chatanywhere.tech/doc-8793261"
+    },
+    {
+      "text": "AUP可接受使用政策",
+      "href": "https://docs.chatanywhere.tech/doc-8793302"
+    },
+    {
+      "text": "发出请求",
+      "href": "https://docs.chatanywhere.tech/doc-2664688"
+    },
+    {
+      "text": "列出模型",
+      "href": "https://docs.chatanywhere.tech/api-92222074"
+    },
+    {
+      "text": "聊天接口",
+      "href": "https://docs.chatanywhere.tech/api-92222076"
+    },
+    {
+      "text": "响应responses接口",
+      "href": "https://docs.chatanywhere.tech/api-385209336"
+    },
+    {
+      "text": "内容补全接口",
+      "href": "https://docs.chatanywhere.tech/api-92222077"
+    },
+    {
+      "text": "图像变化",
+      "href": "https://docs.chatanywhere.tech/api-230939726"
+    },
+    {
+      "text": "图像编辑",
+      "href": "https://docs.chatanywhere.tech/api-230941694"
+    },
+    {
+      "text": "创建图像",
+      "href": "https://docs.chatanywhere.tech/api-92222078"
+    },
+    {
+      "text": "创建嵌入",
+      "href": "https://docs.chatanywhere.tech/api-92222081"
+    },
+    {
+      "text": "tts文本转语音",
+      "href": "https://docs.chatanywhere.tech/api-123375854"
+    },
+    {
+      "text": "创建转录",
+      "href": "https://docs.chatanywhere.tech/api-92222082"
+    },
+    {
+      "text": "创建翻译",
+      "href": "https://docs.chatanywhere.tech/api-92222083"
+    },
+    {
+      "text": "查询用量详情（小时粒度）",
+      "href": "https://docs.chatanywhere.tech/api-165664739"
+    },
+    {
+      "text": "如需查看所有支持的模型和价格请点击此处获取价格详情。",
+      "href": "https://chatanywhere.apifox.cn/doc-2694962"
+    },
+    {
+      "text": "https://tiktokenizer.vercel.app",
+      "href": "https://tiktokenizer.vercel.app/"
+    },
+    {
+      "text": "https://api.chatanywhere.org",
+      "href": "https://api.chatanywhere.org/"
+    },
+    {
+      "text": "https://chatanywhere.apifox.cn/",
+      "href": "https://chatanywhere.apifox.cn/"
+    },
+    {
+      "text": "https://gomoon.top",
+      "href": "https://gomoon.top/"
+    },
+    {
+      "text": "https://api.chatanywhere.tech/v1",
+      "href": "https://api.chatanywhere.tech/v1"
+    },
+    {
+      "text": "https://github.com/Bin-Huang/chatbox/releases",
+      "href": "https://github.com/Bin-Huang/chatbox/releases"
+    },
+    {
+      "text": "https://web.chatboxai.app",
+      "href": "https://web.chatboxai.app/"
+    },
+    {
+      "text": "https://api.chatanywhere.tech",
+      "href": "https://api.chatanywhere.tech/"
+    },
+    {
+      "text": "https://www.cherry-ai.com/",
+      "href": "https://www.cherry-ai.com/"
+    },
+    {
+      "text": "https://github.com/rikkahub/rikkahub",
+      "href": "https://github.com/rikkahub/rikkahub"
+    },
+    {
+      "text": "https://bytemyth.com/ama",
+      "href": "https://bytemyth.com/ama"
+    },
+    {
+      "text": "https://immersivetranslate.com/",
+      "href": "https://immersivetranslate.com/"
+    },
+    {
+      "text": "https://api.chatanywhere.tech/v1/chat/completions",
+      "href": "https://api.chatanywhere.tech/v1/chat/completions"
+    },
+    {
+      "text": "https://chatgpt-sidebar.com/",
+      "href": "https://chatgpt-sidebar.com/"
+    },
+    {
+      "text": "https://api.chatanywhere.tech/v1",
+      "href": "https://api.chatanywhere.tech/v1"
+    },
+    {
+      "text": "https://www.zotero.org/",
+      "href": "https://www.zotero.org/"
+    },
+    {
+      "text": "https://api.chatanywhere.tech/v1/chat/completions",
+      "href": "https://api.chatanywhere.tech/v1/chat/completions"
+    },
+    {
+      "text": "https://github.com/yincongcyincong/MuseBot/blob/main/README_",
+      "href": "https://github.com/yincongcyincong/MuseBot/blob/main/README_ZH.md"
+    }
+  ]
+}

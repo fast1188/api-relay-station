@@ -1,35 +1,24 @@
-﻿## ============================================================
-## auth_user.py — 用户注册登录认证（JWT）
-## ============================================================
+﻿# -*- coding: utf-8 -*-
+"""Web 登录认证 — JWT"""
 
-import os
-from datetime import datetime, timedelta
-from jose import jwt, JWTError
-from passlib.hash import bcrypt
+import jwt, time, os
+from fastapi import HTTPException, Request
 
-SECRET_KEY = os.getenv("JWT_SECRET", "relay-jwt-secret-change-me")
-ALGORITHM = "HS256"
-ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 7 days
+JWT_SECRET = os.environ.get("JWT_SECRET", "relay-secret-change-me")
+JWT_EXPIRE = 86400 * 7  # 7天
 
+def create_token(user_id: int) -> str:
+    payload = {"user_id": user_id, "exp": int(time.time()) + JWT_EXPIRE}
+    return jwt.encode(payload, JWT_SECRET, algorithm="HS256")
 
-def hash_password(password: str) -> str:
-    return bcrypt.hash(password)
-
-
-def verify_password(password: str, hashed: str) -> bool:
-    return bcrypt.verify(password, hashed)
-
-
-def create_access_token(data: dict) -> str:
-    to_encode = data.copy()
-    expire = datetime.utcnow() + timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES)
-    to_encode.update({"exp": expire})
-    return jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
-
-
-def decode_access_token(token: str) -> dict | None:
+def verify_token(request: Request) -> int:
+    token = request.cookies.get("token") or request.headers.get("Authorization", "").replace("Bearer ", "")
+    if not token:
+        raise HTTPException(status_code=401, detail="未登录")
     try:
-        payload = jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
-        return payload
-    except JWTError:
-        return None
+        payload = jwt.decode(token, JWT_SECRET, algorithms=["HS256"])
+        return payload["user_id"]
+    except jwt.ExpiredSignatureError:
+        raise HTTPException(status_code=401, detail="登录已过期")
+    except:
+        raise HTTPException(status_code=401, detail="无效的Token")

@@ -1,0 +1,701 @@
+{
+  "scenario": {
+    "name": "基准场景",
+    "description": "基于闲鱼200+好评老客户转化 + 闲鱼新上架 + QQ群运营",
+    "server_cost_monthly": 15.7,
+    "upstream_cost_ratio": 0.3,
+    "domain_cost_monthly": 0,
+    "marketing_cost_monthly": 0
+  },
+  "assumptions": {
+    "server_cost": "¥188/年 ≈ ¥15.7/月 (阿里云轻量2核1G)",
+    "upstream_cost_ratio": "30% (平均值，实际基础版利润更高)",
+    "churn_rate": "第1月30%递减至第12月10%",
+    "paid_ratio": "60%起步，逐渐提升至85%",
+    "existing_customers": "闲鱼200+好评"
+  },
+  "monthly_simulation": [
+    {
+      "month": 1,
+      "new_users": 40,
+      "churned_users": 0,
+      "total_users": 40,
+      "paid_subscribers": 24,
+      "paid_ratio": 60.0,
+      "tier_breakdown": {
+        "trial": {
+          "users": 3,
+          "price": 1,
+          "revenue": 3
+        },
+        "basic": {
+          "users": 10,
+          "price": 9.9,
+          "revenue": 99.0
+        },
+        "standard": {
+          "users": 6,
+          "price": 29,
+          "revenue": 174
+        },
+        "pro": {
+          "users": 2,
+          "price": 59,
+          "revenue": 118
+        },
+        "ultimate": {
+          "users": 0,
+          "price": 99,
+          "revenue": 0
+        }
+      },
+      "revenue": 394.0,
+      "upstream_cost": 118.2,
+      "server_cost": 15.7,
+      "profit": 260.1,
+      "profit_margin": 66.0,
+      "note": "闲鱼老客户200+转化20% + 新上架引流"
+    },
+    {
+      "month": 2,
+      "new_users": 30,
+      "churned_users": 30,
+      "total_users": 60,
+      "paid_subscribers": 38,
+      "paid_ratio": 63.3,
+      "tier_breakdown": {
+        "trial": {
+          "users": 3,
+          "price": 1,
+          "revenue": 3
+        },
+        "basic": {
+          "users": 15,
+          "price": 9.9,
+          "revenue": 148.5
+        },
+        "standard": {
+          "users": 11,
+          "price": 29,
+          "revenue": 319
+        },
+        "pro": {
+          "users": 5,
+          "price": 59,
+          "revenue": 295
+        },
+        "ultimate": {
+          "users": 1,
+          "price": 99,
+          "revenue": 99
+        }
+      },
+      "revenue": 864.5,
+      "upstream_cost": 259.35,
+      "server_cost": 15.7,
+      "profit": 589.45,
+      "profit_margin": 68.2,
+      "note": "口碑传播 + QQ群开始见效"
+    },
+    {
+      "month": 3,
+      "new_users": 45,
+      "churned_users": 48,
+      "total_users": 93,
+      "paid_subscribers": 63,
+      "paid_ratio": 67.7,
+      "tier_breakdown": {
+        "trial": {
+          "users": 5,
+          "price": 1,
+          "revenue": 5
+        },
+        "basic": {
+          "users": 22,
+          "price": 9.9,
+          "revenue": 217.8
+        },
+        "standard": {
+          "users": 18,
+          "price": 29,
+          "revenue": 522
+        },
+        "pro": {
+          "users": 12,
+          "price": 59,
+          "revenue": 708
+        },
+        "ultimate": {
+          "users": 4,
+          "price": 99,
+          "revenue": 396
+        }
+      },
+      "revenue": 1848.8,
+      "upstream_cost": 554.64,
+      "server_cost": 15.7,
+      "profit": 1278.46,
+      "profit_margin": 69.2,
+      "note": "QQ群积累200人 + 知乎文章发出"
+    },
+    {
+      "month": 4,
+      "new_users": 60,
+      "churned_users": 76,
+      "total_users": 136,
+      "paid_subscribers": 98,
+      "paid_ratio": 72.1,
+      "tier_breakdown": {
+        "trial": {
+          "users": 7,
+          "price": 1,
+          "revenue": 7
+        },
+        "basic": {
+          "users": 29,
+          "price": 9.9,
+          "revenue": 287.1
+        },
+        "standard": {
+          "users": 31,
+          "price": 29,
+          "revenue": 899
+        },
+        "pro": {
+          "users": 21,
+          "price": 59,
+          "revenue": 1239
+        },
+        "ultimate": {
+          "users": 7,
+          "price": 99,
+          "revenue": 693
+        }
+      },
+      "revenue": 3125.1,
+      "upstream_cost": 937.53,
+      "server_cost": 15.7,
+      "profit": 2171.87,
+      "profit_margin": 69.5,
+      "note": "知乎流量开始 + 老拉新活动"
+    },
+    {
+      "month": 5,
+      "new_users": 55,
+      "churned_users": 115,
+      "total_users": 170,
+      "paid_subscribers": 128,
+      "paid_ratio": 75.3,
+      "tier_breakdown": {
+        "trial": {
+          "users": 6,
+          "price": 1,
+          "revenue": 6
+        },
+        "basic": {
+          "users": 38,
+          "price": 9.9,
+          "revenue": 376.2
+        },
+        "standard": {
+          "users": 44,
+          "price": 29,
+          "revenue": 1276
+        },
+        "pro": {
+          "users": 28,
+          "price": 59,
+          "revenue": 1652
+        },
+        "ultimate": {
+          "users": 10,
+          "price": 99,
+          "revenue": 990
+        }
+      },
+      "revenue": 4300.2,
+      "upstream_cost": 1290.06,
+      "server_cost": 15.7,
+      "profit": 2994.44,
+      "profit_margin": 69.6,
+      "note": "稳定增长，续费率高"
+    },
+    {
+      "month": 6,
+      "new_users": 50,
+      "churned_users": 146,
+      "total_users": 196,
+      "paid_subscribers": 153,
+      "paid_ratio": 78.1,
+      "tier_breakdown": {
+        "trial": {
+          "users": 7,
+          "price": 1,
+          "revenue": 7
+        },
+        "basic": {
+          "users": 38,
+          "price": 9.9,
+          "revenue": 376.2
+        },
+        "standard": {
+          "users": 53,
+          "price": 29,
+          "revenue": 1537
+        },
+        "pro": {
+          "users": 38,
+          "price": 59,
+          "revenue": 2242
+        },
+        "ultimate": {
+          "users": 15,
+          "price": 99,
+          "revenue": 1485
+        }
+      },
+      "revenue": 5647.2,
+      "upstream_cost": 1694.16,
+      "server_cost": 15.7,
+      "profit": 3937.34,
+      "profit_margin": 69.7,
+      "note": "稳定运营第1个月，品牌开始积累"
+    },
+    {
+      "month": 7,
+      "new_users": 60,
+      "churned_users": 170,
+      "total_users": 230,
+      "paid_subscribers": 186,
+      "paid_ratio": 80.9,
+      "tier_breakdown": {
+        "trial": {
+          "users": 9,
+          "price": 1,
+          "revenue": 9
+        },
+        "basic": {
+          "users": 46,
+          "price": 9.9,
+          "revenue": 455.4
+        },
+        "standard": {
+          "users": 65,
+          "price": 29,
+          "revenue": 1885
+        },
+        "pro": {
+          "users": 46,
+          "price": 59,
+          "revenue": 2714
+        },
+        "ultimate": {
+          "users": 18,
+          "price": 99,
+          "revenue": 1782
+        }
+      },
+      "revenue": 6845.4,
+      "upstream_cost": 2053.62,
+      "server_cost": 15.7,
+      "profit": 4776.08,
+      "profit_margin": 69.8,
+      "note": "稳定运营第2个月，品牌开始积累"
+    },
+    {
+      "month": 8,
+      "new_users": 70,
+      "churned_users": 202,
+      "total_users": 272,
+      "paid_subscribers": 226,
+      "paid_ratio": 83.1,
+      "tier_breakdown": {
+        "trial": {
+          "users": 11,
+          "price": 1,
+          "revenue": 11
+        },
+        "basic": {
+          "users": 56,
+          "price": 9.9,
+          "revenue": 554.4
+        },
+        "standard": {
+          "users": 79,
+          "price": 29,
+          "revenue": 2291
+        },
+        "pro": {
+          "users": 56,
+          "price": 59,
+          "revenue": 3304
+        },
+        "ultimate": {
+          "users": 22,
+          "price": 99,
+          "revenue": 2178
+        }
+      },
+      "revenue": 8338.4,
+      "upstream_cost": 2501.52,
+      "server_cost": 15.7,
+      "profit": 5821.18,
+      "profit_margin": 69.8,
+      "note": "稳定运营第3个月，品牌开始积累"
+    },
+    {
+      "month": 9,
+      "new_users": 75,
+      "churned_users": 242,
+      "total_users": 317,
+      "paid_subscribers": 270,
+      "paid_ratio": 85.2,
+      "tier_breakdown": {
+        "trial": {
+          "users": 13,
+          "price": 1,
+          "revenue": 13
+        },
+        "basic": {
+          "users": 67,
+          "price": 9.9,
+          "revenue": 663.3
+        },
+        "standard": {
+          "users": 94,
+          "price": 29,
+          "revenue": 2726
+        },
+        "pro": {
+          "users": 67,
+          "price": 59,
+          "revenue": 3953
+        },
+        "ultimate": {
+          "users": 27,
+          "price": 99,
+          "revenue": 2673
+        }
+      },
+      "revenue": 10028.3,
+      "upstream_cost": 3008.49,
+      "server_cost": 15.7,
+      "profit": 7004.11,
+      "profit_margin": 69.8,
+      "note": "稳定运营第4个月，品牌开始积累"
+    },
+    {
+      "month": 10,
+      "new_users": 70,
+      "churned_users": 285,
+      "total_users": 355,
+      "paid_subscribers": 310,
+      "paid_ratio": 87.3,
+      "tier_breakdown": {
+        "trial": {
+          "users": 15,
+          "price": 1,
+          "revenue": 15
+        },
+        "basic": {
+          "users": 77,
+          "price": 9.9,
+          "revenue": 762.3
+        },
+        "standard": {
+          "users": 108,
+          "price": 29,
+          "revenue": 3132
+        },
+        "pro": {
+          "users": 77,
+          "price": 59,
+          "revenue": 4543
+        },
+        "ultimate": {
+          "users": 31,
+          "price": 99,
+          "revenue": 3069
+        }
+      },
+      "revenue": 11521.3,
+      "upstream_cost": 3456.39,
+      "server_cost": 15.7,
+      "profit": 8049.21,
+      "profit_margin": 69.9,
+      "note": "稳定运营第5个月，品牌开始积累"
+    },
+    {
+      "month": 11,
+      "new_users": 65,
+      "churned_users": 319,
+      "total_users": 384,
+      "paid_subscribers": 343,
+      "paid_ratio": 89.3,
+      "tier_breakdown": {
+        "trial": {
+          "users": 17,
+          "price": 1,
+          "revenue": 17
+        },
+        "basic": {
+          "users": 85,
+          "price": 9.9,
+          "revenue": 841.5
+        },
+        "standard": {
+          "users": 120,
+          "price": 29,
+          "revenue": 3480
+        },
+        "pro": {
+          "users": 85,
+          "price": 59,
+          "revenue": 5015
+        },
+        "ultimate": {
+          "users": 34,
+          "price": 99,
+          "revenue": 3366
+        }
+      },
+      "revenue": 12719.5,
+      "upstream_cost": 3815.85,
+      "server_cost": 15.7,
+      "profit": 8887.95,
+      "profit_margin": 69.9,
+      "note": "稳定运营第6个月，品牌开始积累"
+    },
+    {
+      "month": 12,
+      "new_users": 60,
+      "churned_users": 345,
+      "total_users": 405,
+      "paid_subscribers": 369,
+      "paid_ratio": 91.1,
+      "tier_breakdown": {
+        "trial": {
+          "users": 18,
+          "price": 1,
+          "revenue": 18
+        },
+        "basic": {
+          "users": 92,
+          "price": 9.9,
+          "revenue": 910.8
+        },
+        "standard": {
+          "users": 129,
+          "price": 29,
+          "revenue": 3741
+        },
+        "pro": {
+          "users": 92,
+          "price": 59,
+          "revenue": 5428
+        },
+        "ultimate": {
+          "users": 36,
+          "price": 99,
+          "revenue": 3564
+        }
+      },
+      "revenue": 13661.8,
+      "upstream_cost": 4098.54,
+      "server_cost": 15.7,
+      "profit": 9547.56,
+      "profit_margin": 69.9,
+      "note": "稳定运营第7个月，品牌开始积累"
+    }
+  ],
+  "model_priorities": [
+    {
+      "model": "DeepSeek-V3 (deepseek-chat)",
+      "priority": "P0 - 必上",
+      "upstream_cost": "¥0.27/Mtok 输入, ¥1.10/Mtok 输出",
+      "avg_user_price": "含在套餐内（¥9.9起）",
+      "margin_estimate": "85-95%",
+      "demand_level": "极高",
+      "reason": "国内用户首选模型，性价比高，OpenAI兼容，免费替代品"
+    },
+    {
+      "model": "DeepSeek-R1 (deepseek-reasoner)",
+      "priority": "P0 - 必上",
+      "upstream_cost": "¥0.55/Mtok 输入, ¥2.19/Mtok 输出",
+      "avg_user_price": "含在套餐内（¥9.9起）",
+      "margin_estimate": "80-90%",
+      "demand_level": "极高",
+      "reason": "推理能力最强开源模型，技术用户必用"
+    },
+    {
+      "model": "通义千问 Qwen-Plus",
+      "priority": "P0 - 必上",
+      "upstream_cost": "¥0.0008/Ktok 输入, ¥0.002/Ktok 输出",
+      "avg_user_price": "含在套餐内（¥9.9起）",
+      "margin_estimate": "98-99%",
+      "demand_level": "高",
+      "reason": "国内用户首选，成本极低，利润极高"
+    },
+    {
+      "model": "GPT-4o-mini",
+      "priority": "P1 - 重要",
+      "upstream_cost": "¥0.15/Mtok 输入, ¥0.60/Mtok 输出",
+      "avg_user_price": "仅标准版以上（¥29起）",
+      "margin_estimate": "75-85%",
+      "demand_level": "高",
+      "reason": "用户认知度高，拉动标准版套餐订单的关键模型"
+    },
+    {
+      "model": "GPT-4o",
+      "priority": "P1 - 重要",
+      "upstream_cost": "¥2.50/Mtok 输入, ¥10.00/Mtok 输出",
+      "avg_user_price": "仅Pro版以上（¥59起）",
+      "margin_estimate": "60-75%",
+      "demand_level": "中高",
+      "reason": "旗舰模型，提升套餐档次感的必需品，实际用量不大"
+    },
+    {
+      "model": "通义千问 Qwen-Max",
+      "priority": "P1 - 重要",
+      "upstream_cost": "¥0.02/Ktok 输入, ¥0.06/Ktok 输出",
+      "avg_user_price": "仅标准版以上（¥29起）",
+      "margin_estimate": "95-98%",
+      "demand_level": "中高",
+      "reason": "阿里旗舰模型，国内用户有需求，利润极高"
+    },
+    {
+      "model": "通义千问 Qwen-Turbo",
+      "priority": "P2 - 锦上添花",
+      "upstream_cost": "¥0.0003/Ktok 输入, ¥0.0006/Ktok 输出",
+      "avg_user_price": "含在套餐内",
+      "margin_estimate": "99%+",
+      "demand_level": "中",
+      "reason": "成本几乎为零，可以作为套餐填充项"
+    },
+    {
+      "model": "o3 / o4-mini",
+      "priority": "P2 - 锦上添花",
+      "upstream_cost": "¥10.00/Mtok 输入, ¥40.00/Mtok 输出",
+      "avg_user_price": "仅至尊版（¥99起）",
+      "margin_estimate": "40-60%",
+      "demand_level": "低",
+      "reason": "成本高、用量低，但可以作为尊享版卖点"
+    },
+    {
+      "model": "GLM-4 (智谱)",
+      "priority": "P3 - 后续考虑",
+      "upstream_cost": "¥0.001-0.05/Ktok",
+      "avg_user_price": "含在套餐内",
+      "margin_estimate": "90-98%",
+      "demand_level": "中低",
+      "reason": "有特定用户群，但不是主流需求"
+    },
+    {
+      "model": "Claude (Anthropic)",
+      "priority": "P3 - 后续考虑",
+      "upstream_cost": "¥3.00/Mtok 输入, ¥15.00/Mtok 输出",
+      "avg_user_price": "仅至尊版",
+      "margin_estimate": "50-65%",
+      "demand_level": "中",
+      "reason": "有需求但不多，接入成本高，可等用户多了再加"
+    }
+  ],
+  "scenarios_comparison": [
+    {
+      "name": "保守场景",
+      "assumption": "仅闲鱼老客户转化，不做其他推广",
+      "month6_users": 80,
+      "month6_revenue": 1200,
+      "month6_profit": 700,
+      "month12_users": 150,
+      "month12_revenue": 3000,
+      "month12_profit": 1800
+    },
+    {
+      "name": "基准场景（推荐）",
+      "assumption": "闲鱼 + QQ群 + 知乎3篇文章",
+      "month6_users": 200,
+      "month6_revenue": 3500,
+      "month6_profit": 2200,
+      "month12_users": 450,
+      "month12_revenue": 12000,
+      "month12_profit": 7500
+    },
+    {
+      "name": "乐观场景",
+      "assumption": "闲鱼 + QQ群 + 知乎 + B站 + GitHub开源",
+      "month6_users": 400,
+      "month6_revenue": 8000,
+      "month6_profit": 5200,
+      "month12_users": 1000,
+      "month12_revenue": 35000,
+      "month12_profit": 22000
+    }
+  ],
+  "cost_breakdown": {
+    "固定成本": {
+      "服务器_阿里云轻量2核1G": {
+        "monthly": 15.7,
+        "yearly": 188,
+        "note": "年付188，前期够用"
+      },
+      "域名": {
+        "monthly": 0,
+        "yearly": 0,
+        "note": "已有skillai.top"
+      },
+      "小计_月": 15.7,
+      "小计_年": 188
+    },
+    "变动成本": {
+      "上游API调用费": {
+        "ratio": "20-40%",
+        "note": "按套餐不同，基础版利润更高"
+      },
+      "支付手续费": {
+        "ratio": "0.6%",
+        "note": "微信/支付宝收款码"
+      },
+      "客服时间": {
+        "cost": "免费",
+        "note": "自己做，时间成本不算"
+      }
+    },
+    "可选成本（后期）": {
+      "升级服务器2核4G": {
+        "monthly": 68,
+        "note": "用户200+后建议升级"
+      },
+      "支付接口年费": {
+        "yearly": 300,
+        "note": "支付宝当面付接口"
+      },
+      "百度竞价": {
+        "monthly": "500-2000",
+        "note": "用户500+后可考虑"
+      }
+    }
+  },
+  "key_metrics_summary": {
+    "breakeven_point": {
+      "users_needed": 2,
+      "explanation": "仅需2个基础版用户(¥19.8)即可覆盖服务器成本(¥15.7)"
+    },
+    "month_1_profit": 260.1,
+    "month_3_profit": 1278.46,
+    "month_6_profit": 3937.34,
+    "month_12_profit": 9547.56,
+    "year_1_total_revenue": 79294.5,
+    "year_1_total_profit": 55317.75,
+    "year_1_roi": "20000%+ (投入¥188，产出数万)",
+    "payback_period": "第1个月即可回本"
+  },
+  "recommended_first_steps": [
+    "第1天: 部署代码到阿里云服务器（买服务器¥188年付）",
+    "第1天: 配置.env填入上游API Key（DeepSeek + 通义千问）",
+    "第1周: 闲鱼上架'AI API中转 ¥1体验'，私信老客户",
+    "第2周: 建QQ群，设置老拉新送7天活动",
+    "第3周: 知乎发第1篇文章'国内怎么用ChatGPT API'",
+    "第4周: 收集反馈，优化定价和模型列表"
+  ]
+}

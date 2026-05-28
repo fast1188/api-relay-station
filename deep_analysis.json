@@ -1,0 +1,2637 @@
+{
+  "zzztoken": {
+    "name": "zzztoken",
+    "url": "https://zzztoken.cn",
+    "pages": {
+      "首页": {
+        "title": "New API",
+        "url": "https://zzztoken.cn/",
+        "text_length": 1073,
+        "text": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n统一的\n大模型接口网关\n\n更好的价格，更好的稳定性，只需要将模型基址替换为：\n\n/v1/chat/completions\n/v1/responses\n/v1/responses/compact\n/v1/messages\n/v1beta/models\n/v1/embeddings\n/v1/rerank\n/v1/images/generations\n/v1/images/edits\n/v1/images/variations\n/v1/audio/speech\n/v1/audio/transcriptions\n/v1/audio/translations\n/v1/chat/completions\n/v1/responses\n/v1/responses/compact\n/v1/messages\n/v1beta/models\n/v1/embeddings\n/v1/rerank\n/v1/images/generations\n/v1/images/edits\n/v1/images/variations\n/v1/audio/speech\n/v1/audio/transcriptions\n/v1/audio/translations\n获取密钥\n文档\n支持众多的大模型供应商\n30+\n© 2026 New API. 版权所有\n设计与开发由 New API\n系统公告\n通知\n系统公告\n\n🎉 重大喜讯！雷总送福利啦：MiMo-V2.5-Pro 限时“白菜价” 🎉\n\n尊敬的用户：\n\n感谢您对 zzztoken 平台的长期支持！\n\n雷总豪气放送，平台决定于 2026年5月17日 00:00 起，限时开启史无前例的超低价狂欢，截止至 2026年6月26日 23:59，价格直接“脚踝斩”！\n\n🚀 MiMo-V2.5-Pro 由 xiaomi-token-plan-sgp 提供的高性能 AI 模型 支持 OpenAI 兼容接口：POST /v1/chat/completions\n\n原价 0.020 元/次 限时惊爆价：仅需 0.0001 元/次 👉 相当于免费！ 直降 99.5%！雷总真的在请客！\n\n✨ MiMo-V2.5（标准版） 同步限时特惠，同样仅需0.00001元/次\n\n⏰ 活动时间：2026.05.17 00:00 —— 2026.07.1 23:59 雷总说了：错过等一年，赶紧冲！\n\n立即体验 MiMo-V2.5-Pro，聪明又省钱，几乎不要钱 🚀\n\n今日关闭\n关闭公告",
+        "interactions": {
+          "links": [
+            {
+              "text": "New API",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "首页",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "控制台",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://zzztoken.cn/pricing"
+            },
+            {
+              "text": "登录",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "注册",
+              "href": "https://zzztoken.cn/register"
+            },
+            {
+              "text": "获取密钥",
+              "href": "https://zzztoken.cn/console"
+            },
+            {
+              "text": "New API",
+              "href": "https://github.com/QuantumNous/new-api"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "注册",
+              "type": "button"
+            },
+            {
+              "text": "获取密钥",
+              "type": "button"
+            },
+            {
+              "text": "文档",
+              "type": "button"
+            },
+            {
+              "text": "今日关闭",
+              "type": "button"
+            },
+            {
+              "text": "关闭公告",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "",
+              "type": "text",
+              "placeholder": ""
+            }
+          ]
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "定价页": {
+        "title": "New API",
+        "url": "https://zzztoken.cn/pricing",
+        "text_length": 1587,
+        "text": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n筛选\n重置\n供应商\n全部供应商\n17\nMiniMax\n4\nOpenAI\n5\nXiaomi Token Plan (Singapore)\n8\n可用令牌分组\n全部分组\ndefault\n1x\nvip\n1x\n计费类型\n全部类型\n17\n按量计费\n0\n按次计费\n17\n标签\n全部标签\n17\n194k\n1\n1m\n2\n204.8k\n3\naudio\n1\nfiles\n2\nopen weights\n6\nreasoning\n5\ntools\n6\nvision\n1\n端点类型\n全部端点\n17\nanthropic\n4\nopenai\n17\n全部供应商\n共 17 个模型\n\n查看所有可用的AI模型供应商，包括众多知名供应商的模型。\n\n复制\n充值价格显示\n倍率\n表格视图\nM\ngpt-5.4\n模型价格 $0.200 / 次\n\n按次计费\ngpt-5.4-T\n模型价格 $0.330 / 次\n\n官方高速通道，价格较高\n\n按次计费\ngpt-5.5\n模型价格 $0.230 / 次\n\n按次计费\ngpt-5.5-T\n模型价格 $0.350 / 次\n\n官方高速通道，价格较高\n\n按次计费\ngpt-image-2\n模型价格 $0.500 / 次\n\n地表最强文生图模型\n\n按次计费\nMI\nmimo-v2-omni\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2-pro\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2-tts\n模型价格 $0.000 / 次\n\n按次计费\nX\nmimo-v2.5\n模型价格 $0.000 / 次\n\nMiMo-V2.5 is an AI model provided by xiaomi-token-plan-sgp.\n\n按次计费\nReasoning\nTools\nFiles\n+4\nX\nmimo-v2.5-pro\n模型价格 $0.000 / 次\n\nMiMo-V2.5-Pro is an AI model provided by xiaomi-token-plan-sgp.\n\n按次计费\nReasoning\nTools\nFiles\n+2\nMI\nmimo-v2.5-tts\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2.5-tts-voiceclone\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2.5-tts-voicedesign\n模型价格 $0.000 / 次\n\n按次计费\nMiniMax-M2.5\n模型价格 $0.010 / 次\n\nMiniMax M2.5 is an AI model provided by vultr.\n\n按次计费\nTools\nOpen Weights\n194K\nMiniMax-M2.5-highspeed\n模型价格 $0.010 / 次\n\nMiniMax-M2.5-highspeed is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\nMiniMax-M2.7\n模型价格 $0.010 / 次\n\nMiniMax-M2.7 is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\nMiniMax-M2.7-highspeed\n模型价格 $0.010 / 次\n\nMiniMax-M2.7-highspeed is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\n1\n每页条数：20",
+        "interactions": {
+          "links": [
+            {
+              "text": "New API",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "首页",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "控制台",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://zzztoken.cn/pricing"
+            },
+            {
+              "text": "登录",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "注册",
+              "href": "https://zzztoken.cn/register"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "注册",
+              "type": "button"
+            },
+            {
+              "text": "重置",
+              "type": "button"
+            },
+            {
+              "text": "全部供应商\n17",
+              "type": "button"
+            },
+            {
+              "text": "MiniMax\n4",
+              "type": "button"
+            },
+            {
+              "text": "OpenAI\n5",
+              "type": "button"
+            },
+            {
+              "text": "Xiaomi Token Plan (Singapore)\n8",
+              "type": "button"
+            },
+            {
+              "text": "全部分组",
+              "type": "button"
+            },
+            {
+              "text": "default\n1x",
+              "type": "button"
+            },
+            {
+              "text": "vip\n1x",
+              "type": "button"
+            },
+            {
+              "text": "全部类型\n17",
+              "type": "button"
+            },
+            {
+              "text": "按量计费\n0",
+              "type": "button"
+            },
+            {
+              "text": "按次计费\n17",
+              "type": "button"
+            },
+            {
+              "text": "全部标签\n17",
+              "type": "button"
+            },
+            {
+              "text": "194k\n1",
+              "type": "button"
+            },
+            {
+              "text": "1m\n2",
+              "type": "button"
+            },
+            {
+              "text": "204.8k\n3",
+              "type": "button"
+            },
+            {
+              "text": "audio\n1",
+              "type": "button"
+            },
+            {
+              "text": "files\n2",
+              "type": "button"
+            },
+            {
+              "text": "open weights\n6",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "",
+              "type": "text",
+              "placeholder": "模糊搜索模型名称"
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            }
+          ]
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "注册页": {
+        "title": "New API",
+        "url": "https://zzztoken.cn/register",
+        "text_length": 99,
+        "text": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\nNew API\n注 册\n用户名\n密码\n确认密码\n注册\n已有账户？ 登录\n© 2026 New API. 版权所有\n设计与开发由 New API",
+        "interactions": {
+          "links": [
+            {
+              "text": "New API",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "首页",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "控制台",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://zzztoken.cn/pricing"
+            },
+            {
+              "text": "登录",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "注册",
+              "href": "https://zzztoken.cn/register"
+            },
+            {
+              "text": "登录",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "New API",
+              "href": "https://github.com/QuantumNous/new-api"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "注册",
+              "type": "button"
+            },
+            {
+              "text": "注册",
+              "type": "submit"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "请输入用户名"
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "输入密码，最短 8 位，最长 20 位"
+            },
+            {
+              "name": "password2",
+              "type": "password",
+              "placeholder": "确认密码"
+            }
+          ]
+        },
+        "has_login_form": true,
+        "has_register_form": false
+      },
+      "登录页": {
+        "title": "New API",
+        "url": "https://zzztoken.cn/login",
+        "text_length": 103,
+        "text": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\nNew API\n登 录\n用户名或邮箱\n密码\n继续\n忘记密码？\n没有账户？ 注册\n© 2026 New API. 版权所有\n设计与开发由 New API",
+        "interactions": {
+          "links": [
+            {
+              "text": "New API",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "首页",
+              "href": "https://zzztoken.cn/"
+            },
+            {
+              "text": "控制台",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://zzztoken.cn/pricing"
+            },
+            {
+              "text": "登录",
+              "href": "https://zzztoken.cn/login"
+            },
+            {
+              "text": "注册",
+              "href": "https://zzztoken.cn/register"
+            },
+            {
+              "text": "注册",
+              "href": "https://zzztoken.cn/register"
+            },
+            {
+              "text": "New API",
+              "href": "https://github.com/QuantumNous/new-api"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "注册",
+              "type": "button"
+            },
+            {
+              "text": "继续",
+              "type": "submit"
+            },
+            {
+              "text": "忘记密码？",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "请输入您的用户名或邮箱地址"
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "请输入您的密码"
+            }
+          ]
+        },
+        "has_login_form": true,
+        "has_register_form": true
+      }
+    }
+  },
+  "api2d": {
+    "name": "api2d",
+    "url": "https://api2d.com",
+    "pages": {
+      "首页": {
+        "title": "API2D",
+        "url": "https://api2d.com/",
+        "text_length": 1340,
+        "text": "我们做什么\n可用应用\n计费\n开通\nFAQ\nAPI文档\n登录 · 注册\n像用电一样用API\n注册、充值、填Key即用\n在|\n一分钟开通\n新手教学视频\nAPI2D做什么\n为用户提供无需关心技术、「填Key即用」的省心体验；为开发者提供参数兼容的全球精选API，及云端增强\nAI API\n内容安全\nChat API\nImage API\n检索增强\n工具支持\nAPI2D API\nAPI2D Key / Forward Key\nOpenAI\nStableDiffusion\n腾讯云\nClaude\n向量数据库\nTools\nApi2D\n大量SDK/AI应用\n😃 用户\nReact Flow\n可用应用\n支持填写API URL的GPT3.5/4应用基本都可以使用 API2D 的 API，以下是其中很小一部分\n聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署\n聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便\n聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad\n聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载\n代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码\n翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文\n工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点\n工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4\n计费说明\n无需昂贵的月费，API2D按实际使用的Token数量收费，聊天接口价格约为OpenAI的1.5倍（3.5元充值档位除外）。\n✲ 每次调用最低消耗1P，命中缓存免费。重复率高的聊天场景，甚至比OpenAI官方接口更省钱\n虽然Token和字符数并非一一对应，但你可以通过Token计算器来估算费用\n✲ 很多聊天工具为了让GPT了解上下文，会发送聊天记录从而导致费用增加。建议换话题时新建对话或者清空历史。\n一分钟开通\n简单三步 —— 注册、充值、复制Key\n1\n2\n3\n立刻注册\nFAQ\n哪些软件、网站和SDK可以使用API2D？\n\n所有使用OpenAI接口，又支持设置自定义API域名/地址的软件、网站和SDK都可以使用API2D。您可以在登录后左侧菜单的「兼容应用」页面找到数十种应用的使用教程。\n\nAPI2D 如何收费？\nAPI2D 支持哪些模型和接口？\nAPI2D 是否支持哪些充值方式？\n为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？\n我可以代理销售你们的API吗？\n为什么 GPT-4 不知道自己是 GPT-4？\n点数有效期过期后会如何消失吗？\n支付成功但点数没有更新怎么办？\n为什么多次请求返回的内容是一样的？\nAPI2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？\n小狐狸平台报错【key 已用尽，请等待平台处理】\nlangchain 设置\nAPI2D.com © 版权所有\nAPI文档\n·\n联系我们",
+        "interactions": {
+          "links": [
+            {
+              "text": "我们做什么",
+              "href": "https://api2d.com/#product"
+            },
+            {
+              "text": "可用应用",
+              "href": "https://api2d.com/#application"
+            },
+            {
+              "text": "计费",
+              "href": "https://api2d.com/#pricing"
+            },
+            {
+              "text": "开通",
+              "href": "https://api2d.com/#start"
+            },
+            {
+              "text": "FAQ",
+              "href": "https://api2d.com/#faq"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "一分钟开通",
+              "href": "https://api2d.com/#start"
+            },
+            {
+              "text": "新手教学视频",
+              "href": "https://www.bilibili.com/video/BV1Ds4y177W6/"
+            },
+            {
+              "text": "API2D做什么",
+              "href": ""
+            },
+            {
+              "text": "React Flow",
+              "href": "https://reactflow.dev/"
+            },
+            {
+              "text": "可用应用",
+              "href": ""
+            },
+            {
+              "text": "聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署",
+              "href": "https://a.ftqq.com/2023/04/11/chatchan/"
+            },
+            {
+              "text": "聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便",
+              "href": "https://a.ftqq.com/2023/04/19/botjun/"
+            },
+            {
+              "text": "聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad",
+              "href": "https://www.bilibili.com/video/BV1pV4y1f7A6/"
+            },
+            {
+              "text": "聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载",
+              "href": "https://www.bilibili.com/video/BV1zT411p7dg"
+            },
+            {
+              "text": "代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码",
+              "href": "https://a.ftqq.com/2023/04/20/chatgpt-vscode/"
+            },
+            {
+              "text": "翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文",
+              "href": "https://a.ftqq.com/2023/04/16/immersive-translate/"
+            },
+            {
+              "text": "工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点",
+              "href": "https://www.bilibili.com/video/BV1bo4y1h7Hb"
+            },
+            {
+              "text": "工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4",
+              "href": "https://r.ftqq.com/gpt-bat/"
+            },
+            {
+              "text": "计费说明",
+              "href": ""
+            },
+            {
+              "text": "Token计算器",
+              "href": "https://tiktokenizer-api2d.vercel.app/"
+            },
+            {
+              "text": "一分钟开通",
+              "href": ""
+            },
+            {
+              "text": "FAQ",
+              "href": ""
+            },
+            {
+              "text": "兼容应用",
+              "href": "https://api2d.com/wiki/app"
+            },
+            {
+              "text": "点数计算器",
+              "href": "https://token-tool-backup-1252305880.cos.ap-guangzhou.myqcloud.com/en.html"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "为其添加文档检索增强、搜索增强等功能",
+              "href": "https://www.bilibili.com/video/BV1UP411z7Eo/"
+            },
+            {
+              "text": "我的资料",
+              "href": "https://api2d.com/profile"
+            },
+            {
+              "text": "代理商功能",
+              "href": "https://www.bilibili.com/video/BV17a4y1P7dJ"
+            },
+            {
+              "text": "指定默认模型、添加内置的搜索、绘图",
+              "href": "https://www.bilibili.com/video/BV1UP411z7Eo/"
+            },
+            {
+              "text": "自定义API",
+              "href": "https://www.bilibili.com/video/BV12z4y1e7Uq/"
+            },
+            {
+              "text": "官网链接",
+              "href": "https://platform.openai.com/docs/models/gpt-4"
+            },
+            {
+              "text": "admin@api2d.com",
+              "href": "mailto:admin@api2d.com"
+            },
+            {
+              "text": "解决方法",
+              "href": "https://api2d.com/wiki/doc#xiaohuli"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "联系我们",
+              "href": "https://support.qq.com/product/544571"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "菜单",
+              "type": "button"
+            },
+            {
+              "text": "登录 · 注册",
+              "type": "button"
+            },
+            {
+              "text": "一分钟开通",
+              "type": "button"
+            },
+            {
+              "text": "新手教学视频",
+              "type": "button"
+            },
+            {
+              "text": "1",
+              "type": "submit"
+            },
+            {
+              "text": "2",
+              "type": "submit"
+            },
+            {
+              "text": "3",
+              "type": "submit"
+            },
+            {
+              "text": "立刻注册",
+              "type": "button"
+            },
+            {
+              "text": "哪些软件、网站和SDK可以使用API2D？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 如何收费？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 支持哪些模型和接口？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 是否支持哪些充值方式？",
+              "type": "button"
+            },
+            {
+              "text": "为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？",
+              "type": "button"
+            },
+            {
+              "text": "我可以代理销售你们的API吗？",
+              "type": "button"
+            },
+            {
+              "text": "为什么 GPT-4 不知道自己是 GPT-4？",
+              "type": "button"
+            },
+            {
+              "text": "点数有效期过期后会如何消失吗？",
+              "type": "button"
+            },
+            {
+              "text": "支付成功但点数没有更新怎么办？",
+              "type": "button"
+            },
+            {
+              "text": "为什么多次请求返回的内容是一样的？",
+              "type": "button"
+            },
+            {
+              "text": "API2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？",
+              "type": "button"
+            },
+            {
+              "text": "小狐狸平台报错【key 已用尽，请等待平台处理】",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "定价页": {
+        "title": "API2D",
+        "url": "https://api2d.com/pricing",
+        "text_length": 1349,
+        "text": "我们做什么\n可用应用\n计费\n开通\nFAQ\nAPI文档\n登录 · 注册\n像用电一样用API\n注册、充值、填Key即用\n在AI时代，为每个人|\n一分钟开通\n新手教学视频\nAPI2D做什么\n为用户提供无需关心技术、「填Key即用」的省心体验；为开发者提供参数兼容的全球精选API，及云端增强\nAI API\n内容安全\nChat API\nImage API\n检索增强\n工具支持\nAPI2D API\nAPI2D Key / Forward Key\nOpenAI\nStableDiffusion\n腾讯云\nClaude\n向量数据库\nTools\nApi2D\n大量SDK/AI应用\n😃 用户\nReact Flow\n可用应用\n支持填写API URL的GPT3.5/4应用基本都可以使用 API2D 的 API，以下是其中很小一部分\n聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署\n聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便\n聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad\n聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载\n代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码\n翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文\n工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点\n工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4\n计费说明\n无需昂贵的月费，API2D按实际使用的Token数量收费，聊天接口价格约为OpenAI的1.5倍（3.5元充值档位除外）。\n✲ 每次调用最低消耗1P，命中缓存免费。重复率高的聊天场景，甚至比OpenAI官方接口更省钱\n虽然Token和字符数并非一一对应，但你可以通过Token计算器来估算费用\n✲ 很多聊天工具为了让GPT了解上下文，会发送聊天记录从而导致费用增加。建议换话题时新建对话或者清空历史。\n一分钟开通\n简单三步 —— 注册、充值、复制Key\n1\n2\n3\n立刻注册\nFAQ\n哪些软件、网站和SDK可以使用API2D？\n\n所有使用OpenAI接口，又支持设置自定义API域名/地址的软件、网站和SDK都可以使用API2D。您可以在登录后左侧菜单的「兼容应用」页面找到数十种应用的使用教程。\n\nAPI2D 如何收费？\nAPI2D 支持哪些模型和接口？\nAPI2D 是否支持哪些充值方式？\n为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？\n我可以代理销售你们的API吗？\n为什么 GPT-4 不知道自己是 GPT-4？\n点数有效期过期后会如何消失吗？\n支付成功但点数没有更新怎么办？\n为什么多次请求返回的内容是一样的？\nAPI2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？\n小狐狸平台报错【key 已用尽，请等待平台处理】\nlangchain 设置\nAPI2D.com © 版权所有\nAPI文档\n·\n联系我们",
+        "interactions": {
+          "links": [
+            {
+              "text": "我们做什么",
+              "href": "https://api2d.com/pricing#product"
+            },
+            {
+              "text": "可用应用",
+              "href": "https://api2d.com/pricing#application"
+            },
+            {
+              "text": "计费",
+              "href": "https://api2d.com/pricing#pricing"
+            },
+            {
+              "text": "开通",
+              "href": "https://api2d.com/pricing#start"
+            },
+            {
+              "text": "FAQ",
+              "href": "https://api2d.com/pricing#faq"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "一分钟开通",
+              "href": "https://api2d.com/pricing#start"
+            },
+            {
+              "text": "新手教学视频",
+              "href": "https://www.bilibili.com/video/BV1Ds4y177W6/"
+            },
+            {
+              "text": "API2D做什么",
+              "href": ""
+            },
+            {
+              "text": "React Flow",
+              "href": "https://reactflow.dev/"
+            },
+            {
+              "text": "可用应用",
+              "href": ""
+            },
+            {
+              "text": "聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署",
+              "href": "https://a.ftqq.com/2023/04/11/chatchan/"
+            },
+            {
+              "text": "聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便",
+              "href": "https://a.ftqq.com/2023/04/19/botjun/"
+            },
+            {
+              "text": "聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad",
+              "href": "https://www.bilibili.com/video/BV1pV4y1f7A6/"
+            },
+            {
+              "text": "聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载",
+              "href": "https://www.bilibili.com/video/BV1zT411p7dg"
+            },
+            {
+              "text": "代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码",
+              "href": "https://a.ftqq.com/2023/04/20/chatgpt-vscode/"
+            },
+            {
+              "text": "翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文",
+              "href": "https://a.ftqq.com/2023/04/16/immersive-translate/"
+            },
+            {
+              "text": "工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点",
+              "href": "https://www.bilibili.com/video/BV1bo4y1h7Hb"
+            },
+            {
+              "text": "工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4",
+              "href": "https://r.ftqq.com/gpt-bat/"
+            },
+            {
+              "text": "计费说明",
+              "href": ""
+            },
+            {
+              "text": "Token计算器",
+              "href": "https://tiktokenizer-api2d.vercel.app/"
+            },
+            {
+              "text": "一分钟开通",
+              "href": ""
+            },
+            {
+              "text": "FAQ",
+              "href": ""
+            },
+            {
+              "text": "兼容应用",
+              "href": "https://api2d.com/wiki/app"
+            },
+            {
+              "text": "点数计算器",
+              "href": "https://token-tool-backup-1252305880.cos.ap-guangzhou.myqcloud.com/en.html"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "为其添加文档检索增强、搜索增强等功能",
+              "href": "https://www.bilibili.com/video/BV1UP411z7Eo/"
+            },
+            {
+              "text": "我的资料",
+              "href": "https://api2d.com/profile"
+            },
+            {
+              "text": "代理商功能",
+              "href": "https://www.bilibili.com/video/BV17a4y1P7dJ"
+            },
+            {
+              "text": "指定默认模型、添加内置的搜索、绘图",
+              "href": "https://www.bilibili.com/video/BV1UP411z7Eo/"
+            },
+            {
+              "text": "自定义API",
+              "href": "https://www.bilibili.com/video/BV12z4y1e7Uq/"
+            },
+            {
+              "text": "官网链接",
+              "href": "https://platform.openai.com/docs/models/gpt-4"
+            },
+            {
+              "text": "admin@api2d.com",
+              "href": "mailto:admin@api2d.com"
+            },
+            {
+              "text": "解决方法",
+              "href": "https://api2d.com/wiki/doc#xiaohuli"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "联系我们",
+              "href": "https://support.qq.com/product/544571"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "菜单",
+              "type": "button"
+            },
+            {
+              "text": "登录 · 注册",
+              "type": "button"
+            },
+            {
+              "text": "一分钟开通",
+              "type": "button"
+            },
+            {
+              "text": "新手教学视频",
+              "type": "button"
+            },
+            {
+              "text": "1",
+              "type": "submit"
+            },
+            {
+              "text": "2",
+              "type": "submit"
+            },
+            {
+              "text": "3",
+              "type": "submit"
+            },
+            {
+              "text": "立刻注册",
+              "type": "button"
+            },
+            {
+              "text": "哪些软件、网站和SDK可以使用API2D？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 如何收费？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 支持哪些模型和接口？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 是否支持哪些充值方式？",
+              "type": "button"
+            },
+            {
+              "text": "为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？",
+              "type": "button"
+            },
+            {
+              "text": "我可以代理销售你们的API吗？",
+              "type": "button"
+            },
+            {
+              "text": "为什么 GPT-4 不知道自己是 GPT-4？",
+              "type": "button"
+            },
+            {
+              "text": "点数有效期过期后会如何消失吗？",
+              "type": "button"
+            },
+            {
+              "text": "支付成功但点数没有更新怎么办？",
+              "type": "button"
+            },
+            {
+              "text": "为什么多次请求返回的内容是一样的？",
+              "type": "button"
+            },
+            {
+              "text": "API2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？",
+              "type": "button"
+            },
+            {
+              "text": "小狐狸平台报错【key 已用尽，请等待平台处理】",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "FAQ": {
+        "title": "API2D",
+        "url": "https://api2d.com/pricing",
+        "text_length": 1349,
+        "text": "我们做什么\n可用应用\n计费\n开通\nFAQ\nAPI文档\n登录 · 注册\n像用电一样用API\n注册、充值、填Key即用\n在AI时代，为每个人|\n一分钟开通\n新手教学视频\nAPI2D做什么\n为用户提供无需关心技术、「填Key即用」的省心体验；为开发者提供参数兼容的全球精选API，及云端增强\nAI API\n内容安全\nChat API\nImage API\n检索增强\n工具支持\nAPI2D API\nAPI2D Key / Forward Key\nOpenAI\nStableDiffusion\n腾讯云\nClaude\n向量数据库\nTools\nApi2D\n大量SDK/AI应用\n😃 用户\nReact Flow\n可用应用\n支持填写API URL的GPT3.5/4应用基本都可以使用 API2D 的 API，以下是其中很小一部分\n聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署\n聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便\n聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad\n聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载\n代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码\n翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文\n工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点\n工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4\n计费说明\n无需昂贵的月费，API2D按实际使用的Token数量收费，聊天接口价格约为OpenAI的1.5倍（3.5元充值档位除外）。\n✲ 每次调用最低消耗1P，命中缓存免费。重复率高的聊天场景，甚至比OpenAI官方接口更省钱\n虽然Token和字符数并非一一对应，但你可以通过Token计算器来估算费用\n✲ 很多聊天工具为了让GPT了解上下文，会发送聊天记录从而导致费用增加。建议换话题时新建对话或者清空历史。\n一分钟开通\n简单三步 —— 注册、充值、复制Key\n1\n2\n3\n立刻注册\nFAQ\n哪些软件、网站和SDK可以使用API2D？\n\n所有使用OpenAI接口，又支持设置自定义API域名/地址的软件、网站和SDK都可以使用API2D。您可以在登录后左侧菜单的「兼容应用」页面找到数十种应用的使用教程。\n\nAPI2D 如何收费？\nAPI2D 支持哪些模型和接口？\nAPI2D 是否支持哪些充值方式？\n为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？\n我可以代理销售你们的API吗？\n为什么 GPT-4 不知道自己是 GPT-4？\n点数有效期过期后会如何消失吗？\n支付成功但点数没有更新怎么办？\n为什么多次请求返回的内容是一样的？\nAPI2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？\n小狐狸平台报错【key 已用尽，请等待平台处理】\nlangchain 设置\nAPI2D.com © 版权所有\nAPI文档\n·\n联系我们",
+        "interactions": {
+          "links": [
+            {
+              "text": "我们做什么",
+              "href": "https://api2d.com/pricing#product"
+            },
+            {
+              "text": "可用应用",
+              "href": "https://api2d.com/pricing#application"
+            },
+            {
+              "text": "计费",
+              "href": "https://api2d.com/pricing#pricing"
+            },
+            {
+              "text": "开通",
+              "href": "https://api2d.com/pricing#start"
+            },
+            {
+              "text": "FAQ",
+              "href": "https://api2d.com/pricing#faq"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "一分钟开通",
+              "href": "https://api2d.com/pricing#start"
+            },
+            {
+              "text": "新手教学视频",
+              "href": "https://www.bilibili.com/video/BV1Ds4y177W6/"
+            },
+            {
+              "text": "API2D做什么",
+              "href": ""
+            },
+            {
+              "text": "React Flow",
+              "href": "https://reactflow.dev/"
+            },
+            {
+              "text": "可用应用",
+              "href": ""
+            },
+            {
+              "text": "聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署",
+              "href": "https://a.ftqq.com/2023/04/11/chatchan/"
+            },
+            {
+              "text": "聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便",
+              "href": "https://a.ftqq.com/2023/04/19/botjun/"
+            },
+            {
+              "text": "聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad",
+              "href": "https://www.bilibili.com/video/BV1pV4y1f7A6/"
+            },
+            {
+              "text": "聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载",
+              "href": "https://www.bilibili.com/video/BV1zT411p7dg"
+            },
+            {
+              "text": "代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码",
+              "href": "https://a.ftqq.com/2023/04/20/chatgpt-vscode/"
+            },
+            {
+              "text": "翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文",
+              "href": "https://a.ftqq.com/2023/04/16/immersive-translate/"
+            },
+            {
+              "text": "工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点",
+              "href": "https://www.bilibili.com/video/BV1bo4y1h7Hb"
+            },
+            {
+              "text": "工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4",
+              "href": "https://r.ftqq.com/gpt-bat/"
+            },
+            {
+              "text": "计费说明",
+              "href": ""
+            },
+            {
+              "text": "Token计算器",
+              "href": "https://tiktokenizer-api2d.vercel.app/"
+            },
+            {
+              "text": "一分钟开通",
+              "href": ""
+            },
+            {
+              "text": "FAQ",
+              "href": ""
+            },
+            {
+              "text": "兼容应用",
+              "href": "https://api2d.com/wiki/app"
+            },
+            {
+              "text": "点数计算器",
+              "href": "https://token-tool-backup-1252305880.cos.ap-guangzhou.myqcloud.com/en.html"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "为其添加文档检索增强、搜索增强等功能",
+              "href": "https://www.bilibili.com/video/BV1UP411z7Eo/"
+            },
+            {
+              "text": "我的资料",
+              "href": "https://api2d.com/profile"
+            },
+            {
+              "text": "代理商功能",
+              "href": "https://www.bilibili.com/video/BV17a4y1P7dJ"
+            },
+            {
+              "text": "指定默认模型、添加内置的搜索、绘图",
+              "href": "https://www.bilibili.com/video/BV1UP411z7Eo/"
+            },
+            {
+              "text": "自定义API",
+              "href": "https://www.bilibili.com/video/BV12z4y1e7Uq/"
+            },
+            {
+              "text": "官网链接",
+              "href": "https://platform.openai.com/docs/models/gpt-4"
+            },
+            {
+              "text": "admin@api2d.com",
+              "href": "mailto:admin@api2d.com"
+            },
+            {
+              "text": "解决方法",
+              "href": "https://api2d.com/wiki/doc#xiaohuli"
+            },
+            {
+              "text": "API文档",
+              "href": "https://api2d-doc.apifox.cn/"
+            },
+            {
+              "text": "联系我们",
+              "href": "https://support.qq.com/product/544571"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "菜单",
+              "type": "button"
+            },
+            {
+              "text": "登录 · 注册",
+              "type": "button"
+            },
+            {
+              "text": "一分钟开通",
+              "type": "button"
+            },
+            {
+              "text": "新手教学视频",
+              "type": "button"
+            },
+            {
+              "text": "1",
+              "type": "submit"
+            },
+            {
+              "text": "2",
+              "type": "submit"
+            },
+            {
+              "text": "3",
+              "type": "submit"
+            },
+            {
+              "text": "立刻注册",
+              "type": "button"
+            },
+            {
+              "text": "哪些软件、网站和SDK可以使用API2D？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 如何收费？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 支持哪些模型和接口？",
+              "type": "button"
+            },
+            {
+              "text": "API2D 是否支持哪些充值方式？",
+              "type": "button"
+            },
+            {
+              "text": "为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？",
+              "type": "button"
+            },
+            {
+              "text": "我可以代理销售你们的API吗？",
+              "type": "button"
+            },
+            {
+              "text": "为什么 GPT-4 不知道自己是 GPT-4？",
+              "type": "button"
+            },
+            {
+              "text": "点数有效期过期后会如何消失吗？",
+              "type": "button"
+            },
+            {
+              "text": "支付成功但点数没有更新怎么办？",
+              "type": "button"
+            },
+            {
+              "text": "为什么多次请求返回的内容是一样的？",
+              "type": "button"
+            },
+            {
+              "text": "API2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？",
+              "type": "button"
+            },
+            {
+              "text": "小狐狸平台报错【key 已用尽，请等待平台处理】",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      }
+    }
+  },
+  "aihubmix": {
+    "name": "aihubmix",
+    "url": "https://aihubmix.com",
+    "pages": {
+      "首页": {
+        "title": "AIHubMix",
+        "url": "https://aihubmix.com/",
+        "text_length": 13458,
+        "text": "AIHubMix\nModels\nPlayground\nAppStore\nDocs\nSkills Registry\nEnglish\nSign in\nSign Up\nOne Gateway, Infinite Models\nAccess every major LLM through a single, unified interface. Build smarter, faster.\nDocs\nGo\nFull Model Coverage\nUnified API, Flexible Model Choice\nChat Completions\nMessages\nResponses\ncurl https://aihubmix.com/v1/messages \\\n  -H \"x-api-key: sk-***\" \\\n  -H \"anthropic-version: 2023-06-01\" \\\n  -H \"content-type: application/json\" \\\n  -d '{\n    \"model\": \"claude-opus-4-7\", \"max_tokens\": 1024,\n    \"messages\": [{\"role\":\"user\",\"content\":\"Hi\"}]}'  # claude-sonnet-4-7 / claude-haiku-4-7\nBoundless Concurrency, Always-On\nBuild a Thriving AI Ecosystem\nDiscover top picks from our growing community of apps. Enjoy all models (except Claude series) with 10% off—new apps joining all the time.\nAI SDK\nHelpKnow\nCherry Studio\nDify\nTiktok\n...\nGet 10% Off\nTop Models\nTokens\nRequests\nAllcoding-glm-5gpt-4o-minigpt-5.4gemini-3-flash-previewcoding-glm-5.1claude-sonnet-4-6deepseek-v4-flashgemini-3.1-pro-previewdeep-deepseek-v4-flashgpt-5.5claude-opus-4-6deepseek-chatcoding-glm-4.7gemini-2.5-flash-liteglm-5claude-opus-4-7qwen3.5-plusgpt-5.4-minigpt-5-minigemini-2.5-flash\nTop this week\nTop this month\nTrending\nManual\n1、coding-glm-5\n571.5B tokens\n2、gpt-4o-mini\n430.5B tokens\n3、gpt-5.4\n337.0B tokens\n4、gemini-3-flash-preview\n312.8B tokens\n5、coding-glm-5.1\n308.1B tokens\n6、claude-sonnet-4-6\n255.7B tokens\n7、deepseek-v4-flash\n245.2B tokens\n8、gemini-3.1-pro-preview\n233.9B tokens\n9、deep-deepseek-v4-flash\n214.1B tokens\n10、gpt-5.5\n212.7B tokens\nExpand\nAIHubMix\n\n© 2023 - 2026 AIHubMix, LLC\n\nProduct\nModels\nPricing\nSkills\nCompany\nData Privacy\nPrivacy\nTerms of Service\nSupport\nDeveloper\nDocumentation\nAPI Reference\nStatus\nConnect\nX\nGitHub\nBusiness\nNotice\n\nMay 21:model added: qwen3.7-max\n\nMay 20:model added: gemini-3.5-flash\n\nMay 18:model added: gpt-5.5-pro\n\nMay 10:model added: ernie-5.1,ernie-5.0,mimo-v2-omni-free,xiaomi-mimo-v2-pro-free,xiaomi-mimo-v2.5-free,xiaomi-mimo-v2.5-pro-free\n\nMay 8:model added: gemini-3.1-flash-lite,doubao-seed-2-0-lite-260428,doubao-seed-2-0-mini-260428\n\nMay 7:model added: gpt-chat-latest\n\nMay 1:model added: grok-4.3.grok-4.3\n\nApril 25: model added:happyhorse-1.0-t2v,happyhorse-1.0-i2v,happyhorse-1.0-r2v,happyhorse-1.0-video-edit\n\nApril 25: model added:gpt-5.5\n\nApril 24: model added:deepseek-v4-flash,deepseek-v4-pro,deepseek-v4-flash-think\n\nApril 23: model added:xiaomi-mimo-v2.5-pro,xiaomi-mimo-v2.5\n\nApril 22: model added:gpt-image-2,cohere-rerank-v4.0-pro,cohere-rerank-v4.0-fast\n\nApril 21: model added:qwen3.6-max-preview\n\nApril 20: model added:kimi-k2.6,qwen3.6-flash,qwen3.6-35b-a3b\n\nApril 16:model added: claude-opus-4-7-think,claude-opus-4-7\n\nApril 8: model added:glm-5.1\n\nApril 4: model added:wan2.7-t2v,wan2.7-i2v,wan2.7-r2v,wan2.7-videoedit\n\nApril 2: model added:glm-5v-turbo,qwen3.6-plus,doubao-seedance-2-0-fast-260128,doubao-seedance-2-0-fast-260128\n\nApril 1: model added:glm-ocr.\n\nMarch 22: Added a new open-source tool: wechat-agent-sdk, which makes it simple to connect any AI to WeChat. GitHub: https://github.com/AIhubmix/wechat-agent-sdk.\n\nMarch 22: model added:：minimax-m2.7\n\nMarch 19: model added:mimo-v2-pro,mimo-v2-omni\n\nMarch 18: model added: GPT-5.4 mini,GPT-5.4 nano\n\nMarch 16: model added:glm-5-turbo\n\n﻿March 15:AIHubmix has added edge-node request routing that automatically assigns the server location nearest to you. This feature is now available for preview at api.aihubmix.com. If your API requests usually feel slow or occasionally time out, try changing the base URL to api.aihubmix.com.\n\nMarch 12: model added:nvidia-nemotron-3-super-120b-a12b\n\nMarch 10: Added a unified Responses interface, which can be used to call models such as GPT, Claude, Gemini, GLM, etc.﻿\n\nMarch 7:Temporarily take the OpenAI Pro series off sale; it will be restored next week.\n\nMarch 1: model added:gemini-3.1-flash-lite-preview\n\nMarch 2: The Status page is now live at https://status.aihubmix.com/, offering real-time system monitoring and access to historical incident records. Subscribe to receive automatic incident notifications and live updates.\n\nMarch 1: Google will discontinue Gemini 3 Pro Preview on March 9. At 11:00 PM (UTC−8) on March 8, traffic will be automatically rerouted to Gemini 3.1 Pro Preview.\n\nMarch 1: model added:doubao-seedream-5.0-lite\n\nFebruary 25: model added:gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview-free\n\nFebruary 25: model added:gpt-5.3-codex,qwen3.5-flash,qwen3.5-122b-a10b,qwen3.5-27b,qwen3.5-35b-a3b\n\nFebruary 21: model added:qwen3-coder-next\n\nFebruary 20: model added:jina-embeddings-v5-text-nano,jina-embeddings-v5-text-small,gemini-3.1-pro-preview-customtools\n\nFebruary 19: model added:gemini-3.1-pro-preview\n\nFebruary 18: model added:claude-sonnet-4-6,claude-sonnet-4-6-think\n\nFebruary 16: model added:qwen3.5-plus,qwen3.5-397b-a17b\n\nFebruary 14: model added:doubao-seed-2-0-pro,doubao-seed-2-0-code-preview,doubao-seed-2-0-lite,doubao-seed-2-0-mini\n\nFebruary 8: Model deprecation notice — OpenAI will ",
+        "interactions": {
+          "links": [
+            {
+              "text": "Docs",
+              "href": "https://docs.aihubmix.com/en"
+            },
+            {
+              "text": "Models",
+              "href": "https://aihubmix.com/models"
+            },
+            {
+              "text": "Pricing",
+              "href": "https://aihubmix.com/models"
+            },
+            {
+              "text": "Skills",
+              "href": "https://skills.aihubmix.com/en/"
+            },
+            {
+              "text": "Data Privacy",
+              "href": "https://docs.aihubmix.com/en/api/Data-Pravicy"
+            },
+            {
+              "text": "Privacy",
+              "href": "https://docs.aihubmix.com/en/terms-and-privacy/Privacy"
+            },
+            {
+              "text": "Terms of Service",
+              "href": "https://docs.aihubmix.com/en/terms-and-privacy/Terms"
+            },
+            {
+              "text": "Support",
+              "href": "https://console.aihubmix.com/support"
+            },
+            {
+              "text": "Documentation",
+              "href": "https://docs.aihubmix.com/en"
+            },
+            {
+              "text": "API Reference",
+              "href": "https://docs.aihubmix.com/en/quick-start"
+            },
+            {
+              "text": "Status",
+              "href": "https://status.aihubmix.com/"
+            },
+            {
+              "text": "X",
+              "href": "https://x.com/intent/follow?screen_name=AIHubMix"
+            },
+            {
+              "text": "GitHub",
+              "href": "https://github.com/AIhubmix"
+            },
+            {
+              "text": "Business",
+              "href": "mailto:business@aihubmix.com"
+            },
+            {
+              "text": "https://status.aihubmix.com/",
+              "href": "https://status.aihubmix.com/"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Sign in",
+              "type": "button"
+            },
+            {
+              "text": "Sign Up",
+              "type": "button"
+            },
+            {
+              "text": "Go",
+              "type": "button"
+            },
+            {
+              "text": "Chat Completions",
+              "type": "button"
+            },
+            {
+              "text": "Messages",
+              "type": "button"
+            },
+            {
+              "text": "Responses",
+              "type": "button"
+            },
+            {
+              "text": "Expand",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "",
+              "type": "search",
+              "placeholder": ""
+            },
+            {
+              "name": ":rv:",
+              "type": "radio",
+              "placeholder": ""
+            },
+            {
+              "name": ":rv:",
+              "type": "radio",
+              "placeholder": ""
+            },
+            {
+              "name": ":r10:",
+              "type": "radio",
+              "placeholder": ""
+            },
+            {
+              "name": ":r10:",
+              "type": "radio",
+              "placeholder": ""
+            },
+            {
+              "name": ":r10:",
+              "type": "radio",
+              "placeholder": ""
+            },
+            {
+              "name": ":r10:",
+              "type": "radio",
+              "placeholder": ""
+            }
+          ]
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "定价页": {
+        "title": "AIHubMix",
+        "url": "https://aihubmix.com/pricing",
+        "text_length": 12154,
+        "text": "AIHubMix\nModels\nPlayground\nAppStore\nDocs\nSkills Registry\nEnglish\nSign in\nSign Up\npage not exist\nThe page you are looking for does not exist or has been deleted. Please return to the homepage or contact the administrator.\nback to home\nAIHubMix\n\n© 2023 - 2026 AIHubMix, LLC\n\nProduct\nModels\nPricing\nSkills\nCompany\nData Privacy\nPrivacy\nTerms of Service\nSupport\nDeveloper\nDocumentation\nAPI Reference\nStatus\nConnect\nX\nGitHub\nBusiness\nNotice\n\nMay 21:model added: qwen3.7-max\n\nMay 20:model added: gemini-3.5-flash\n\nMay 18:model added: gpt-5.5-pro\n\nMay 10:model added: ernie-5.1,ernie-5.0,mimo-v2-omni-free,xiaomi-mimo-v2-pro-free,xiaomi-mimo-v2.5-free,xiaomi-mimo-v2.5-pro-free\n\nMay 8:model added: gemini-3.1-flash-lite,doubao-seed-2-0-lite-260428,doubao-seed-2-0-mini-260428\n\nMay 7:model added: gpt-chat-latest\n\nMay 1:model added: grok-4.3.grok-4.3\n\nApril 25: model added:happyhorse-1.0-t2v,happyhorse-1.0-i2v,happyhorse-1.0-r2v,happyhorse-1.0-video-edit\n\nApril 25: model added:gpt-5.5\n\nApril 24: model added:deepseek-v4-flash,deepseek-v4-pro,deepseek-v4-flash-think\n\nApril 23: model added:xiaomi-mimo-v2.5-pro,xiaomi-mimo-v2.5\n\nApril 22: model added:gpt-image-2,cohere-rerank-v4.0-pro,cohere-rerank-v4.0-fast\n\nApril 21: model added:qwen3.6-max-preview\n\nApril 20: model added:kimi-k2.6,qwen3.6-flash,qwen3.6-35b-a3b\n\nApril 16:model added: claude-opus-4-7-think,claude-opus-4-7\n\nApril 8: model added:glm-5.1\n\nApril 4: model added:wan2.7-t2v,wan2.7-i2v,wan2.7-r2v,wan2.7-videoedit\n\nApril 2: model added:glm-5v-turbo,qwen3.6-plus,doubao-seedance-2-0-fast-260128,doubao-seedance-2-0-fast-260128\n\nApril 1: model added:glm-ocr.\n\nMarch 22: Added a new open-source tool: wechat-agent-sdk, which makes it simple to connect any AI to WeChat. GitHub: https://github.com/AIhubmix/wechat-agent-sdk.\n\nMarch 22: model added:：minimax-m2.7\n\nMarch 19: model added:mimo-v2-pro,mimo-v2-omni\n\nMarch 18: model added: GPT-5.4 mini,GPT-5.4 nano\n\nMarch 16: model added:glm-5-turbo\n\n﻿March 15:AIHubmix has added edge-node request routing that automatically assigns the server location nearest to you. This feature is now available for preview at api.aihubmix.com. If your API requests usually feel slow or occasionally time out, try changing the base URL to api.aihubmix.com.\n\nMarch 12: model added:nvidia-nemotron-3-super-120b-a12b\n\nMarch 10: Added a unified Responses interface, which can be used to call models such as GPT, Claude, Gemini, GLM, etc.﻿\n\nMarch 7:Temporarily take the OpenAI Pro series off sale; it will be restored next week.\n\nMarch 1: model added:gemini-3.1-flash-lite-preview\n\nMarch 2: The Status page is now live at https://status.aihubmix.com/, offering real-time system monitoring and access to historical incident records. Subscribe to receive automatic incident notifications and live updates.\n\nMarch 1: Google will discontinue Gemini 3 Pro Preview on March 9. At 11:00 PM (UTC−8) on March 8, traffic will be automatically rerouted to Gemini 3.1 Pro Preview.\n\nMarch 1: model added:doubao-seedream-5.0-lite\n\nFebruary 25: model added:gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview-free\n\nFebruary 25: model added:gpt-5.3-codex,qwen3.5-flash,qwen3.5-122b-a10b,qwen3.5-27b,qwen3.5-35b-a3b\n\nFebruary 21: model added:qwen3-coder-next\n\nFebruary 20: model added:jina-embeddings-v5-text-nano,jina-embeddings-v5-text-small,gemini-3.1-pro-preview-customtools\n\nFebruary 19: model added:gemini-3.1-pro-preview\n\nFebruary 18: model added:claude-sonnet-4-6,claude-sonnet-4-6-think\n\nFebruary 16: model added:qwen3.5-plus,qwen3.5-397b-a17b\n\nFebruary 14: model added:doubao-seed-2-0-pro,doubao-seed-2-0-code-preview,doubao-seed-2-0-lite,doubao-seed-2-0-mini\n\nFebruary 8: Model deprecation notice — OpenAI will retire chatgpt-4o-latest on Feb 17, 2026. Requests will be automatically routed to gpt-4o-2024-11-20 after the shutdown\n\nFebruary 6: model added:claude-opus-4-6,claude-opus-4-6-think\n\nFebruary 2: model added: step-3.5-flash, step-3.5-flash-free\n\nJanuary 27:model added:kimi-k2.5,qwen3-max-2026-01-23\n\nJanuary 19:model added:glm-4.7-flash-free\n\nJanuary 13:model added:gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts\n\nDecember 23:model added:mimo-v2-flash,cc-glm-4.7,coding-glm-4.7,coding-glm-4.7-free,crush-glm-4.7-free,minimax-m2.1,coding-minimax-m2.1,coding-minimax-m2.1-free\n\nDecember 18: model added:mimo-v2-flash-free,doubao-seed-1-8\n\nDecember 17: model added:gpt-image-1.5,gemini-3-flash-preview\n\nDecember 15: New Feature: Google API Supports Files API\n\nDecember 12: model added:gpt-5.2,gpt-5.2-pro,gpt-5.2-chat-latest\n\nDecember 9: model added: deepseek-v3.2-fast,glm-4.6v\n\nDecember 2: model added: mistral-large-3,deepseek-math-v2,doubao-seedream-4-5\n\nDecember 2: model added: deepseek-v3.2, deepseek-v3.2-think\n\nDecember 1: model added: deepseek-v3.2-speciale\n\nNovember 27:model added: jimeng-3.0-pro, jimeng-3.0-720p, jimeng-3.0-1080p\n\nNovember 25: The login system was upgraded to support multiple sign-in methods, For any issues, please contact us.feedback@aihubmix.com\n\nNovember 25:mod",
+        "interactions": {
+          "links": [
+            {
+              "text": "Models",
+              "href": "https://aihubmix.com/models"
+            },
+            {
+              "text": "Pricing",
+              "href": "https://aihubmix.com/models"
+            },
+            {
+              "text": "Skills",
+              "href": "https://skills.aihubmix.com/en/"
+            },
+            {
+              "text": "Data Privacy",
+              "href": "https://docs.aihubmix.com/en/api/Data-Pravicy"
+            },
+            {
+              "text": "Privacy",
+              "href": "https://docs.aihubmix.com/en/terms-and-privacy/Privacy"
+            },
+            {
+              "text": "Terms of Service",
+              "href": "https://docs.aihubmix.com/en/terms-and-privacy/Terms"
+            },
+            {
+              "text": "Support",
+              "href": "https://console.aihubmix.com/support"
+            },
+            {
+              "text": "Documentation",
+              "href": "https://docs.aihubmix.com/en"
+            },
+            {
+              "text": "API Reference",
+              "href": "https://docs.aihubmix.com/en/quick-start"
+            },
+            {
+              "text": "Status",
+              "href": "https://status.aihubmix.com/"
+            },
+            {
+              "text": "X",
+              "href": "https://x.com/intent/follow?screen_name=AIHubMix"
+            },
+            {
+              "text": "GitHub",
+              "href": "https://github.com/AIhubmix"
+            },
+            {
+              "text": "Business",
+              "href": "mailto:business@aihubmix.com"
+            },
+            {
+              "text": "https://status.aihubmix.com/",
+              "href": "https://status.aihubmix.com/"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Sign in",
+              "type": "button"
+            },
+            {
+              "text": "Sign Up",
+              "type": "button"
+            },
+            {
+              "text": "back to home",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "",
+              "type": "search",
+              "placeholder": ""
+            }
+          ]
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      }
+    }
+  },
+  "jiekou": {
+    "name": "jiekou",
+    "url": "https://jiekou.ai",
+    "pages": {
+      "首页": {
+        "title": "接口AI 一站式多模型 API 中转平台，快速集成智能应用",
+        "url": "https://jiekou.ai/",
+        "text_length": 3280,
+        "text": "新增国内直连 Base URL： https://api.highwayapi.ai/openai，原域名继续提供服务，详见产品文档\n接口AI\n体验中心\nCloud Code\n🔥 资源包\n渠道合作\n价格\n文档\nZH\n登录\n全新上线\nClaude Opus 4.7 上线！限时免费！\n\nAnthropic 目前最强的正式可用模型，面向复杂推理与 Agentic Coding，全方位能力进一步增强，限时免费体验\n\n免费体验\n邀请码绑定与获取\n所有模型\n精选\n文本\n图像\n视频\n音频\n嵌入\n重排序\n三方资源\n全部\nAnthropic\nGoogle\nOpenAI\nGrok\nDeepSeek\nMiniMax\nZ\nZhipuAI\nMoonshot\nB\nByteDance\nA\nAlibaba\nHunyuan\nBaidu\nKling\nVidu\nLlama\nMidjourney\nMistral\nFlux\nA\nAmazon\nPixVerse\nBAAI\nO\nOthers\nS\nStepFun\nX\nXiaomi\nZai-org\n免费体验\nNEW\n文本\n官方资源\nclaude-opus-4-7\n$4.75/Mt\n$5/Mt\n输入\n$23.75/Mt\n$25/Mt\n输出\n1000000\n上下文\n$0.475/Mt\n$0.5/Mt\nCached reads\n$5.9375/Mt\n$6.25/Mt\nCached writes(5m)\n$9.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-opus-4-6\n$4.75/Mt\n$5/Mt\n输入\n$23.75/Mt\n$25/Mt\n输出\n1000000\n上下文\n$0.475/Mt\n$0.5/Mt\nCached reads\n$5.9375/Mt\n$6.25/Mt\nCached writes(5m)\n$9.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-opus-4-6-dd\n$2.75/Mt\n$5/Mt\n输入\n$13.75/Mt\n$25/Mt\n输出\n1000000\n上下文\n$0.275/Mt\n$0.5/Mt\nCached reads\n$3.4375/Mt\n$6.25/Mt\nCached writes(5m)\n$5.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-sonnet-4-6\n$2.85/Mt\n$3/Mt\n输入\n$14.25/Mt\n$15/Mt\n输出\n1000000\n上下文\n$0.285/Mt\n$0.3/Mt\nCached reads\n$3.5625/Mt\n$3.75/Mt\nCached writes(5m)\n$5.7/Mt\n$6/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-sonnet-4-6-dd\n$1.65/Mt\n$3/Mt\n输入\n$8.25/Mt\n$15/Mt\n输出\n1000000\n上下文\n$0.165/Mt\n$0.3/Mt\nCached reads\n$2.0625/Mt\n$3.75/Mt\nCached writes(5m)\n$3.3/Mt\n$6/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-opus-4-5-20251101\n$4.75/Mt\n$5/Mt\n输入\n$23.75/Mt\n$25/Mt\n输出\n200000\n上下文\n$0.475/Mt\n$0.5/Mt\nCached reads\n$5.9375/Mt\n$6.25/Mt\nCached writes(5m)\n$9.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-opus-4-5-20251101-dd\n$2.75/Mt\n$5/Mt\n输入\n$13.75/Mt\n$25/Mt\n输出\n200000\n上下文\n$0.275/Mt\n$0.5/Mt\nCached reads\n$3.4375/Mt\n$6.25/Mt\nCached writes(5m)\n文本\n官方资源\nclaude-sonnet-4-5-20250929\n$2.85/Mt\n$3/Mt\n输入\n$14.25/Mt\n$15/Mt\n输出\n200000\n上下文\n$0.285/Mt\n$0.3/Mt\nCached reads\n$3.5625/Mt\n$3.75/Mt\nCached writes(5m)\n$5.7/Mt\n$6/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-sonnet-4-5-20250929-dd\n$1.65/Mt\n$3/Mt\n输入\n$8.25/Mt\n$15/Mt\n输出\n200000\n上下文\n$0.165/Mt\n$0.3/Mt\nCached reads\n$2.0625/Mt\n$3.75/Mt\nCached writes(5m)\n文本\n官方资源\nclaude-haiku-4-5-20251001\n$1/Mt\n输入\n$5/Mt\n输出\n20000\n上下文\n$0.1/Mt\nCached reads\n$1.25/Mt\nCached writes(5m)\n$2/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-haiku-4-5-20251001-dd\n$0.55/Mt\n$1/Mt\n输入\n$2.75/Mt\n$5/Mt\n输出\n200000\n上下文\n$0.055/Mt\n$0.1/Mt\nCached reads\n$0.6875/Mt\n$1.25/Mt\nCached writes(5m)\n$1.1/Mt\n$2/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-sonnet-4-20250514\n$2.85/Mt\n$3/Mt\n输入\n$14.25/Mt\n$15/Mt\n输出\n200000\n上下文\n$0.285/Mt\n$0.3/Mt\nCached reads\n$3.5625/Mt\n$3.75/Mt\nCached writes(5m)\n模型厂商\n多种模态\nOpenAI\n(42)\nGoogle\n(40)\nA\nAlibaba\n(33)\nKling\n(21)\nVidu\n(18)\nGrok\n(16)\nZ\nZhipuAI\n(14)\nMiniMax\n(13)\nAnthropic\n(12)\nB\nByteDance\n(10)\nO\nOthers\n(10)\nE\nElevenlabs\n(9)\nPixverse\n(8)\nDeepSeek\n(6)\nLlama\n(5)\nMoonshot\n(3)\nFlux\n(3)\nBaidu\n(2)\nMistral\n(2)\nBAAI\n(2)\nGPT\n(2)\nZai-org\n(1)\nO\nOther\n(1)\nA\nAmazon\n(1)\nX\nXiaomi\n(1)\nF\nFishAudio\n(1)\nH\nHeyGen\n(1)\n99.9%\n服务可用性\n100+\n支持模型\n1M+\n日调用量\n视频多模态生成统一接口\n\n集成主流视频生成模型：Sora 2、Veo系列、Wan系列、Seaweed、可灵、海螺视频、Seedream等\n\n查看文档\n原生能力支持\n\nLLM兼容ClaudeCode、Prompt caching等特性；\n提供Claude、Gemini原生API能力；\n完美适配第三方工具；\n\n查看文档\n生态合作伙伴，已接入 接口AI\nDeepChat\nLangBot\nOpenManus\nRAGFlow\nDeepSearcher\nruoyi-ai\nAI 生态一站式平台，满足您所有的智能需求\n即刻咨询\n接口AI\n\n极简接入，极致性价比\n\n需要更多信息吗?\n\n技术支持：support@jiekou.AI\n\n法律声明\n\n服务条款\n\n文档与帮助\n\n文档\n常见问题\n\n关于我们\n\n热门资讯\nCopyright © 2026 jiekouai. All Rights Reserved\n联系我们",
+        "interactions": {
+          "links": [
+            {
+              "text": "新增国内直连 Base URL： https://api.highwayapi.ai/openai，原域名继续提供服务，",
+              "href": "https://docs.jiekou.ai/docs/announcement/announcement"
+            },
+            {
+              "text": "接口AI",
+              "href": "https://jiekou.ai/"
+            },
+            {
+              "text": "Cloud Code",
+              "href": "https://cc.jiekou.ai/"
+            },
+            {
+              "text": "🔥 资源包",
+              "href": "https://jiekou.ai/resource-pack"
+            },
+            {
+              "text": "渠道合作",
+              "href": "https://jiekou.ai/partners"
+            },
+            {
+              "text": "价格",
+              "href": "https://jiekou.ai/pricing"
+            },
+            {
+              "text": "文档",
+              "href": "https://docs.jiekou.ai/docs/support/quickstart"
+            },
+            {
+              "text": "ZH",
+              "href": "https://jiekou.ai/#"
+            },
+            {
+              "text": "EN",
+              "href": "https://en.jiekou.ai/"
+            },
+            {
+              "text": "中文 (简体)",
+              "href": "https://jiekou.ai/#"
+            },
+            {
+              "text": "English",
+              "href": "https://en.jiekou.ai/"
+            },
+            {
+              "text": "免费体验",
+              "href": "https://jiekou.ai/models-console/llm-playground?model=claude-opus-4-7"
+            },
+            {
+              "text": "邀请码绑定与获取",
+              "href": "https://jiekou.ai/referral"
+            },
+            {
+              "text": "OpenAI\n(42)",
+              "href": "https://jiekou.ai/models/series/openai"
+            },
+            {
+              "text": "Google\n(40)",
+              "href": "https://jiekou.ai/models/series/google"
+            },
+            {
+              "text": "A\nAlibaba\n(33)",
+              "href": "https://jiekou.ai/models/series/alibaba"
+            },
+            {
+              "text": "Kling\n(21)",
+              "href": "https://jiekou.ai/models/series/kling"
+            },
+            {
+              "text": "Vidu\n(18)",
+              "href": "https://jiekou.ai/models/series/vidu"
+            },
+            {
+              "text": "Grok\n(16)",
+              "href": "https://jiekou.ai/models/series/grok"
+            },
+            {
+              "text": "Z\nZhipuAI\n(14)",
+              "href": "https://jiekou.ai/models/series/zhipuai"
+            },
+            {
+              "text": "MiniMax\n(13)",
+              "href": "https://jiekou.ai/models/series/minimax"
+            },
+            {
+              "text": "Anthropic\n(12)",
+              "href": "https://jiekou.ai/models/series/anthropic"
+            },
+            {
+              "text": "B\nByteDance\n(10)",
+              "href": "https://jiekou.ai/models/series/bytedance"
+            },
+            {
+              "text": "O\nOthers\n(10)",
+              "href": "https://jiekou.ai/models/series/others"
+            },
+            {
+              "text": "E\nElevenlabs\n(9)",
+              "href": "https://jiekou.ai/models/series/elevenlabs"
+            },
+            {
+              "text": "Pixverse\n(8)",
+              "href": "https://jiekou.ai/models/series/pixverse"
+            },
+            {
+              "text": "DeepSeek\n(6)",
+              "href": "https://jiekou.ai/models/series/deepseek"
+            },
+            {
+              "text": "Llama\n(5)",
+              "href": "https://jiekou.ai/models/series/llama"
+            },
+            {
+              "text": "Moonshot\n(3)",
+              "href": "https://jiekou.ai/models/series/moonshot"
+            },
+            {
+              "text": "Flux\n(3)",
+              "href": "https://jiekou.ai/models/series/flux"
+            },
+            {
+              "text": "Baidu\n(2)",
+              "href": "https://jiekou.ai/models/series/baidu"
+            },
+            {
+              "text": "Mistral\n(2)",
+              "href": "https://jiekou.ai/models/series/mistral"
+            },
+            {
+              "text": "BAAI\n(2)",
+              "href": "https://jiekou.ai/models/series/baai"
+            },
+            {
+              "text": "GPT\n(2)",
+              "href": "https://jiekou.ai/models/series/gpt"
+            },
+            {
+              "text": "Zai-org\n(1)",
+              "href": "https://jiekou.ai/models/series/zai-org"
+            },
+            {
+              "text": "O\nOther\n(1)",
+              "href": "https://jiekou.ai/models/series/other"
+            },
+            {
+              "text": "A\nAmazon\n(1)",
+              "href": "https://jiekou.ai/models/series/amazon"
+            },
+            {
+              "text": "X\nXiaomi\n(1)",
+              "href": "https://jiekou.ai/models/series/xiaomi"
+            },
+            {
+              "text": "F\nFishAudio\n(1)",
+              "href": "https://jiekou.ai/models/series/fishaudio"
+            },
+            {
+              "text": "H\nHeyGen\n(1)",
+              "href": "https://jiekou.ai/models/series/heygen"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "体验中心",
+              "type": "button"
+            },
+            {
+              "text": "登录",
+              "type": "submit"
+            },
+            {
+              "text": "登录",
+              "type": "submit"
+            },
+            {
+              "text": "所有模型",
+              "type": "submit"
+            },
+            {
+              "text": "精选",
+              "type": "submit"
+            },
+            {
+              "text": "文本",
+              "type": "submit"
+            },
+            {
+              "text": "图像",
+              "type": "submit"
+            },
+            {
+              "text": "视频",
+              "type": "submit"
+            },
+            {
+              "text": "音频",
+              "type": "submit"
+            },
+            {
+              "text": "嵌入",
+              "type": "submit"
+            },
+            {
+              "text": "重排序",
+              "type": "submit"
+            },
+            {
+              "text": "三方资源",
+              "type": "submit"
+            },
+            {
+              "text": "所有模型",
+              "type": "submit"
+            },
+            {
+              "text": "精选",
+              "type": "submit"
+            },
+            {
+              "text": "文本",
+              "type": "submit"
+            },
+            {
+              "text": "图像",
+              "type": "submit"
+            },
+            {
+              "text": "视频",
+              "type": "submit"
+            },
+            {
+              "text": "音频",
+              "type": "submit"
+            },
+            {
+              "text": "嵌入",
+              "type": "submit"
+            },
+            {
+              "text": "重排序",
+              "type": "submit"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "",
+              "type": "text",
+              "placeholder": "搜索模型名称或ID"
+            },
+            {
+              "name": "",
+              "type": "text",
+              "placeholder": "搜索模型名称或ID"
+            }
+          ]
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "定价页": {
+        "title": "透明定价，按量计费 | JieKou.AI 200+AI模型API透明定价 GPT-5/Claude按需计费 | JieKou.AI",
+        "url": "https://jiekou.ai/pricing",
+        "text_length": 10654,
+        "text": "新增国内直连 Base URL： https://api.highwayapi.ai/openai，原域名继续提供服务，详见产品文档\n接口AI\n体验中心\nCloud Code\n🔥 资源包\n渠道合作\n价格\n文档\n登录\n大模型 API 定价\n\n探索我们模型 API 的定价。通过透明的费率和灵活的选项，找到适合您需求的正确方案。\n\n大语言模型\n图像\n视频\n音频\n嵌入\nAnthropic\n\nAnthropic的Claude模型提供先进的安全AI能力，专注于有用、无害、诚实的AI助手，具有强大的推理和对话能力。\n\n模型名称\tInput Token Range\t上下文\t输入(/Mt)\t缓存写入(/Mt)\t缓存读取(/Mt)\t输出(/Mt)\tActions\nclaude-opus-4-7\t-\t1,000,000\t\n$4.75\n$5\n\t\n$5.9375(5m)·$9.5(1h)\n$6.25(5m)·$10(1h)\n\t\n$0.475\n$0.5\n\t\n$23.75\n$25\n\t去体验\nclaude-opus-4-6\t1-200,000\t1,000,000\t$5\t$6.25(5m)·$10(1h)\t$0.5\t$25\t去体验\n200,000-1,000,000\t1,000,000\t$5\t$6.25(5m)·$10(1h)\t$0.5\t$25\t去体验\nclaude-opus-4-6-dd\t-\t1,000,000\t\n$2.75\n$5\n\t\n$3.4375(5m)·$5.5(1h)\n$6.25(5m)·$10(1h)\n\t\n$0.275\n$0.5\n\t\n$13.75\n$25\n\t去体验\nclaude-sonnet-4-6\t1-200,000\t1,000,000\t$3\t$3.75(5m)·$6(1h)\t$0.3\t$15\t去体验\n200,000-1,000,000\t1,000,000\t$3\t$3.75(5m)·$6(1h)\t$0.3\t$15\t去体验\nclaude-sonnet-4-6-dd\t-\t1,000,000\t\n$1.65\n$3\n\t\n$2.0625(5m)·$3.3(1h)\n$3.75(5m)·$6(1h)\n\t\n$0.165\n$0.3\n\t\n$8.25\n$15\n\t去体验\nclaude-opus-4-5-20251101\t-\t200,000\t\n$4.75\n$5\n\t\n$5.9375(5m)·$9.5(1h)\n$6.25(5m)·$10(1h)\n\t\n$0.475\n$0.5\n\t\n$23.75\n$25\n\t去体验\nclaude-opus-4-5-20251101-dd\t-\t200,000\t\n$2.75\n$5\n\t\n$3.4375(5m)\n$6.25(5m)\n\t\n$0.275\n$0.5\n\t\n$13.75\n$25\n\t去体验\nclaude-sonnet-4-5-20250929\t1-200,000\t200,000\t$3\t$3.75(5m)·$6(1h)\t$0.3\t$15\t去体验\n200,000-1,000,000\t200,000\t$6\t$7.5(5m)·$12(1h)\t$0.6\t$22.5\t去体验\nclaude-sonnet-4-5-20250929-dd\t-\t200,000\t\n$1.65\n$3\n\t\n$2.0625(5m)\n$3.75(5m)\n\t\n$0.165\n$0.3\n\t\n$8.25\n$15\n\t去体验\nclaude-haiku-4-5-20251001\t-\t20,000\t$1\t$1.25(5m)·$2(1h)\t$0.1\t$5\t去体验\nclaude-haiku-4-5-20251001-dd\t-\t200,000\t\n$0.55\n$1\n\t\n$0.6875(5m)·$1.1(1h)\n$1.25(5m)·$2(1h)\n\t\n$0.055\n$0.1\n\t\n$2.75\n$5\n\t去体验\nclaude-sonnet-4-20250514\t-\t200,000\t\n$2.85\n$3\n\t\n$3.5625(5m)\n$3.75(5m)\n\t\n$0.285\n$0.3\n\t\n$14.25\n$15\n\t去体验\nOpenAI\n\nOpenAI的GPT系列模型提供最先进的语言理解和生成能力，在多种任务中表现出色，是业界领先的AI模型。\n\n模型名称\tInput Token Range\t上下文\t输入(/Mt)\t缓存读取(/Mt)\t输出(/Mt)\tActions\ngpt-5.5\t1-272,000\t1,050,000\t$5\t$0.5\t$30\t去体验\n272,000-1,050,000\t1,050,000\t$10\t$1\t$45\t去体验\ngpt-5.5-pro\t1-272,000\t1,050,000\t$30\t-\t$180\t去体验\n272,000-1,050,000\t1,050,000\t$60\t-\t$270\t去体验\ngpt-5.5-light\t1-272,000\t1,050,000\t\n$0.25\n$5\n\t\n$0.025\n$0.5\n\t\n$1.5\n$30\n\t去体验\n272,000-1,050,000\t1,050,000\t\n$0.5\n$10\n\t\n$0.05\n$1\n\t\n$2.25\n$45\n\t去体验\ngpt-5.4-nano\t-\t400,000\t\n$0.19\n$0.2\n\t\n$0.019\n$0.02\n\t\n$1.1875\n$1.25\n\t去体验\ngpt-5.4-mini\t-\t400,000\t\n$0.7125\n$0.75\n\t\n$0.0712\n$0.075\n\t\n$4.275\n$4.5\n\t去体验\ngpt-5.4-pro\t1-272,000\t1,050,000\t$30\t-\t$180\t去体验\n272,000-1,050,000\t1,050,000\t$60\t-\t$270\t去体验\ngpt-5.4\t1-272,000\t1,050,000\t$2.5\t$0.25\t$15\t去体验\n272,000-1,050,000\t1,050,000\t$5\t$0.5\t$22.5\t去体验\ngpt-5.3-chat-latest\t-\t128,000\t\n$1.6625\n$1.75\n\t\n$0.1662\n$0.175\n\t\n$13.3\n$14\n\t去体验\ngpt-5.3-codex\t-\t400,000\t\n$1.6625\n$1.75\n\t\n$0.1662\n$0.175\n\t\n$13.3\n$14\n\t去体验\ngpt-5.2-codex\t-\t400,000\t$1.75\t$0.175\t$14\t去体验\ngpt-5.2\t-\t400,000\t\n$1.6625\n$1.75\n\t\n$0.1662\n$0.175\n\t\n$13.3\n$14\n\t去体验\ngpt-5.2-pro\t-\t400,000\t\n$19.95\n$21\n\t-\t\n$159.6\n$168\n\t去体验\ngpt-5.2-chat-latest\t-\t128,000\t\n$1.6625\n$1.75\n\t\n$0.1662\n$0.175\n\t\n$13.3\n$14\n\t去体验\ngpt-5.1-codex-max\t-\t400,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngpt-5.1-codex-mini\t-\t400,000\t\n$0.2375\n$0.25\n\t\n$0.0237\n$0.025\n\t\n$1.9\n$2\n\t去体验\ngpt-5.1-codex\t-\t400,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngpt-5.1-chat-latest\t-\t128,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngpt-5.1\t-\t400,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngpt-5-pro\t-\t400,000\t\n$14.25\n$15\n\t-\t\n$114\n$120\n\t去体验\ngpt-5-codex\t-\t400,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngpt-5-chat-latest\t-\t400,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngpt-5-nano\t-\t400,000\t\n$0.0475\n$0.05\n\t\n$0.0047\n$0.005\n\t\n$0.38\n$0.4\n\t去体验\ngpt-5-mini\t-\t400,000\t\n$0.2375\n$0.25\n\t\n$0.0237\n$0.025\n\t\n$1.9\n$2\n\t去体验\ngpt-5\t-\t400,000\t\n$1.1875\n$1.25\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\nOpenAI: GPT OSS 20B\t-\t131,072\t$0.05\t-\t$0.2\t去体验\nOpenAI GPT OSS 120B\t-\t131,072\t$0.1\t-\t$0.5\t去体验\ngpt-4.1-mini\t-\t1,047,576\t$0.4\t$0.1\t$1.6\t去体验\ngpt-4.1-nano\t-\t1,047,576\t$0.1\t$0.025\t$0.4\t去体验\ngpt-4.1\t-\t1,047,576\t$2\t$0.5\t$8\t去体验\ngpt-4o-mini\t-\t128,000\t\n$0.1425\n$0.15\n\t\n$0.0712\n$0.075\n\t\n$0.57\n$0.6\n\t去体验\ngpt-4o\t-\t131,072\t\n$2.375\n$2.5\n\t\n$1.1875\n$1.25\n\t\n$9.5\n$10\n\t去体验\nGemini\n\nGoogle的Gemini模型提供高质量的语言处理能力，在各种NLP任务中表现出色，具有强大的多模态能力。\n\n模型名称\tInput Token Range\t上下文\t输入(/Mt)\t缓存写入(/Mt)\t缓存读取(/Mt)\t输出(/Mt)\tActions\ngemini-3.1-pro-preview\t1-204,800\t1,048,576\t$2\t$0.375(5m)·$4.5(1h)\t$0.2\t$12\t去体验\n204,800-1,048,576\t1,048,576\t$4\t$0.375(5m)·$4.5(1h)\t$0.4\t$18\t去体验\ngemini-3.1-flash-lite-preview\t-\t1,048,576\t\n$0.2375\n$0.25\n\t\n$0.0791(5m)·$0.95(1h)\n$0.0833(5m)·$1(1h)\n\t\n$0.0237\n$0.025\n\t\n$1.425\n$1.5\n\t去体验\ngemini-3-flash-preview\t-\t1,048,576\t\n$0.475\n$0.5\n\t\n$0.0788(5m)·$0.95(1h)\n$0.083(5m)·$1(1h)\n\t\n$0.0475\n$0.05\n\t\n$2.85\n$3\n\t去体验\ngemini-2.5-flash-lite-preview-09-2025\t-\t1,048,576\t\n$0.095\n$0.1\n\t\n$0.0788(5m)·$0.95(1h)\n$0.083(5m)·$1(1h)\n\t\n$0.0095\n$0.01\n\t\n$0.38\n$0.4\n\t去体验\ngemini-2.5-flash-lite\t-\t1,048,576\t\n$0.095\n$0.1\n\t\n$0.0788(5m)·$0.95(1h)\n$0.083(5m)·$1(1h)\n\t\n$0.0095\n$0.01\n\t\n$0.38\n$0.4\n\t去体验\ngemini-2.5-pro\t-\t1,048,576\t\n$1.1875\n$1.25\n\t\n$0.3562(5m)·$4.275(1h)\n$0.375(5m)·$4.5(1h)\n\t\n$0.1187\n$0.125\n\t\n$9.5\n$10\n\t去体验\ngemini-2.5-flash\t-\t1,048,576\t\n$0.285\n$0.3\n\t\n$0.0788(5m)·$0.95(1h)\n$0.083(5m)·$1(1h)\n\t\n$0.0285\n$0.03\n\t\n$2.375\n$2.5\n",
+        "interactions": {
+          "links": [
+            {
+              "text": "新增国内直连 Base URL： https://api.highwayapi.ai/openai，原域名继续提供服务，",
+              "href": "https://docs.jiekou.ai/docs/announcement/announcement"
+            },
+            {
+              "text": "接口AI",
+              "href": "https://jiekou.ai/"
+            },
+            {
+              "text": "Cloud Code",
+              "href": "https://cc.jiekou.ai/"
+            },
+            {
+              "text": "🔥 资源包",
+              "href": "https://jiekou.ai/resource-pack"
+            },
+            {
+              "text": "渠道合作",
+              "href": "https://jiekou.ai/partners"
+            },
+            {
+              "text": "价格",
+              "href": "https://jiekou.ai/pricing"
+            },
+            {
+              "text": "文档",
+              "href": "https://docs.jiekou.ai/docs/support/quickstart"
+            },
+            {
+              "text": "claude-opus-4-7",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-7"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-7"
+            },
+            {
+              "text": "claude-opus-4-6",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-6"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-6"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-6"
+            },
+            {
+              "text": "claude-opus-4-6-dd",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-6-dd"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-6-dd"
+            },
+            {
+              "text": "claude-sonnet-4-6",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-6"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-6"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-6"
+            },
+            {
+              "text": "claude-sonnet-4-6-dd",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-6-dd"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-6-dd"
+            },
+            {
+              "text": "claude-opus-4-5-20251101",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-5-20251101"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-5-20251101"
+            },
+            {
+              "text": "claude-opus-4-5-20251101-dd",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-5-20251101-dd"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-opus-4-5-20251101-dd"
+            },
+            {
+              "text": "claude-sonnet-4-5-20250929",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-5-20250929"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-5-20250929"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-5-20250929"
+            },
+            {
+              "text": "claude-sonnet-4-5-20250929-dd",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-5-20250929-dd"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-5-20250929-dd"
+            },
+            {
+              "text": "claude-haiku-4-5-20251001",
+              "href": "https://jiekou.ai/models/llm/claude-haiku-4-5-20251001"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-haiku-4-5-20251001"
+            },
+            {
+              "text": "claude-haiku-4-5-20251001-dd",
+              "href": "https://jiekou.ai/models/llm/claude-haiku-4-5-20251001-dd"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-haiku-4-5-20251001-dd"
+            },
+            {
+              "text": "claude-sonnet-4-20250514",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-20250514"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/claude-sonnet-4-20250514"
+            },
+            {
+              "text": "gpt-5.5",
+              "href": "https://jiekou.ai/models/llm/gpt-5.5"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/gpt-5.5"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/gpt-5.5"
+            },
+            {
+              "text": "gpt-5.5-pro",
+              "href": "https://jiekou.ai/models/llm/gpt-5.5-pro"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/gpt-5.5-pro"
+            },
+            {
+              "text": "去体验",
+              "href": "https://jiekou.ai/models/llm/gpt-5.5-pro"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "体验中心",
+              "type": "button"
+            },
+            {
+              "text": "登录",
+              "type": "submit"
+            },
+            {
+              "text": "登录",
+              "type": "submit"
+            },
+            {
+              "text": "大语言模型",
+              "type": "button"
+            },
+            {
+              "text": "图像",
+              "type": "button"
+            },
+            {
+              "text": "视频",
+              "type": "button"
+            },
+            {
+              "text": "音频",
+              "type": "button"
+            },
+            {
+              "text": "嵌入",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      }
+    }
+  },
+  "nextapi": {
+    "name": "nextapi",
+    "url": "https://next-api.com",
+    "pages": {
+      "首页": {
+        "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://next-api.com/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      },
+      "定价页": {
+        "title": "API Grip",
+        "url": "https://dash.apigrip.com/pricing",
+        "text_length": 904,
+        "text": "API Grip\n首页\nAPI Keys\n工作空间\n交易记录\n接入文档\n模型列表\n价格方案\n账户\n简体中文\n价格方案\n\n灵活的定价，随用量自动升级。从免费开始，按需扩展。\n\nFree\n$0\n免费体验，快速上手\n免费额度体验\n25+ 免费模型\n3 req/s 并发\n无限工作空间\n社区支持\n免费开始\n推荐\nPay-as-you-go\n按量付费\n按实际使用量付费，无最低消费\n全部 50+ 模型\n并发随消费自动升级\n无限工作空间\n全部高级功能\n邮件支持\n立即充值\nEnterprise\n联系销售\n为企业客户定制的解决方案\n更高并发上限 (500+ req/s)\n批量折扣\n后付费 / 月结\nSLA 保障\n专属支持 & Slack/微信群\n联系销售\n用量等级\n根据累计消费自动升级，无需手动操作\n等级\t累计消费 \t并发上限\t价格折扣\nTier 1\t$0\t3 req/s\t-\nTier 2\t$50+\t10 req/s\t-\nTier 3\t$200+\t30 req/s\t5%\nTier 4\t$500+\t60 req/s\t8%\nTier 5\t$1,000+\t100 req/s\t10%\n功能对比\n功能\tFree\tPay-as-you-go\tEnterprise\n模型访问\n全部模型\t\t\t\n免费模型\t\t\t\n使用功能\nAPI 访问\t\t\t\nChat 界面\t\t\t\n活动日志 & 导出\t\t\t\n预算控制\t\t\t\n工作空间\n多工作空间\t\t\t\n团队成员\t\t\t\n管理员控制\t\t\t\n高级功能\n优先队列\t\t\t\n后付费 / 月结\t\t\t\nSLA 保障\t\t\t\n专属支持\t\t\t\n安全审计报告\t\t\t\n支持服务\n社区支持\t\t\t\n邮件支持\t\t\t\n优先支持\t\t\t\n免费开始\n立即充值\n联系销售\nEnterprise 专属权益\n\n为需要更高性能、更好服务和企业级保障的客户提供定制方案。\n\n更高并发上限 (500+ req/s)\n批量消费折扣\n后付费 / 月结支持\n专属技术支持\n99.9% SLA 保障\n安全审计报告\n联系销售团队\n常见问题\n如何从免费版升级到付费版？\n用量等级是如何计算的？\nEnterprise 方案适合什么样的客户？\n可以随时取消或降级吗？",
+        "interactions": {
+          "links": [],
+          "buttons": [
+            {
+              "text": "简体中文",
+              "type": "button"
+            },
+            {
+              "text": "免费开始",
+              "type": "button"
+            },
+            {
+              "text": "立即充值",
+              "type": "button"
+            },
+            {
+              "text": "联系销售",
+              "type": "button"
+            },
+            {
+              "text": "免费开始",
+              "type": "button"
+            },
+            {
+              "text": "立即充值",
+              "type": "button"
+            },
+            {
+              "text": "联系销售",
+              "type": "button"
+            },
+            {
+              "text": "联系销售团队",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "注册页": {
+        "title": "API Grip",
+        "url": "https://dash.apigrip.com/",
+        "text_length": 400,
+        "text": "API Grip\n首页\nAPI Keys\n工作空间\n交易记录\n接入文档\n模型列表\n价格方案\n账户\n简体中文\n欢迎使用 API Grip\n\n强大的AI API管理平台，为您提供稳定、高效的人工智能服务接入能力。\n支持多种主流AI模型，灵活的计费方式，企业级的安全保障。\n\n开始接入\n查看模型\n🚀\n核心功能\n工作空间管理\n灵活的余额管理和充值方案，支持多种支付方式\n立即使用\n模型列表\n丰富的AI模型选择，覆盖各种应用场景\n立即使用\n产品特色\n企业级安全\n多重安全防护，保障您的数据安全\n高性能稳定\n99.9%可用性保证，毫秒级响应速度\n全球部署\n多地域节点部署，就近访问更快速\n专业服务\n7x24小时技术支持，专业团队护航\n平台数据概览\n50+\n支持模型\n99.9%\n服务可用性\n<100ms\n平均响应时间\n24/7\n技术支持\n快速导航\n接入文档\n个人中心\n开始您的AI之旅，体验强大的API服务能力",
+        "interactions": {
+          "links": [],
+          "buttons": [
+            {
+              "text": "简体中文",
+              "type": "button"
+            },
+            {
+              "text": "开始接入",
+              "type": "button"
+            },
+            {
+              "text": "查看模型",
+              "type": "button"
+            },
+            {
+              "text": "立即使用",
+              "type": "button"
+            },
+            {
+              "text": "立即使用",
+              "type": "button"
+            },
+            {
+              "text": "接入文档",
+              "type": "button"
+            },
+            {
+              "text": "个人中心",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      }
+    }
+  },
+  "getgoapi": {
+    "name": "getgoapi",
+    "url": "https://getgoapi.com",
+    "pages": {
+      "首页": {
+        "title": "GetGoAPI - 经济实惠的 AI API 平台 | OpenAI、Claude、Gemini",
+        "url": "https://getgoapi.com/zh",
+        "text_length": 1816,
+        "text": "GetGoAPI\n模型\n价格\n企业\nAPI文档\n联系销售\n中文\n控制台\n最新AI模型已上线\nBuild with 500+ AI Models.\n\nUnified API. No subscription. Pay as you go.\n\n立即开始\n查看文档\nSSL 加密\n数据安全\n99.9% 正常运行\n10万+ 开发者\nterminal\n$ curl https://api.getgoapi.com/v1/chat/completions \\\n$ -H \"Authorization: Bearer YOUR_API_KEY\" \\\n$ -H \"Content-Type: application/json\" \\\n$ -d '{\"model\": \"gpt-4\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'\n\nOpenAI SDK compatible • 3 lines of code • No subscription\n\n一站式AI API中转聚合平台\n\n通过统一中转接口连接OpenAI、Claude、Gemini等所有主流AI模型。国内直连，稳定可靠。\n\nYour AI App\nApplications\nServices\nAI Agent\nGetGoAPI Gateway\nOne API for All Models\nGlobal Edge, Premium Performance\nPay-as-you-go\nEnterprise-Grade Security\nAI Providers\n∞\n🎨\nBigML™\n🔶\n🔥\n🔵\n💎\n⬡\n≋\n🎵\n🔷\nCustom Model\nFine-Tune\n为什么选择GetGoAPI中转服务？\n\n专业稳定的API中转平台，国内开发者首选。\n\n统一API中转接口\n\n一个API Key访问500+AI模型。无需管理多个平台账号，告别繁琐的API集成。国内直连，稳定快速。\n\n国内直连低延迟\n\n国内服务器中转，超低延迟。无需魔法上网，稳定访问OpenAI、Claude等国际模型。\n\n企业级安全保障\n\nSOC2合规认证，数据加密传输。您的API Key和数据受到银行级安全保护。\n\n价格优惠支持购买\n\n比官方价格便宜20%+。支持支付宝/微信购买，无需国外信用卡。按量计费，用多少付多少。\n\n简单三步，轻松接入\n\n只需三个简单步骤，即可开始使用 GetGoAPI。无需复杂配置。\n\n1\n注册账号\n\n创建账号即可开始使用\n\n2\n购买积分\n\n积分可用于任何模型或提供商\n\nApr 1\n$99\nMar 30\n$10\n3\n获取API密钥\n\n创建API密钥并开始发送请求。完全兼容OpenAI。\n\nGETGOAPI_API_KEY\nsk-••••••••••••••\n完全兼容OpenAI\nGetGoAPI\n\n500+ AI Models, One API.\nNo subscription. Pay as you go.\n\nProduct\nModels\nPricing\nEnterprise\nResources\nDocs\nAPI Reference\nStatus\nCompany\nPrivacy\nTerms\nContact\nSocial\nGitHub\nLinkedIn\n\n© 2025 GetGoAPI. All rights reserved.\n\nsupport@getgoapi.com\n\nCookies\n\nWe use cookies to enhance your browsing experience and analyze site traffic. Your privacy is important to us: we do not sell or share your personal data, and your information is securely stored. By continuing to use our site, you agree to our use of cookies. Learn more about how we handle your data in our Privacy Policy.\n\nCustomize\nDecline\nAccept All",
+        "interactions": {
+          "links": [
+            {
+              "text": "GetGoAPI",
+              "href": "https://getgoapi.com/zh"
+            },
+            {
+              "text": "模型",
+              "href": "https://getgoapi.com/zh/models"
+            },
+            {
+              "text": "价格",
+              "href": "https://getgoapi.com/zh/pricing"
+            },
+            {
+              "text": "企业",
+              "href": "https://getgoapi.com/zh/enterprise"
+            },
+            {
+              "text": "API文档",
+              "href": "https://getgoapi.com/zh/docs"
+            },
+            {
+              "text": "联系销售",
+              "href": "https://getgoapi.com/zh/contact"
+            },
+            {
+              "text": "控制台",
+              "href": "https://api.getgoapi.com/console"
+            },
+            {
+              "text": "立即开始",
+              "href": "https://api.getgoapi.com/console/token"
+            },
+            {
+              "text": "查看文档",
+              "href": "https://getgoapi.com/docs"
+            },
+            {
+              "text": "GetGoAPI",
+              "href": "https://getgoapi.com/zh"
+            },
+            {
+              "text": "Models",
+              "href": "https://getgoapi.com/zh/models"
+            },
+            {
+              "text": "Pricing",
+              "href": "https://getgoapi.com/zh/pricing"
+            },
+            {
+              "text": "Enterprise",
+              "href": "https://getgoapi.com/zh/enterprise"
+            },
+            {
+              "text": "Docs",
+              "href": "https://getgoapi.com/zh/docs"
+            },
+            {
+              "text": "API Reference",
+              "href": "https://api.getgoapi.com/quickstart"
+            },
+            {
+              "text": "Status",
+              "href": "https://status.getgoapi.com/"
+            },
+            {
+              "text": "Privacy",
+              "href": "https://getgoapi.com/zh/privacy"
+            },
+            {
+              "text": "Terms",
+              "href": "https://getgoapi.com/zh/terms"
+            },
+            {
+              "text": "Contact",
+              "href": "https://getgoapi.com/zh/contact"
+            },
+            {
+              "text": "GitHub",
+              "href": "https://github.com/getgoapi"
+            },
+            {
+              "text": "LinkedIn",
+              "href": "https://www.linkedin.com/company/getgoapi-com"
+            },
+            {
+              "text": "Learn more about how we handle your data in our Privacy Poli",
+              "href": "https://getgoapi.com/privacy"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "中文",
+              "type": "button"
+            },
+            {
+              "text": "控制台",
+              "type": "submit"
+            },
+            {
+              "text": "Customize",
+              "type": "submit"
+            },
+            {
+              "text": "Decline",
+              "type": "submit"
+            },
+            {
+              "text": "Accept All",
+              "type": "submit"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "定价页": {
+        "title": "GetGoAPI - Affordable AI API Platform | OpenAI, Claude, Gemini",
+        "url": "https://getgoapi.com/en/pricing",
+        "text_length": 1503,
+        "text": "GetGoAPI\nModels\nPricing\nEnterprise\nAPI Docs\nContact Sales\nEN\nConsole\nReady to get started?\n\nJoin thousands of developers building with GetGoAPI\n\nStart Free\nContact Sales\nFeature Comparison\nFeature\tFree\tPay-as-you-go\tEnterprise\nPricing\nPlatform Fees\tN/A\t20% off\tBulk discounts available\nFeatures\nAPI Access\t\n\t\n\t\n\nModel Selection\tFree models only\t500+ models\t500+ models\nRate Limits\tFree models onlyee\tHigh limits\tCustom limits\nPrompt Caching\t\n\t\n\t\n\nUsage Analytics\t\n\t\n\t\n\nSupport\nCommunity Support\t\n\t\n\t\n\nEmail Support\t\n\t\n\t\n\nPriority Support\t\n\t\n\t\n\nDedicated Support\t\n\t\n\t\n\nSLA Guarantees\t\n\t\n\t\n\nBilling\nPayment Options\t\n\tCredit card, crypto\tInvoicing\nMinimum Spend\t$0\t$0\tCustom\nVolume Discounts\t\n\t\n\t\nFrequently Asked Questions\nHow does the 20% discount work?\nHow are tokens billed?\nIs the 20% discount available for all models?\nWhat payment methods do you accept?\nAre there any additional fees?\nGetGoAPI\n\n500+ AI Models, One API.\nNo subscription. Pay as you go.\n\nProduct\nModels\nPricing\nEnterprise\nResources\nDocs\nAPI Reference\nStatus\nCompany\nPrivacy\nTerms\nContact\nSocial\nGitHub\nLinkedIn\n\n© 2025 GetGoAPI. All rights reserved.\n\nsupport@getgoapi.com\n\nCookies\n\nWe use cookies to enhance your browsing experience and analyze site traffic. Your privacy is important to us: we do not sell or share your personal data, and your information is securely stored. By continuing to use our site, you agree to our use of cookies. Learn more about how we handle your data in our Privacy Policy.\n\nCustomize\nDecline\nAccept All",
+        "interactions": {
+          "links": [
+            {
+              "text": "GetGoAPI",
+              "href": "https://getgoapi.com/en"
+            },
+            {
+              "text": "Models",
+              "href": "https://getgoapi.com/en/models"
+            },
+            {
+              "text": "Pricing",
+              "href": "https://getgoapi.com/en/pricing"
+            },
+            {
+              "text": "Enterprise",
+              "href": "https://getgoapi.com/en/enterprise"
+            },
+            {
+              "text": "API Docs",
+              "href": "https://getgoapi.com/en/docs"
+            },
+            {
+              "text": "Contact Sales",
+              "href": "https://getgoapi.com/en/contact"
+            },
+            {
+              "text": "Console",
+              "href": "https://api.getgoapi.com/console"
+            },
+            {
+              "text": "Start Free",
+              "href": "https://api.getgoapi.com/console/token"
+            },
+            {
+              "text": "Contact Sales",
+              "href": "https://getgoapi.com/contact"
+            },
+            {
+              "text": "GetGoAPI",
+              "href": "https://getgoapi.com/en"
+            },
+            {
+              "text": "Models",
+              "href": "https://getgoapi.com/en/models"
+            },
+            {
+              "text": "Pricing",
+              "href": "https://getgoapi.com/en/pricing"
+            },
+            {
+              "text": "Enterprise",
+              "href": "https://getgoapi.com/en/enterprise"
+            },
+            {
+              "text": "Docs",
+              "href": "https://getgoapi.com/en/docs"
+            },
+            {
+              "text": "API Reference",
+              "href": "https://api.getgoapi.com/quickstart"
+            },
+            {
+              "text": "Status",
+              "href": "https://status.getgoapi.com/"
+            },
+            {
+              "text": "Privacy",
+              "href": "https://getgoapi.com/en/privacy"
+            },
+            {
+              "text": "Terms",
+              "href": "https://getgoapi.com/en/terms"
+            },
+            {
+              "text": "Contact",
+              "href": "https://getgoapi.com/en/contact"
+            },
+            {
+              "text": "GitHub",
+              "href": "https://github.com/getgoapi"
+            },
+            {
+              "text": "LinkedIn",
+              "href": "https://www.linkedin.com/company/getgoapi-com"
+            },
+            {
+              "text": "Learn more about how we handle your data in our Privacy Poli",
+              "href": "https://getgoapi.com/privacy"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "EN",
+              "type": "button"
+            },
+            {
+              "text": "Console",
+              "type": "submit"
+            },
+            {
+              "text": "Customize",
+              "type": "submit"
+            },
+            {
+              "text": "Decline",
+              "type": "submit"
+            },
+            {
+              "text": "Accept All",
+              "type": "submit"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      }
+    }
+  },
+  "chatanywhere": {
+    "name": "chatanywhere",
+    "url": "https://yunwu.ai",
+    "pages": {
+      "首页": {
+        "title": "YUNWU.AI (云雾 API) - 高速、稳定的 AI API 中转站 - 云雾 API",
+        "url": "https://yunwu.ai/",
+        "text_length": 823,
+        "text": "云雾 API\n99+\n登录\n云雾 API\n更强模型 更低价格 更易落地\n\n致力于为开发者提供快速、便捷的 Web API 接口调用方案，打造稳定且易于使用的 API 接口平台，一站式集成几乎所有 AI 大模型。\n\n开启AI新体验\nAPI 文档\n\n500+ 大模型已经接入\n\n多模态理解中...\n多模态理解\n专业运营\n先进的技术架构保障API服务的稳定性与高可用性\n透明计费\n超高并发\n高稳定性\n广泛支持\n按量付费\n我们的优势\n适配多种业务场景，驱动业务增长\n模型广场\n#1 API\n官方企业级高速通道，三年稳定运营护航，持续服务。\n全球覆盖，多点部署，服务40万+用户。\n兼容性与支持\n完全兼容OpenAI接口协议，确保集成无缝。\n无缝对接OpenAI接口支持的应用\n灵活计费\n无需担心额度过期或封号风险，MySQL8.2超高并发不限速，智能负载均衡算法\n按量计费保障灵活性\n全球布局\n部署线路服务器，自动负载均衡确保快速响应。\n全球用户快速响应\n服务保障\n7×24小时在线支持，响应迅速，问题定位与解决。\n服务条款，保障计划\n透明计费\n与官方计费倍率同步，公平无猫腻，性价比最高的API源头，已有70+中转代理。\n服务不间断，便捷充值\nMidjourney\n集成反代服务和中文翻译接口，实现高并发及快速响应\n支持最新版Midjourney Proxy Plus\n全模型覆盖\n一站式接入 Claude、GPT、Gemini 等主流大模型，紧跟前沿能力同步更新。\n多模型聚合，一个接口全搞定\n24/7/365 全天候支持\n我们时刻恭候您\n联系我们\n© 2026 Yunwu API · Terms of Service · Privacy Policy\n云雾 API\n首页\n控制台\n请先登录以访问工作台\n模型广场\n代理加盟\n联系我们\n模型体验\nOpenClaw 一键部署\nAPI 文档\n公告\n语言\n登录\n系统公告\n通知\n系统公告\n今日关闭\n关闭公告",
+        "interactions": {
+          "links": [
+            {
+              "text": "云雾 API",
+              "href": "https://yunwu.ai/"
+            },
+            {
+              "text": "登录",
+              "href": "https://yunwu.ai/login"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://yunwu.ai/pricing"
+            },
+            {
+              "text": "首页",
+              "href": "https://yunwu.ai/"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://yunwu.ai/pricing"
+            },
+            {
+              "text": "代理加盟",
+              "href": "https://yunwu.ai/affiliate"
+            },
+            {
+              "text": "联系我们",
+              "href": "https://yunwu.ai/customersupport"
+            },
+            {
+              "text": "模型体验",
+              "href": "https://yunwu.ai/lab"
+            },
+            {
+              "text": "OpenClaw 一键部署",
+              "href": "https://yunwu.ai/openclaw"
+            },
+            {
+              "text": "API 文档",
+              "href": "https://yunwu.apifox.cn/"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "开启AI新体验",
+              "type": "button"
+            },
+            {
+              "text": "API 文档",
+              "type": "submit"
+            },
+            {
+              "text": "联系我们",
+              "type": "button"
+            },
+            {
+              "text": "控制台",
+              "type": "submit"
+            },
+            {
+              "text": "公告",
+              "type": "button"
+            },
+            {
+              "text": "语言",
+              "type": "button"
+            },
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "今日关闭",
+              "type": "button"
+            },
+            {
+              "text": "关闭公告",
+              "type": "button"
+            }
+          ],
+          "inputs": []
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "定价页": {
+        "title": "定价 - 灵活、可扩展的计费方案｜YUNWU.AI - 云雾 API",
+        "url": "https://yunwu.ai/pricing",
+        "text_length": 4241,
+        "text": "云雾 API\n99+\n登录\n筛选\n重置\n供应商\n全部供应商\n479\nOpenAI\n103\nAnthropic\n15\nGoogle\n41\nOpenAI Plus\n28\nB\nBailian (阿里云百炼)\n97\nDeepSeek\n24\nG\nGrok (xAI)\n26\nDoubao (豆包)\n22\nMidjourney\n14\nC\nChatGLM (智谱)\n15\nKling (可灵)\n15\nMoonshot\n10\nMinimax\n13\nOllama\n19\nF\nFlux\n2\nX\nXiaomiMiMo\n3\nMistral\n3\nV\nVidu\n12\nWenxin (文心)\n9\nSiliconFlow（硅基流动）\n4\nSpark (讯飞星火)\n4\n展开更多\n模型类型\n全部类型\n479\n对话\n1\n检索\n11\n图像\n45\n文本\n334\n音视频\n83\n标签\n全部标签\n479\n参考生视频\n26\n对话\n340\n多模态\n15\n工具\n58\n绘画\n46\n联网\n16\n弃用\n2\n识图\n117\n视频\n49\n首尾帧\n21\n首帧\n3\n思考\n84\n搜索\n4\n文本\n1\n文本嵌入\n6\n异步\n53\n音频\n31\n重排序\n5\ndall-e-3格式\n13\n展开更多\n可用令牌分组\n全部分组\n全部\nClaude Code专属\nx5\nCodex专属\nx0.8\nMJ慢速\nx0.6\ndefault\nx1\ngemini-cli\nx1.5\nofficial_Claude\nx8\n企业级高可用大模型\nx1\n优质banana\nx1\n优质gemini\nx2.4\n优质grok\nx6\n优质官转OpenAI\nx8\n优质官转gemini\nx6\n官转\nx3\n官转OpenAI\nx6\n官转gemini\nx3\n官转克劳德1\nx4\n官转克劳德2\nx6\n官转克劳德3\nx12\n特价 Claude Code\nx1.2\n特价kling\nx0.7\n特价vidu\nx0.625\n直连克劳德\nx16\n纯AZ\nx1.5\n限时体验\nx1.4\n限时特价\nx0.6\n展开更多\n计费类型\n全部类型\n479\n按量计费\n363\n按次计费\n102\n按视频尺寸计费\n5\n按视频时间计费\n9\n全部供应商\nTotal 479 models\n\n查看所有可用的AI模型供应商，包括众多知名供应商的模型。\n\n复制\n倍率\n表格视图\nM\ngemini-3.5-flash\n文本\n输入价格 ⚡3.6000/M\n补全价格 ⚡21.6000/M\n缓存命中价格 ⚡0.3600/M\n\nGemini 3.5 Flash 已正式发布 (GA)，性能稳定，可大规模用于生产环境。作为我们最智能的 Flash 模型，它在智能体执行、编码和长期任务方面可大规模提供持续的领先性能。\n\n对话\n工具\n识图\n按量计费\ngpt-image-2\n图像\n输入价格 ⚡3.0000/M\n补全价格 ⚡18.0000/M\n\nGPT Image 2 是我们最先进的图像生成模型，支持快速、高质量的图像生成和编辑。它支持灵活的图像尺寸和高保真图像输入。\n\n绘画\ndall-e-3格式\n按量计费\nB\nqwen-image-2.0-2026-03-03\n图像\n模型价格 ⚡0.2600\n\nQwen-Image-2.0系列加速版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染1k token指令支持能力、更细腻的真实质感，细腻刻画写实场景、更强的语义遵循能力。加速版有效实现了模型效果和性能的最佳平衡\n\n绘画\n按张计费\nB\nqwen3.7-max\n文本\n输入价格 ⚡12.0000/M\n补全价格 ⚡36.0000/M\n\nQwen3.7系列中规模最大、综合能力最强的Max模型，当前开放纯文本模型能力供体验。Qwen3.7是面向智能体时代的新一代旗舰模型，核心优势在于智能体能力的广度与深度：在编程、办公与生产力、长周期自主执行方面均能出色胜任各项任务。\n\n对话\n工具\n按量计费\nB\nwan2.7-image-pro\n图像\n模型价格 ⚡0.6500\n\n万相2.7-图像生成与编辑旗舰版模型，支持文生图、文生组图、图生组图、图像编辑、多图参考生成、交互式编辑，在文字渲染、主体一致性、复杂指令遵循上都有更强表现。\n\n绘画\n按张计费\ngemini-3.1-flash-lite\n文本\n输入价格 ⚡0.3750/M\n补全价格 ⚡2.2500/M\n缓存命中价格 ⚡0.0375/M\n\nGoogle 旗下最具成本效益的模型，针对高容量智能体任务、翻译和简单的数据处理进行了优化。\n\n对话\n工具\n识图\n按量计费\ngpt-chat-latest\n文本\n输入价格 ⚡7.5000/M\n补全价格 ⚡45.0000/M\n\ngpt-chat-latest指向当前在ChatGPT中使用的最新即时模型。\n\n对话\n工具\n按量计费\nG\ngrok-4.2-fast\n对话\n输入价格 ⚡0.4000/M\n补全价格 ⚡3.0000/M\n\nGrok-4.2-Fast 是 xAI 推出的 Grok 4 系列 中的一个快速、经济版模型\n\n文本\n按量计费\nclaude-opus-4-7\n文本\n输入价格 ⚡5.0000/M\n补全价格 ⚡25.0000/M\n缓存创建价格 ⚡6.2500/M\n缓存命中价格 ⚡0.5000/M\n\nClaude Opus 4.7 支持 100 万令牌上下文窗口 、128k 最大输出令牌、 自适应思维 ，以及与 Claude Opus 4.6 相同的工具和平台功能。\n\n对话\n识图\n工具\n按量计费\ndoubao-seed-2-0-lite-260428\n文本\n输入价格 ⚡0.9000/M\n补全价格 ⚡5.4000/M\n音频输入价格 ⚡13.5000/M\n\n豆包大模型家族首款全模态理解模型，支持视频、图像、音频、文本原生统一理解，同时升级Agent、Coding与GUI能力\n\n对话\n工具\n按量计费\ndoubao-seed-2-0-mini-260428\n文本\n输入价格 ⚡0.3000/M\n补全价格 ⚡3.0000/M\n音频输入价格 ⚡4.5000/M\n\n豆包大模型家族全模态理解模型，更短的思考长度，更高的tokens效率\n\n对话\n工具\n按量计费\ngpt-5.5-pro\n文本\n输入价格 ⚡180.0000/M\n补全价格 ⚡1080.0000/M\n\nGPT-5.5pro现可用于ResponsesAPI请求的处理，包括通过BBatch API进行操作，以在响应API请求之前支持多轮模型交互功能，并将在未来实现其他高级API特性。由于GPT-5.5pro旨在应对复杂问题，某些请求的处理过程可能需要数分钟才能完成。为避免超时情况发生，请尝试使用后台模式。\n\n对话\n工具\n按量计费\nB\nqwen3.6-max-preview\n文本\n输入价格 ⚡13.5000/M\n补全价格 ⚡81.0000/M\n\nQwen3.6系列中规模最大、综合能力最强的Max模型Preview版本，当前开放纯文本模型能力供体验。相较于此前发布的Qwen3-Max和Qwen3.6-Plus，本模型在vibe coding能力上进一步提升、coding agent执行更加高效、前端编程开发能力显著提升；长尾知识能力进一步升级。\n\n阶梯计费\n对话\n工具\n按量计费\ndeepseek-v4-flash\n文本\n输入价格 ⚡1.0000/M\n补全价格 ⚡2.0000/M\n缓存命中价格 ⚡0.0200/M\n\nDeepSeek-V4-Flash 是DeepSeek V4系列的轻量化版本，主打高性价比与高吞吐效率，适合通用对话和基础文本任务，同时支持百万Token长上下文和高效推理\n\n对话\n工具\n按量计费\ndeepseek-v4-pro\n文本\n输入价格 ⚡3.0000/M\n补全价格 ⚡6.0000/M\n缓存命中价格 ⚡0.0252/M\n\nDeepSeek-V4-Pro 是DeepSeek推出的高性能开源大模型，具备顶尖推理与Agent能力，支持超长上下文，适配国产昇腾芯片，性价比极高\n\n对话\n思考\n工具\n按量计费\ngemini-3.1-flash-tts-preview\n音视频\n输入价格 ⚡2.4000/M\n补全价格 ⚡48.0000/M\n\ngemini-3.1-flash-tts-preview文字转语音音频模型经过优化，可实现高性价比、低延迟、可控的语音生成。\n\n音频\n按量计费\ngpt-5.5\n文本\n输入价格 ⚡3.0000/M\n补全价格 ⚡18.0000/M\n缓存命中价格 ⚡0.3000/M\n\nGPT-5.5是OpenAI于2026年4月24日发布的旗舰大语言模型，定位为面向实际工作与智能体的新型智能，核心突破在于自主规划与执行多步骤复杂任务，擅长编程、计算机操作、科研分析等领域，并以更少Token消耗实现更高效率。加后缀high/low/medium/xhigh代表思考努力程度\n\n阶梯计费\n对话\n识图\n按量计费\nG\ngrok-4-20-non-reasoning\n文本\n输入价格 ⚡1.2000/M\n补全价格 ⚡3.6000/M\n\nGrok 4.20 是xai最新的旗舰型号，具备行业领先的速度和代理工具调用能力。它结合了市场上最低的幻觉率和严格的及时依从，始终提供准确且真实的回复。\n\n对话\n工具\n按量计费\nG\ngrok-4-20-reasoning\n文本\n输入价格 ⚡1.2000/M\n补全价格 ⚡3.6000/M\n\nGrok 4.20 是xai最新的旗舰型号，具备行业领先的速度和代理工具调用能力。它结合了市场上最低的幻觉率和严格的及时依从，始终提供准确且真实的回复。\n\n对话\n工具\n按量计费\nB\nhappyhorse-1.0-i2v\n音视频\n价格 ⚡1.260/s\n\nHappyHorse-1.0-I2V支持图生视频，具备高度还原的动态画面生成能力，能够精准理解文本语义，输出流畅自然、细节丰富的高质量视频。\n\n视频\n按视频时间计费\n1\n2\n3\n4\n...\n23\n24\n每页条数：20\n© 2026 Yunwu API · Terms of Service · Privacy Policy\n云雾 API\n首页\n控制台\n请先登录以访问工作台\n模型广场\n代理加盟\n联系我们\n模型体验\nOpenClaw 一键部署\nAPI 文档\n公告\n语言\n登录",
+        "interactions": {
+          "links": [
+            {
+              "text": "云雾 API",
+              "href": "https://yunwu.ai/"
+            },
+            {
+              "text": "登录",
+              "href": "https://yunwu.ai/login"
+            },
+            {
+              "text": "首页",
+              "href": "https://yunwu.ai/"
+            },
+            {
+              "text": "模型广场",
+              "href": "https://yunwu.ai/pricing"
+            },
+            {
+              "text": "代理加盟",
+              "href": "https://yunwu.ai/affiliate"
+            },
+            {
+              "text": "联系我们",
+              "href": "https://yunwu.ai/customersupport"
+            },
+            {
+              "text": "模型体验",
+              "href": "https://yunwu.ai/lab"
+            },
+            {
+              "text": "OpenClaw 一键部署",
+              "href": "https://yunwu.ai/openclaw"
+            },
+            {
+              "text": "API 文档",
+              "href": "https://yunwu.apifox.cn/"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "登录",
+              "type": "button"
+            },
+            {
+              "text": "重置",
+              "type": "button"
+            },
+            {
+              "text": "全部供应商\n479",
+              "type": "button"
+            },
+            {
+              "text": "OpenAI\n103",
+              "type": "button"
+            },
+            {
+              "text": "Anthropic\n15",
+              "type": "button"
+            },
+            {
+              "text": "Google\n41",
+              "type": "button"
+            },
+            {
+              "text": "OpenAI Plus\n28",
+              "type": "button"
+            },
+            {
+              "text": "B\nBailian (阿里云百炼)\n97",
+              "type": "button"
+            },
+            {
+              "text": "DeepSeek\n24",
+              "type": "button"
+            },
+            {
+              "text": "G\nGrok (xAI)\n26",
+              "type": "button"
+            },
+            {
+              "text": "Doubao (豆包)\n22",
+              "type": "button"
+            },
+            {
+              "text": "Midjourney\n14",
+              "type": "button"
+            },
+            {
+              "text": "C\nChatGLM (智谱)\n15",
+              "type": "button"
+            },
+            {
+              "text": "Kling (可灵)\n15",
+              "type": "button"
+            },
+            {
+              "text": "Moonshot\n10",
+              "type": "button"
+            },
+            {
+              "text": "Minimax\n13",
+              "type": "button"
+            },
+            {
+              "text": "Ollama\n19",
+              "type": "button"
+            },
+            {
+              "text": "F\nFlux\n2",
+              "type": "button"
+            },
+            {
+              "text": "X\nXiaomiMiMo\n3",
+              "type": "button"
+            },
+            {
+              "text": "Mistral\n3",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "",
+              "type": "text",
+              "placeholder": "模糊搜索模型名称"
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            }
+          ]
+        },
+        "has_login_form": false,
+        "has_register_form": false
+      },
+      "登录页": {
+        "title": "登录 - 访问您的 YUNWU.AI 账户 - 云雾 API",
+        "url": "https://yunwu.ai/login",
+        "text_length": 148,
+        "text": "99+\n云雾 API\n更强模型\n更低价格\n更易落地\n\n致力于为开发者提供快速、便捷的 Web API 接口调用方案，打造稳定且易于使用的 API 接口平台，一站式集成几乎所有 AI 大模型。\n\n用户登录\n密码登录\n用户名或邮箱\n密码\n我已阅读并同意\n《用户协议》\n忘记密码？\n登录\n没有账户？注册",
+        "interactions": {
+          "links": [
+            {
+              "text": "云雾 API",
+              "href": "https://yunwu.ai/"
+            },
+            {
+              "text": "云雾 API",
+              "href": "https://yunwu.ai/"
+            },
+            {
+              "text": "《用户协议》",
+              "href": ""
+            },
+            {
+              "text": "注册",
+              "href": "https://yunwu.ai/register"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "忘记密码？",
+              "type": "button"
+            },
+            {
+              "text": "登录",
+              "type": "button"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "username",
+              "type": "text",
+              "placeholder": "请输入您的用户名或邮箱地址"
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "placeholder": "请输入您的密码"
+            },
+            {
+              "name": "",
+              "type": "checkbox",
+              "placeholder": ""
+            }
+          ]
+        },
+        "has_login_form": true,
+        "has_register_form": true
+      }
+    }
+  }
+}

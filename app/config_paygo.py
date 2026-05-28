@@ -1,142 +1,101 @@
-﻿## ============================================================
-## config_paygo.py — 按量计费配置（独立模块）
-## 参考 zzztoken / aihubmix / jiekou.ai 的按量/按次定价
-## ============================================================
+﻿# -*- coding: utf-8 -*-
+"""计费配置 — 次数资源包（主推） + 按量计费（开发者模式）"""
 
-# ========== 按量计费定价 ==========
-# 参考竞品:
-#   aihubmix: $0.003-$0.009/Mt
-#   zzztoken: $0.010-$0.500/次
-#   jiekou.ai: Claude 4.7 $4.75/Mt 输入 / $23.75/Mt 输出
-#   next-api: Free → $50+ → $200+ → $500+ → $1000+
+# ══════════════════════════════════════════════════════════
+# 一、次数资源包（主推）
+# ══════════════════════════════════════════════════════════
 
-# 按量计费模式: 用户预充值，按 token 消耗扣费
-# 价格单位: 人民币 元/百万token (¥/Mt)
-
-PAYGO_PRICING = {
-    # ── MiniMax 官方 ──
-    "minimax-abab6.5s": {
-        "input_price": 0.5,       # ¥0.5/百万输入token
-        "output_price": 1.5,      # ¥1.5/百万输出token
-        "provider": "minimax_official",
-    },
-    "minimax-abab5.5s": {
-        "input_price": 0.3,
-        "output_price": 1.0,
-        "provider": "minimax_official",
-    },
-
-    # ── MiniMax 中转站版（通过第三方渠道）──
-    # 参考 zzztoken: $0.010/次，我们定价更低
-    "minimax-relay-m2.5": {
-        "input_price": 0.2,
-        "output_price": 0.8,
-        "provider": "minimax_relay",
-    },
-    "minimax-relay-m2.7": {
-        "input_price": 0.3,
-        "output_price": 1.0,
-        "provider": "minimax_relay",
-    },
-
-    # ── DeepSeek ──
-    "deepseek-chat": {
-        "input_price": 0.3,
-        "output_price": 0.8,
-        "provider": "deepseek",
-    },
-    "deepseek-reasoner": {
-        "input_price": 0.5,
-        "output_price": 1.5,
-        "provider": "deepseek",
-    },
-    "deepseek-v4-flash": {
-        "input_price": 0.4,
-        "output_price": 1.2,
-        "provider": "deepseek",
-    },
-    "deepseek-v4-pro": {
-        "input_price": 0.8,
-        "output_price": 2.5,
-        "provider": "deepseek",
-    },
-
-    # ── 通义千问 ──
-    "qwen-max": {
-        "input_price": 1.0,
-        "output_price": 3.0,
-        "provider": "qwen",
-    },
-    "qwen-plus": {
-        "input_price": 0.5,
-        "output_price": 1.5,
-        "provider": "qwen",
-    },
-    "qwen-turbo": {
-        "input_price": 0.2,
-        "output_price": 0.5,
-        "provider": "qwen",
-    },
-
-    # ── OpenAI ──
-    "gpt-4o": {
-        "input_price": 2.0,
-        "output_price": 8.0,
-        "provider": "openai",
-    },
-    "gpt-4o-mini": {
-        "input_price": 0.5,
-        "output_price": 2.0,
-        "provider": "openai",
-    },
+PACKAGES = {
+    "trial":   {"name": "体验包", "price": 9.9,  "calls": 300,   "desc": "拉新入门"},
+    "basic":   {"name": "普通包", "price": 29,   "calls": 1000,  "desc": "主力套餐"},
+    "pro":     {"name": "进阶包", "price": 68,   "calls": 2500,  "desc": "高频使用"},
+    "max":     {"name": "重度包", "price": 128,  "calls": 5000,  "desc": "工作室级别"},
 }
 
-# ========== 充值档位 ==========
-# 参考 zzztoken 的充值倍率设计、next-api 的消费等级
-RECHARGE_PLANS = [
-    {"amount": 10,   "bonus": 0,   "name": "小额体验"},
-    {"amount": 50,   "bonus": 5,   "name": "标准充值"},    # 送 ¥5
-    {"amount": 100,  "bonus": 15,  "name": "超值套餐"},    # 送 ¥15
-    {"amount": 500,  "bonus": 100, "name": "专业套餐"},    # 送 ¥100
+# 次数包适用模型（对话模型）
+PACKAGE_MODELS = [
+    "deepseek-v4-flash",
+    "qwen-plus", "qwen-turbo",
+    "hunyuan-turbo",
+    "ernie-speed",
+    "doubao-lite", "doubao-pro",
 ]
 
-# ========== 免费额度（引流用，参考 next-api 的 Free Tier） ==========
-FREE_TIER = {
-    "initial_balance": 1.0,      # 注册送 ¥1 体验金
-    "daily_free_quota": 10000,   # 每天前 1万 token 免费
-    "free_models": [             # 免费可用的模型
-        "minimax-abab5.5s",
-        "deepseek-chat",
-        "qwen-turbo",
-    ],
+# 软上限：单次超过此 token 算多次
+SOFT_LIMIT = 8000          # ≤8000 tokens = 1次
+SOFT_LIMIT_TIER2 = 32000   # 8001-32000 tokens = 2次
+# >32000 tokens = 3次（或引导到按量模式）
+
+def calc_call_cost(total_tokens: int) -> int:
+    """根据 token 消耗计算扣除次数"""
+    if total_tokens <= SOFT_LIMIT:
+        return 1
+    elif total_tokens <= SOFT_LIMIT_TIER2:
+        return 2
+    else:
+        return 3
+
+# ══════════════════════════════════════════════════════════
+# 二、按量计费（开发者模式，弱显示）
+# ══════════════════════════════════════════════════════════
+
+PAYGO_TIERS = {
+    10:  {"name": "小额", "multiplier": 1.60},
+    50:  {"name": "常规", "multiplier": 1.45},
+    100: {"name": "进阶", "multiplier": 1.30},
+    300: {"name": "大额", "multiplier": 1.15},
 }
 
-# ========== 并发等级（按累计消费自动升级） ==========
-# 参考 next-api.com 的 Tier 体系
-PAYGO_CONCURRENCY_TIERS = [
-    {"min_balance": 0,     "qps": 3,   "name": "Free"},
-    {"min_balance": 10,    "qps": 10,  "name": "Bronze"},
-    {"min_balance": 50,    "qps": 30,  "name": "Silver"},
-    {"min_balance": 200,   "qps": 60,  "name": "Gold"},
-    {"min_balance": 500,   "qps": 100, "name": "Platinum"},
+# 仅按量的模型（长文本 / 推理）
+PAYGO_ONLY_MODELS = [
+    "deepseek-v4-pro",
+    "qwen-max",
+    "kimi-k2",
+    "hunyuan-pro",
+    "ernie-4.0-turbo",
 ]
 
-def get_paygo_price(model: str):
-    """获取模型的按量定价"""
-    return PAYGO_PRICING.get(model)
+# 上游官方成本（¥/百万token，blended 1:3 输入输出比）
+UPSTREAM_COST = {
+    "deepseek-v4-flash": 1.625,
+    "deepseek-v4-pro":   6.5,
+    "qwen-plus":         1.0,
+    "qwen-max":          2.45,
+    "qwen-turbo":        0.487,
+    "kimi-k2":           4.875,
+    "hunyuan-turbo":     1.475,
+    "hunyuan-pro":       3.25,
+    "ernie-4.0-turbo":   2.3,
+    "ernie-speed":       0.825,
+    "doubao-lite":       0.487,
+    "doubao-pro":        1.225,
+}
 
-def calculate_cost(model: str, prompt_tokens: int, completion_tokens: int) -> float:
-    """计算一次调用的费用"""
-    price = PAYGO_PRICING.get(model)
-    if not price:
-        return 0
-    input_cost = (prompt_tokens / 1000000) * price["input_price"]
-    output_cost = (completion_tokens / 1000000) * price["output_price"]
-    return round(input_cost + output_cost, 6)
+# ══════════════════════════════════════════════════════════
+# 三、注册福利
+# ══════════════════════════════════════════════════════════
 
-def get_concurrency_tier(balance: float):
-    """根据余额获取并发等级"""
-    for tier in reversed(PAYGO_CONCURRENCY_TIERS):
-        if balance >= tier["min_balance"]:
-            return tier
-    return PAYGO_CONCURRENCY_TIERS[0]
+SIGNUP_FREE_CALLS = 50   # 新用户送 50 次
+SIGNUP_BONUS_DESC = "新用户赠送 50 次免费调用，覆盖所有对话模型"
+
+# ══════════════════════════════════════════════════════════
+# 四、风控限制
+# ══════════════════════════════════════════════════════════
+
+IP_DAILY_LIMIT = 2000     # 单 IP 日请求上限
+USER_DAILY_CALLS = 5000   # 单账号日消耗上限
+RPM_LIMIT = 60            # 每分钟请求数
+TPM_LIMIT = 500000        # 每分钟 token 数
+
+# ══════════════════════════════════════════════════════════
+# 五、私域引流
+# ══════════════════════════════════════════════════════════
+
+QQ_GROUP_TEXT = "加入QQ群获取配置教程、最新模型动态、专属技术支持"
+QQ_GROUP_NUMBER = ""  # 建群后填入
+
+BACKEND_SERVICES = [
+    {"name": "远程安装服务", "price": 19.9,  "desc": "NextChat / OpenWebUI / OpenClaw 远程部署"},
+    {"name": "AI入门教程",   "price": 9.9,   "desc": "Prompt合集 + AI工具使用指南"},
+    {"name": "全托管配置",   "price": 50,    "desc": "API接入 + 客户端配置一站式服务"},
+]

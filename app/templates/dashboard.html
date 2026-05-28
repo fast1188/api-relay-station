@@ -1,129 +1,117 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>仪表盘 - AI API Relay</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f5; }
-        .nav { background: white; border-bottom: 1px solid #e5e7eb; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
-        .nav-logo { font-size: 18px; font-weight: 700; color: #1a73e8; }
-        .nav-user { font-size: 14px; color: #666; }
-        .nav-user a { color: #dc2626; text-decoration: none; margin-left: 12px; }
-        .nav-user a:hover { text-decoration: underline; }
-        .container { max-width: 720px; margin: 32px auto; padding: 0 16px; }
-        .card { background: white; border-radius: 12px; padding: 28px; margin-bottom: 20px; box-shadow: 0 1px 8px rgba(0,0,0,0.06); }
-        .card h2 { font-size: 16px; color: #333; margin-bottom: 16px; }
-        .stat-row { display: flex; gap: 16px; flex-wrap: wrap; }
-        .stat { flex: 1; min-width: 120px; padding: 16px; background: #f8fafc; border-radius: 10px; text-align: center; }
-        .stat-value { font-size: 24px; font-weight: 700; color: #1a73e8; }
-        .stat-label { font-size: 12px; color: #888; margin-top: 4px; }
-        .key-box { display: flex; align-items: center; gap: 10px; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px 14px; font-size: 13px; font-family: monospace; word-break: break-all; }
-        .key-box .copy-btn { flex-shrink: 0; padding: 6px 14px; background: #1a73e8; color: white; border: none; border-radius: 6px; font-size: 12px; cursor: pointer; }
-        .key-box .copy-btn:hover { background: #1557b0; }
-        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-        .info-item { padding: 10px 14px; background: #f8fafc; border-radius: 8px; }
-        .info-label { font-size: 12px; color: #888; }
-        .info-value { font-size: 14px; color: #333; font-weight: 500; margin-top: 2px; }
-        .endpoint { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 12px 16px; font-size: 13px; font-family: monospace; color: #166534; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>控制台 — API Relay Station</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0a0e17; color: #e0e8f0; font-family: -apple-system, BlinkMacSystemFont, sans-serif; min-height: 100vh; }
+.container { max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+h1 { font-size: 1.5rem; color: #fff; margin-bottom: 24px; }
+.card { background: #0f1623; border: 1px solid rgba(0,212,255,0.12); border-radius: 14px; padding: 20px; margin-bottom: 16px; }
+.card-title { font-size: 0.9rem; color: #8899aa; margin-bottom: 12px; }
+.key-box { background: #080c14; padding: 12px 16px; border-radius: 8px; font-family: monospace; font-size: 0.85rem; color: #00d4ff; word-break: break-all; margin: 8px 0; }
+.stat-row { display: flex; gap: 16px; flex-wrap: wrap; }
+.stat-item { flex: 1; min-width: 120px; background: #080c14; border-radius: 10px; padding: 14px; text-align: center; }
+.stat-value { font-size: 1.5rem; font-weight: 700; color: #00d4ff; }
+.stat-label { font-size: 0.75rem; color: #667788; margin-top: 4px; }
+.tabs { display: flex; gap: 0; margin-bottom: 16px; border-bottom: 1px solid rgba(0,212,255,0.1); }
+.tab { padding: 8px 20px; cursor: pointer; color: #667788; font-size: 0.85rem; border-bottom: 2px solid transparent; transition: all 0.2s; }
+.tab.active { color: #00d4ff; border-bottom-color: #00d4ff; }
+.tab:hover { color: #fff; }
+.recharge-btn { display: inline-block; background: linear-gradient(135deg, #00d4ff, #0088aa); color: #0a0e17; padding: 8px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.85rem; margin: 6px 4px; transition: opacity 0.2s; }
+.recharge-btn:hover { opacity: 0.85; }
+.recharge-btn.secondary { background: rgba(0,212,255,0.1); color: #00d4ff; border: 1px solid rgba(0,212,255,0.3); }
+.service-item { padding: 10px 0; border-bottom: 1px solid rgba(0,212,255,0.05); }
+.service-item b { color: #00d4ff; }
+.service-item:last-child { border-bottom: none; }
+.qq-box { background: rgba(0,212,255,0.05); border: 1px solid rgba(0,212,255,0.15); border-radius: 10px; padding: 14px; margin-top: 12px; font-size: 0.85rem; }
+</style>
 </head>
 <body>
-    <div class="nav">
-        <div class="nav-logo">⚡ AI API Relay</div>
-        <div class="nav-user">
-            {{ user.email }}
-            <a href="/logout">退出</a>
-        </div>
+<div class="container">
+  <h1>🚀 控制台</h1>
+
+  <!-- 统计卡片 -->
+  <div class="card">
+    <div class="stat-row">
+      <div class="stat-item">
+        <div class="stat-value">{{remaining_calls}}</div>
+        <div class="stat-label">剩余次数</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">¥{{paygo_balance}}</div>
+        <div class="stat-label">按量余额</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">{{daily_used}}</div>
+        <div class="stat-label">今日已用</div>
+      </div>
     </div>
-    <div class="container">
-        <div class="card">
-            <h2>📊 用量概览</h2>
-            <div class="stat-row">
-                <div class="stat">
-                    <div class="stat-value">¥{{ "%.2f"|format(balance) }}</div>
-                    <div class="stat-label">账户余额</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">{{ today_tokens }}</div>
-                    <div class="stat-label">今日 Token 使用</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">{{ created_at }}</div>
-                    <div class="stat-label">注册日期</div>
-                </div>
-            </div>
-                <div class="card">
-            <h2>🎁 邀请好友，各得 ¥2</h2>
-            <div style="margin-bottom:12px;font-size:13px;color:#666;">
-                每邀请一位好友注册，你们各得 <strong>¥2</strong>！
-            </div>
-            <div class="key-box">
-                <span>{{ referral_link }}</span>
-                <button class="copy-btn" onclick="navigator.clipboard.writeText(`{{ referral_link }}`).then(()=>this.textContent='已复制').then(()=>setTimeout(()=>this.textContent='复制',2000))">复制</button>
-            </div>
-            <div class="stat-row" style="margin-top:14px;">
-                <div class="stat">
-                    <div class="stat-value">{{ referral_count }}</div>
-                    <div class="stat-label">已邀请好友</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">¥{{ "%.2f"|format(referral_earnings) }}</div>
-                    <div class="stat-label">邀请收益</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-value">{{ referral_code }}</div>
-                    <div class="stat-label">邀请码</div>
-                </div>
-            </div>
-        </div></div>
+  </div>
 
-        <div class="card">
-            <h2>🔑 我的 API Key</h2>
-            <div class="key-box">
-                <span>{{ api_key }}</span>
-                <button class="copy-btn" onclick="navigator.clipboard.writeText(`{{ api_key }}`).then(()=>this.textContent='已复制').then(()=>setTimeout(()=>this.textContent='复制',2000))">复制</button>
-            </div>
-            <div style="margin-top:12px;font-size:13px;color:#888;">
-                在任意 OpenAI 兼容客户端中使用此 Key
-            </div>
-        </div>
+  <!-- API Key -->
+  <div class="card">
+    <div class="card-title">🔑 你的 API Key</div>
+    <div class="key-box">{{api_key}}</div>
+    <p style="font-size:0.75rem;color:#667788;margin-top:8px">请妥善保管，不要公开分享</p>
+  </div>
 
-        <div class="card">
-            <h2>🔌 接入信息</h2>
-            <div class="endpoint">Base URL: https://api.skillai.top/v1</div>
-            <div style="margin-top:12px;font-size:13px;color:#666;line-height:1.7;">
-                <strong>示例 (Python):</strong><br>
-                <code style="background:#f5f5f5;padding:2px 6px;border-radius:4px;font-size:12px;">
-                from openai import OpenAI<br>
-                client = OpenAI(api_key="sk-...", base_url="https://api.skillai.top/v1")<br>
-                response = client.chat.completions.create(model="minimax-abab6.5s", messages=[{"role":"user","content":"你好"}])
-                </code>
-            </div>
-        </div>
-
-        <div class="card">
-            <h2>📋 信息</h2>
-            <div class="info-grid">
-                <div class="info-item">
-                    <div class="info-label">邮箱</div>
-                    <div class="info-value">{{ user.email }}</div>
-                </div>
-                <div class="info-item">
-                    <div class="info-label">用户 ID</div>
-                    <div class="info-value">#{{ user.id }}</div>
-                </div>
-                <div class="info-item">
-                    <div class="info-label">账户状态</div>
-                    <div class="info-value">{% if user.is_active %}✅ 正常{% else %}❌ 已停用{% endif %}</div>
-                </div>
-                <div class="info-item">
-                    <div class="info-label">计费模式</div>
-                    <div class="info-value">按量计费</div>
-                </div>
-            </div>
-        </div>
+  <!-- 充值 — 次数包（默认显示） -->
+  <div class="card" id="packagePanel">
+    <div class="tabs">
+      <div class="tab active" onclick="switchMode('package')">📦 次数资源包</div>
+      <div class="tab" onclick="switchMode('paygo')" style="font-size:0.78rem;opacity:0.7">⌨️ 按量计费（开发者）</div>
     </div>
+    <div class="card-title" style="margin-top:8px">购买次数包 — 不限模型，不限长度（单次≤8000token）</div>
+    <a href="#" class="recharge-btn" onclick="recharge('package','trial')">体验包 ¥9.9 / 300次</a>
+    <a href="#" class="recharge-btn" onclick="recharge('package','basic')">普通包 ¥29 / 1000次</a>
+    <a href="#" class="recharge-btn" onclick="recharge('package','pro')">进阶包 ¥68 / 2500次</a>
+    <a href="#" class="recharge-btn" onclick="recharge('package','max')">重度包 ¥128 / 5000次</a>
+    <p style="font-size:0.7rem;color:#667788;margin-top:10px">适用于常规对话场景，超大上下文（如超长文档总结）建议使用开发者按量模式。</p>
+  </div>
+
+  <!-- 充值 — 按量（默认隐藏） -->
+  <div class="card" id="paygoPanel" style="display:none">
+    <div class="tabs">
+      <div class="tab" onclick="switchMode('package')">📦 次数资源包</div>
+      <div class="tab active" onclick="switchMode('paygo')" style="font-size:0.78rem;opacity:0.7">⌨️ 按量计费（开发者）</div>
+    </div>
+    <div class="card-title" style="margin-top:8px;opacity:0.7">适合需精确控制 Token 消耗的高级用户</div>
+    <a href="#" class="recharge-btn secondary" onclick="recharge('paygo','10')">¥10 · 1.6x</a>
+    <a href="#" class="recharge-btn secondary" onclick="recharge('paygo','50')">¥50 · 1.45x</a>
+    <a href="#" class="recharge-btn secondary" onclick="recharge('paygo','100')">¥100 · 1.3x</a>
+    <a href="#" class="recharge-btn secondary" onclick="recharge('paygo','300')">¥300 · 1.15x</a>
+    <p style="font-size:0.7rem;color:#667788;margin-top:10px">按量模式下，长文本模型（Kimi 128K / DeepSeek V4 Pro）仅按量计费可用。</p>
+  </div>
+
+  <!-- 后端服务 -->
+  <div class="card">
+    <div class="card-title">🛠️ 增值服务</div>
+    {{services_html}}
+  </div>
+
+  <!-- QQ群 -->
+  <div class="qq-box">
+    💬 {{qq_group_text}} {{qq_group_number}}
+  </div>
+</div>
+
+<script>
+function switchMode(mode) {
+    document.getElementById('packagePanel').style.display = mode === 'package' ? '' : 'none';
+    document.getElementById('paygoPanel').style.display = mode === 'paygo' ? '' : 'none';
+}
+async function recharge(mode, tier) {
+    const form = new FormData();
+    form.append('mode', mode);
+    form.append('tier', tier);
+    const resp = await fetch('/user/recharge', {method:'POST', body:form});
+    const data = await resp.json();
+    if (data.ok) { alert(data.message); location.reload(); }
+    else { alert(data.error); }
+}
+</script>
 </body>
 </html>

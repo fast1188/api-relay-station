@@ -1,125 +1,123 @@
-## ============================================================
-## database.py — 数据库模型（含包月 + 按量双模式）
-## ============================================================
+﻿# -*- coding: utf-8 -*-
+"""数据库 — 用户表 + 用量记录 + 充值记录"""
 
-from datetime import datetime
-from sqlalchemy import create_engine, Column, Integer, String, Float, DateTime
-from sqlalchemy.orm import declarative_base, sessionmaker
-import os
+import sqlite3, os, time
+from contextlib import contextmanager
 
-DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./data/relay.db")
-engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
-SessionLocal = sessionmaker(bind=engine)
-Base = declarative_base()
+DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "relay.db")
 
-
-# ══════════════════════════════════════════════
-# 包月制用户表
-# ══════════════════════════════════════════════
-class SubUser(Base):
-    """包月制用户 — 按月付费，有限额"""
-    __tablename__ = "sub_users"
-    id = Column(Integer, primary_key=True)
-    api_key = Column(String(64), unique=True, index=True, nullable=False)
-    name = Column(String(64), default="")
-    tier = Column(String(16), default="basic")       # trial/basic/standard/pro/ultimate
-    qps = Column(Integer, default=2)
-    daily_tokens = Column(Integer, default=500000)
-    is_active = Column(Integer, default=1)
-    created_at = Column(DateTime, default=datetime.utcnow)
-    expires_at = Column(DateTime, nullable=True)       # 套餐到期时间
-    total_spent = Column(Float, default=0.0)           # 累计消费（¥）
-
-# ══════════════════════════════════════════════
-# 按量计费用户表
-# ══════════════════════════════════════════════
-class PayGoUser(Base):
-    """按量计费用户 — 预充值，按量扣费"""
-    __tablename__ = "paygo_users"
-    id = Column(Integer, primary_key=True)
-    api_key = Column(String(64), unique=True, index=True, nullable=False)
-    name = Column(String(64), default="")
-    balance = Column(Float, default=0.0)               # 账户余额（¥）
-    total_recharged = Column(Float, default=0.0)       # 累计充值（¥）
-    total_spent = Column(Float, default=0.0)           # 累计消费（¥）
-    is_active = Column(Integer, default=1)
-    created_at = Column(DateTime, default=datetime.utcnow)
-
-# ══════════════════════════════════════════════
-# 充值记录表（按量计费用户）
-# ══════════════════════════════════════════════
-class RechargeLog(Base):
-    """充值记录"""
-    __tablename__ = "recharge_logs"
-    id = Column(Integer, primary_key=True)
-    user_id = Column(Integer, index=True)
-    api_key = Column(String(64), index=True)
-    amount = Column(Float, default=0.0)                # 充值金额
-    bonus = Column(Float, default=0.0)                 # 赠送金额
-    method = Column(String(32), default="manual")      # 充值方式
-    created_at = Column(DateTime, default=datetime.utcnow)
-
-# ══════════════════════════════════════════════
-# 用量日志（通用，包月和按量共用）
-# ══════════════════════════════════════════════
-class UsageLog(Base):
-    """API 调用日志"""
-    __tablename__ = "usage_logs"
-    id = Column(Integer, primary_key=True)
-    user_id = Column(Integer, index=True)
-    billing_type = Column(String(8), default="sub")    # "sub"=包月  "paygo"=按量
-    api_key = Column(String(64), index=True)
-    model = Column(String(64))
-    prompt_tokens = Column(Integer, default=0)
-    completion_tokens = Column(Integer, default=0)
-    total_tokens = Column(Integer, default=0)
-    cost = Column(Float, default=0.0)                  # 扣费金额（仅按量计费模式）
-    created_at = Column(DateTime, default=datetime.utcnow)
-
+@contextmanager
+def get_db():
+    conn = sqlite3.connect(DB_PATH)
+    conn.row_factory = sqlite3.Row
+    try:
+        yield conn
+        conn.commit()
+    except:
+        conn.rollback()
+        raise
+    finally:
+        conn.close()
 
 def init_db():
-    """初始化数据库，创建所有表"""
-    Base.metadata.create_all(bind=engine)
+    with get_db() as db:
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS users (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                email TEXT UNIQUE NOT NULL,
+                password_hash TEXT NOT NULL,
+                api_key TEXT UNIQUE NOT NULL,
+                remaining_calls INTEGER DEFAULT 50,  -- 次数包余额
+                paygo_balance REAL DEFAULT 0.0,       -- 按量余额
+                vip_tier INTEGER DEFAULT 0,           -- 0=次数包模式, 1-4=按量档位
+                role TEXT DEFAULT 'user',
+                created_at INTEGER DEFAULT (strftime('%s','now')),
+                banned INTEGER DEFAULT 0
+            )
+        """)
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS usage_logs (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                user_id INTEGER NOT NULL,
+                model TEXT NOT NULL,
+                tokens_in INTEGER DEFAULT 0,
+                tokens_out INTEGER DEFAULT 0,
+                calls_used INTEGER DEFAULT 0,    -- 消耗次数
+                cost REAL DEFAULT 0.0,            -- 按量消耗
+                mode TEXT DEFAULT 'package',       -- package / paygo
+                created_at INTEGER DEFAULT (strftime('%s','now'))
+            )
+        """)
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS recharge_logs (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                user_id INTEGER NOT NULL,
+                amount REAL NOT NULL,
+                mode TEXT NOT NULL,                -- package / paygo
+                detail TEXT,                       -- 套餐名/档位
+                created_at INTEGER DEFAULT (strftime('%s','now'))
+            )
+        """)
+    print(f"[DB] 数据库就绪: {DB_PATH}")
 
-def get_db():
-    """获取数据库会话（FastAPI 依赖注入用）"""
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
+# ── 用户操作 ──
+def create_user(db, email: str, password_hash: str, api_key: str) -> dict:
+    cur = db.execute(
+        "INSERT INTO users (email, password_hash, api_key) VALUES (?, ?, ?)",
+        (email, password_hash, api_key)
+    )
+    return {"id": cur.lastrowid, "email": email, "remaining_calls": 50, "paygo_balance": 0.0}
 
+def get_user_by_email(db, email: str):
+    return db.execute("SELECT * FROM users WHERE email = ?", (email,)).fetchone()
 
-# ══════════════════════════════════════════════
-# 注册用户表（邮箱+密码自注册）
-# ══════════════════════════════════════════════
-class RegisteredUser(Base):
-    """自注册用户 — 邮箱+密码登录"""
-    __tablename__ = "registered_users"
-    id = Column(Integer, primary_key=True)
-    email = Column(String(128), unique=True, index=True, nullable=False)
-    username = Column(String(64), default="")
-    password_hash = Column(String(256), nullable=False)
-    api_key = Column(String(64), unique=True, index=True, nullable=False)
-    balance = Column(Float, default=0.0)
-    is_active = Column(Integer, default=1)
-    created_at = Column(DateTime, default=datetime.utcnow)
-        last_login_at = Column(DateTime, nullable=True)
-    referral_code = Column(String(32), unique=True, index=True, nullable=True)  # 邀请码
-    referred_by = Column(String(32), nullable=True)  # 谁邀请的（存邀请码）
-    referral_earnings = Column(Float, default=0.0)   # 邀请累计收益
+def get_user_by_api_key(db, api_key: str):
+    return db.execute("SELECT * FROM users WHERE api_key = ?", (api_key,)).fetchone()
 
+def get_user_by_id(db, user_id: int):
+    return db.execute("SELECT * FROM users WHERE id = ?", (user_id,)).fetchone()
 
-# ══════════════════════════════════════════════
-# 邀请记录表
-# ══════════════════════════════════════════════
-class ReferralLog(Base):
-    """邀请记录"""
-    __tablename__ = "referral_logs"
-    id = Column(Integer, primary_key=True)
-    referrer_id = Column(Integer, index=True)          # 邀请人
-    referee_id = Column(Integer, index=True)           # 被邀请人
-    referrer_code = Column(String(32))                 # 邀请码
-    referee_email = Column(String(128))                # 被邀请人邮箱
-    reward = Column(Float, default=0.0)                # 奖励金额
-    created_at = Column(DateTime, default=datetime.utcnow)
+# ── 次数操作 ──
+def deduct_calls(db, user_id: int, count: int) -> bool:
+    """扣次数，余额不足返回 False"""
+    user = get_user_by_id(db, user_id)
+    if user["remaining_calls"] < count:
+        return False
+    db.execute(
+        "UPDATE users SET remaining_calls = remaining_calls - ? WHERE id = ?",
+        (count, user_id)
+    )
+    return True
+
+def add_calls(db, user_id: int, count: int):
+    db.execute(
+        "UPDATE users SET remaining_calls = remaining_calls + ? WHERE id = ?",
+        (count, user_id)
+    )
+
+# ── 按量操作 ──
+def deduct_balance(db, user_id: int, amount: float) -> bool:
+    user = get_user_by_id(db, user_id)
+    if user["paygo_balance"] < amount:
+        return False
+    db.execute(
+        "UPDATE users SET paygo_balance = paygo_balance - ? WHERE id = ?",
+        (amount, user_id)
+    )
+    return True
+
+def add_balance(db, user_id: int, amount: float):
+    db.execute(
+        "UPDATE users SET paygo_balance = paygo_balance + ? WHERE id = ?",
+        (amount, user_id)
+    )
+
+# ── 风控 ──
+def get_user_daily_usage(db, user_id: int) -> int:
+    """今日用量（次数）"""
+    today_start = int(time.time()) - (int(time.time()) % 86400)
+    row = db.execute(
+        "SELECT COALESCE(SUM(calls_used), 0) FROM usage_logs WHERE user_id = ? AND created_at >= ?",
+        (user_id, today_start)
+    ).fetchone()
+    return row[0]

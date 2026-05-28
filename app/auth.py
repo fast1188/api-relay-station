@@ -1,48 +1,21 @@
-﻿## ============================================================
-## auth.py — 双模式认证（包月 + 按量）
-## ============================================================
+﻿# -*- coding: utf-8 -*-
+"""认证 — API Key Bearer Token"""
 
-from fastapi import Request, HTTPException
-from sqlalchemy.orm import Session
-from app.database import SessionLocal, SubUser, PayGoUser
-from app.config_subscription import SUBSCRIPTION_TIERS
-from app.config_paygo import FREE_TIER, get_concurrency_tier
+from fastapi import HTTPException, Security
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+from app.database import get_db, get_user_by_api_key
 
+security = HTTPBearer(auto_error=False)
 
-async def verify_sub_key(request: Request):
-    """验证包月制用户的 API Key"""
-    auth = request.headers.get("Authorization", "")
-    if not auth.startswith("Bearer "):
-        raise HTTPException(401, "Missing or invalid Authorization header")
-    api_key = auth[7:]
-    db = SessionLocal()
-    try:
-        user = db.query(SubUser).filter(SubUser.api_key == api_key, SubUser.is_active == 1).first()
+def authenticate(credentials: HTTPAuthorizationCredentials = Security(security)):
+    """API Key 认证中间件"""
+    if not credentials:
+        raise HTTPException(status_code=401, detail="缺少 API Key")
+    api_key = credentials.credentials.replace("Bearer ", "").strip()
+    with get_db() as db:
+        user = get_user_by_api_key(db, api_key)
         if not user:
-            raise HTTPException(401, "Invalid or inactive subscription API key")
-        tier_config = SUBSCRIPTION_TIERS.get(user.tier)
-        if not tier_config:
-            raise HTTPException(403, f"Unknown tier: {user.tier}")
-        return user, tier_config
-    finally:
-        db.close()
-
-
-async def verify_paygo_key(request: Request):
-    """验证按量计费用户的 API Key"""
-    auth = request.headers.get("Authorization", "")
-    if not auth.startswith("Bearer "):
-        raise HTTPException(401, "Missing or invalid Authorization header")
-    api_key = auth[7:]
-    db = SessionLocal()
-    try:
-        user = db.query(PayGoUser).filter(PayGoUser.api_key == api_key, PayGoUser.is_active == 1).first()
-        if not user:
-            raise HTTPException(401, "Invalid or inactive pay-as-you-go API key")
-        if user.balance <= 0:
-            # 检查免费额度
-            if user.total_spent >= FREE_TIER["initial_balance"]:
-                raise HTTPException(402, "Insufficient balance. Please recharge.")
-        return user
-    finally:
-        db.close()
+            raise HTTPException(status_code=403, detail="无效的 API Key")
+        if user["banned"]:
+            raise HTTPException(status_code=403, detail="账号已被封禁")
+        return dict(user)

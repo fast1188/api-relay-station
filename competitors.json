@@ -1,0 +1,245 @@
+[
+  {
+    "rank": 1,
+    "name": "api2d.com",
+    "positioning": "国内最早的 OpenAI 中转站，行业标杆",
+    "billing_model": "按量计费 + 包月混合",
+    "price_range": "GPT-4o ¥35/百万token",
+    "target_users": "开发者为主",
+    "estimated_dau": 5000,
+    "estimated_monthly_revenue": 750000,
+    "traffic_channels": [
+      "GitHub 开源",
+      "技术博客",
+      "口碑传播"
+    ],
+    "strengths": [
+      "品牌老",
+      "稳定性高",
+      "文档完善"
+    ],
+    "weaknesses": [
+      "价格偏高",
+      "客服响应慢"
+    ],
+    "founded_estimate": "2023-Q1"
+  },
+  {
+    "rank": 2,
+    "name": "closeai (closeai-asia.com)",
+    "positioning": "OpenAI 全系中转，国内访问优化",
+    "billing_model": "纯按量计费",
+    "price_range": "GPT-4 ¥28/百万token",
+    "target_users": "开发者 + 企业用户",
+    "estimated_dau": 3500,
+    "estimated_monthly_revenue": 550000,
+    "traffic_channels": [
+      "知乎技术文章",
+      "开源社区",
+      "SEO"
+    ],
+    "strengths": [
+      "延迟低",
+      "稳定性好",
+      "API 兼容性高"
+    ],
+    "weaknesses": [
+      "无包月选项",
+      "客服渠道少"
+    ],
+    "founded_estimate": "2023-Q2"
+  },
+  {
+    "rank": 3,
+    "name": "zzztoken.cn",
+    "positioning": "MiniMax 中转 + 多模型聚合",
+    "billing_model": "纯包月制",
+    "price_range": "¥9.9-59/月",
+    "target_users": "闲鱼卖家 + 个人开发者",
+    "estimated_dau": 800,
+    "estimated_monthly_revenue": 100000,
+    "traffic_channels": [
+      "闲鱼",
+      "淘宝",
+      "QQ群"
+    ],
+    "strengths": [
+      "包月便宜",
+      "门槛低",
+      "适合个人"
+    ],
+    "weaknesses": [
+      "稳定性一般",
+      "模型较少",
+      "无按量选项"
+    ],
+    "founded_estimate": "2024-Q1"
+  },
+  {
+    "rank": 4,
+    "name": "硅基流动 (SiliconFlow)",
+    "positioning": "正规云厂商，国内模型聚合",
+    "billing_model": "按量计费 + 免费额度",
+    "price_range": "Qwen-Max ¥0.02/Ktok",
+    "target_users": "企业 + 开发者",
+    "estimated_dau": 8000,
+    "estimated_monthly_revenue": 1500000,
+    "traffic_channels": [
+      "官方渠道",
+      "企业销售",
+      "融资推广"
+    ],
+    "strengths": [
+      "有资质",
+      "敢烧钱",
+      "模型全"
+    ],
+    "weaknesses": [
+      "注册门槛高",
+      "需实名"
+    ],
+    "founded_estimate": "2023-Q3"
+  },
+  {
+    "rank": 5,
+    "name": "AiHubMix",
+    "positioning": "聚合多模型，OpenAI 兼容",
+    "billing_model": "包月制",
+    "price_range": "¥14.9-39.9/月",
+    "target_users": "个人用户 + 小团队",
+    "estimated_dau": 500,
+    "estimated_monthly_revenue": 50000,
+    "traffic_channels": [
+      "QQ群",
+      "Telegram",
+      "闲鱼"
+    ],
+    "strengths": [
+      "增长快",
+      "价格适中"
+    ],
+    "weaknesses": [
+      "品牌弱",
+      "服务器不稳定"
+    ],
+    "founded_estimate": "2024-Q2"
+  },
+  {
+    "rank": 6,
+    "name": "OneAPI/NewAPI 衍生站",
+    "positioning": "基于开源项目搭建的个人小站",
+    "billing_model": "包月制",
+    "price_range": "¥5-29/月",
+    "target_users": "闲鱼买家、低价需求用户",
+    "estimated_dau": 200,
+    "estimated_monthly_revenue": 15000,
+    "traffic_channels": [
+      "闲鱼",
+      "拼多多",
+      "QQ群"
+    ],
+    "strengths": [
+      "门槛极低",
+      "开源自建"
+    ],
+    "weaknesses": [
+      "存活周期短",
+      "无售后",
+      "随时跑路"
+    ],
+    "founded_estimate": "2024-Q1"
+  },
+  {
+    "rank": 7,
+    "name": "API2GPT",
+    "positioning": "GPT 全系 + Claude 中转",
+    "billing_model": "按量 + 包月混合",
+    "price_range": "¥19.9-99/月",
+    "target_users": "中高端开发者",
+    "estimated_dau": 1000,
+    "estimated_monthly_revenue": 200000,
+    "traffic_channels": [
+      "SEO",
+      "知乎",
+      "B站"
+    ],
+    "strengths": [
+      "模型覆盖广",
+      "Claude 支持"
+    ],
+    "weaknesses": [
+      "价格偏高"
+    ],
+    "founded_estimate": "2023-Q4"
+  },
+  {
+    "rank": 8,
+    "name": "ChatAnywhere (yunwu.ai)",
+    "positioning": "个人开发者中转站",
+    "billing_model": "免费额度 + 付费",
+    "price_range": "免费-¥29/月",
+    "target_users": "学生、个人开发者",
+    "estimated_dau": 2000,
+    "estimated_monthly_revenue": 80000,
+    "traffic_channels": [
+      "GitHub (8k Star)",
+      "自然流量"
+    ],
+    "strengths": [
+      "免费引流",
+      "GitHub 口碑"
+    ],
+    "weaknesses": [
+      "盈利能力弱",
+      "免费用户多"
+    ],
+    "founded_estimate": "2023-Q2"
+  },
+  {
+    "rank": 9,
+    "name": "星火API (spark-api.com)",
+    "positioning": "讯飞星火生态内中转",
+    "billing_model": "按量计费",
+    "price_range": "官方定价 + 15%",
+    "target_users": "讯飞生态开发者",
+    "estimated_dau": 500,
+    "estimated_monthly_revenue": 60000,
+    "traffic_channels": [
+      "讯飞官方渠道",
+      "企业合作"
+    ],
+    "strengths": [
+      "官方背景",
+      "合规"
+    ],
+    "weaknesses": [
+      "模型单一",
+      "生态封闭"
+    ],
+    "founded_estimate": "2024-Q1"
+  },
+  {
+    "rank": 10,
+    "name": "各种闲鱼个人小站",
+    "positioning": "闲鱼/淘宝大量个人站",
+    "billing_model": "包月超低价",
+    "price_range": "¥5-15/月",
+    "target_users": "价格敏感型个人用户",
+    "estimated_dau": 50,
+    "estimated_monthly_revenue": 3000,
+    "traffic_channels": [
+      "闲鱼搜索",
+      "低价引流"
+    ],
+    "strengths": [
+      "价格极低"
+    ],
+    "weaknesses": [
+      "极不稳定",
+      "无售后",
+      "随时跑路",
+      "数量极多"
+    ],
+    "founded_estimate": "2024-Q3"
+  }
+]

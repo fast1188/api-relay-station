@@ -1,147 +1,113 @@
-﻿## ============================================================
-## routers/v1_paygo.py — 按量计费 API 路由（独立模块）
-## ============================================================
+﻿# -*- coding: utf-8 -*-
+"""API 路由 — 次数包 + 按量双模式代理"""
 
-from fastapi import APIRouter, Request, Depends, HTTPException
-from sqlalchemy.orm import Session
-from sqlalchemy import func
-from datetime import datetime
-from app.database import get_db, PayGoUser, RechargeLog, UsageLog
-from app.auth import verify_paygo_key
-from app.proxy import forward_request
-from app.config_routes import MODEL_ROUTES
+import time
+from fastapi import APIRouter, Depends, HTTPException, Request
+from app.auth import authenticate
 from app.config_paygo import (
-    PAYGO_PRICING, RECHARGE_PLANS, FREE_TIER, calculate_cost, get_concurrency_tier
+    PACKAGES, PACKAGE_MODELS, PAYGO_ONLY_MODELS,
+    PAYGO_TIERS, UPSTREAM_COST, SOFT_LIMIT, SOFT_LIMIT_TIER2,
+    SIGNUP_FREE_CALLS, IP_DAILY_LIMIT, USER_DAILY_CALLS, RPM_LIMIT,
 )
+from app.config_routes import get_route, list_models
+from app.proxy import proxy_request, count_tokens
+from app.database import get_db, deduct_calls, deduct_balance, get_user_daily_usage
 
-router = APIRouter()
+router = APIRouter(prefix="/v1", tags=["API"])
 
+# ── 简易 IP 限流 ──
+_ip_counters: dict = {}
 
-@router.get("/v1/paygo/models")
-async def list_models(auth=Depends(verify_paygo_key)):
-    """按量计费用户可用的模型列表"""
-    models_data = []
-    for name, route in MODEL_ROUTES.items():
-        if name in PAYGO_PRICING:
-            price = PAYGO_PRICING[name]
-            models_data.append({
-                "id": name,
-                "object": "model",
-                "created": int(datetime.utcnow().timestamp()),
-                "owned_by": route["provider"],
-                "pricing": {
-                    "input": price["input_price"],
-                    "output": price["output_price"],
-                    "unit": "¥/Mt",
-                },
-            })
-    return {"object": "list", "data": models_data}
-
-
-@router.post("/v1/paygo/chat/completions")
-async def chat_completion(request: Request, body: dict, auth=Depends(verify_paygo_key)):
-    """按量计费用户调用 API"""
-    user = auth
-    model = body.get("model", "")
-
-    # 检查模型是否在定价表中
-    if model not in PAYGO_PRICING:
-        return {
-            "error": {
-                "message": f"Model '{model}' not available in pay-as-you-go mode",
-                "type": "invalid_request_error",
-            }
-        }
-
-    # 检查余额
-    if user.balance <= 0 and user.total_spent >= FREE_TIER["initial_balance"]:
-        return {
-            "error": {
-                "message": "Insufficient balance. Please recharge.",
-                "type": "insufficient_balance",
-                "recharge_url": "/v1/paygo/recharge",
-            }
-        }
-
-    return await forward_request(model, body, user.api_key, billing_type="paygo", user_id=user.id)
+def check_rate_limit(request: Request, user: dict):
+    """IP + 用户双重限流"""
+    client_ip = request.client.host
+    
+    # IP 限制
+    key = f"ip:{client_ip}:{int(time.time()) // 60}"
+    count = _ip_counters.get(key, 0)
+    if count > RPM_LIMIT:
+        raise HTTPException(status_code=429, detail="请求过于频繁，请稍后再试")
+    _ip_counters[key] = count + 1
+    
+    # 用户日限制
+    with get_db() as db:
+        daily = get_user_daily_usage(db, user["id"])
+        if daily >= USER_DAILY_CALLS:
+            raise HTTPException(status_code=429, detail="今日调用已达上限")
 
 
-@router.get("/v1/paygo/balance")
-async def my_balance(auth=Depends(verify_paygo_key)):
-    """查看余额和用量"""
-    user = auth
-    concurrency = get_concurrency_tier(user.balance)
-    return {
-        "balance": user.balance,
-        "total_recharged": user.total_recharged,
-        "total_spent": user.total_spent,
-        "concurrency_tier": concurrency["name"],
-        "qps": concurrency["qps"],
-    }
-
-
-@router.get("/v1/paygo/pricing")
-async def get_pricing():
-    """获取所有模型定价"""
-    result = []
-    for model, price in PAYGO_PRICING.items():
-        result.append({
-            "model": model,
-            "input_price": price["input_price"],
-            "output_price": price["output_price"],
-            "unit": "¥/Mt",
-            "provider": price["provider"],
+@router.get("/models")
+async def list_all_models():
+    """列出所有可用模型"""
+    all_models = []
+    for m in list_models():
+        route = get_route(m)
+        cost = UPSTREAM_COST.get(m, 0)
+        all_models.append({
+            "id": m,
+            "provider": route["provider"],
+            "package_eligible": route.get("package_eligible", False),
+            "desc": f"官方成本 ¥{cost}/百万token",
         })
-    return {"data": result}
+    return {"object": "list", "data": all_models}
 
 
-@router.get("/v1/paygo/recharge/plans")
-async def recharge_plans():
-    """获取充值方案"""
-    return {"data": RECHARGE_PLANS}
-
-
-@router.post("/v1/paygo/recharge")
-async def recharge(request: Request, auth=Depends(verify_paygo_key)):
-    """充值（管理员手动充值，后续对接支付）"""
-    user = auth
-    body = await request.json()
-    amount = body.get("amount", 0)
-    if amount <= 0:
-        raise HTTPException(400, "Invalid amount")
-
-    # 查找对应充值档位
-    plan = None
-    for p in RECHARGE_PLANS:
-        if p["amount"] == amount:
-            plan = p
-            break
-
-    bonus = plan["bonus"] if plan else 0
-    total = amount + bonus
-
-    db = next(get_db())
-    try:
-        paygo_user = db.query(PayGoUser).filter(PayGoUser.id == user.id).first()
-        paygo_user.balance = round(paygo_user.balance + total, 2)
-        paygo_user.total_recharged = round(paygo_user.total_recharged + amount, 2)
-
-        log = RechargeLog(
-            user_id=user.id,
-            api_key=user.api_key,
-            amount=amount,
-            bonus=bonus,
-            method="manual",
-            created_at=datetime.utcnow(),
+@router.post("/chat/completions")
+async def chat_completions(request: Request, body: dict, user: dict = Depends(authenticate)):
+    """OpenAI 兼容聊天接口 — 双模式计费"""
+    model = body.get("model", "")
+    if model not in list_models():
+        raise HTTPException(status_code=400, detail=f"不支持的模型: {model}")
+    
+    check_rate_limit(request, user)
+    route = get_route(model)
+    
+    # 转发到上游
+    resp = await proxy_request(model, body)
+    total_tokens = count_tokens(resp)
+    
+    with get_db() as db:
+        # 判断计费模式
+        if route["package_eligible"] and user["remaining_calls"] > 0:
+            # ── 次数包模式 ──
+            calls = 1
+            if total_tokens > SOFT_LIMIT:
+                calls = 2
+            if total_tokens > SOFT_LIMIT_TIER2:
+                calls = 3
+            
+            if not deduct_calls(db, user["id"], calls):
+                # 次数不足，降级到按量
+                cost_price = UPSTREAM_COST.get(model, 1.0)
+                tier = user["vip_tier"] or 10
+                multiplier = PAYGO_TIERS.get(tier, {}).get("multiplier", 1.6)
+                amount = total_tokens / 1_000_000 * cost_price * multiplier
+                if not deduct_balance(db, user["id"], amount):
+                    raise HTTPException(status_code=402, detail="次数余额不足，按量余额也不足，请充值")
+                mode = "paygo_fallback"
+                calls_used = 0
+            else:
+                mode = "package"
+                calls_used = calls
+                amount = 0
+        else:
+            # ── 按量模式 ──
+            cost_price = UPSTREAM_COST.get(model, 1.0)
+            tier = user["vip_tier"] or 10
+            multiplier = PAYGO_TIERS.get(tier, {}).get("multiplier", 1.6)
+            amount = total_tokens / 1_000_000 * cost_price * multiplier
+            if not deduct_balance(db, user["id"], amount):
+                raise HTTPException(status_code=402, detail="余额不足，请充值")
+            mode = "paygo"
+            calls_used = 0
+        
+        # 记录用量
+        db.execute(
+            "INSERT INTO usage_logs (user_id, model, tokens_in, tokens_out, calls_used, cost, mode) VALUES (?, ?, ?, ?, ?, ?, ?)",
+            (user["id"], model, 
+             resp.get("usage", {}).get("prompt_tokens", 0),
+             resp.get("usage", {}).get("completion_tokens", 0),
+             calls_used, round(amount, 6), mode)
         )
-        db.add(log)
-        db.commit()
-        return {
-            "status": "ok",
-            "amount": amount,
-            "bonus": bonus,
-            "total_added": total,
-            "new_balance": paygo_user.balance,
-        }
-    finally:
-        db.close()
+    
+    return resp

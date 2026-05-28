@@ -1,0 +1,26 @@
+﻿===== Playwright 真实抓取到的竞品站点 =====
+
+✅ 可正常访问（有实际数据）:
+
+1. api2d.com         → https://api2d.com/pricing           按量计费  GPT全系
+2. zzztoken.cn       → https://zzztoken.cn/pricing         按次计费  17个模型
+3. aihubmix.com      → https://aihubmix.com/pricing        按量计费  63个模型
+4. chatanywhere      → https://yunwu.ai/pricing            按量计费  30+模型
+5. next-api.com      → https://next-api.com/pricing        按量计费  多模型
+6. jiekou.ai         → https://jiekou.ai/                  接口AI    23个模型  $4.75起
+7. getgoapi.com      → https://getgoapi.com/en             包月+按量  $10-$99/M
+8. deepseek 官方     → https://platform.deepseek.com/api-docs/pricing  官方定价
+
+❌ 无法访问/需要登录:
+9. closeai-asia.com  → 已关闭
+10. aiproxy.io       → 已关闭
+11. siliconflow.cn   → 需登录
+12. gptapi.io        → Access Denied
+13. ai-hub.io        → Access Denied
+14. cherry-ai.com    → 超时
+
+📰 相关行业文章:
+15. PANews → https://www.binance.com/square/post/315791705706337
+    标题: "AI中转站月入百万？五问揭开Token套利真相"
+16. 深潮TechFlow → https://m.techflowpost.com/article/31291
+17. 掘金 → https://juejin.cn/post/7479227620371152948

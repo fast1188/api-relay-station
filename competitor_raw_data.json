@@ -1,0 +1,584 @@
+{
+  "results": {
+    "api2d": {
+      "name": "api2d",
+      "url": "https://api2d.com/pricing",
+      "visited_url": "https://api2d.com/pricing",
+      "status": "ok",
+      "pricing": [
+        "3.5元"
+      ],
+      "models": [
+        "claude",
+        "gpt3.5",
+        "gpt4",
+        "gptnextweb",
+        "gpt",
+        "gptbox",
+        "gpt-4"
+      ],
+      "text_snapshot": "我们做什么\n可用应用\n计费\n开通\nFAQ\nAPI文档\n登录 · 注册\n像用电一样用API\n注册、充值、填Key即用\n在A|\n一分钟开通\n新手教学视频\nAPI2D做什么\n为用户提供无需关心技术、「填Key即用」的省心体验；为开发者提供参数兼容的全球精选API，及云端增强\nAI API\n内容安全\nChat API\nImage API\n检索增强\n工具支持\nAPI2D API\nAPI2D Key / Forward Key\nOpenAI\nStableDiffusion\n腾讯云\nClaude\n向量数据库\nTools\nApi2D\n大量SDK/AI应用\n😃 用户\nReact Flow\n可用应用\n支持填写API URL的GPT3.5/4应用基本都可以使用 API2D 的 API，以下是其中很小一部分\n聊天\nChat酱\n简洁的聊天应用，支持网页、Win10+/Mac，支持GPT4，可独立部署\n聊天\nBot郡\nAndroid客户端，可创建多Bot设置不同参数和提示词，切换方便\n聊天\nOpenCat\niOS/Mac原生客户端，支持Mac电脑、iPhone、iPad\n聊天\nGPTNextWeb\n可一键部署的ChatGPT网站，代码开源可在GitHub下载\n代码\nGPT VSCode\nVSCode插件，可在编辑器中用ChatGPT生成、分析、和优化代码\n翻译\n沉浸式翻译\n网页双语翻译，能识别主要内容后按段落同时显示原文和译文\n工具\nchatGPTBox\n浏览器插件可将ChatGPT深度集成到浏览器，适配各种搜索引擎和常用站点\n工具\nGPT::BAT\nGPT长文本处理工具，可以将超长文本分段处理后自动合并，支持GPT4\n计费说明\n无需昂贵的月费，API2D按实际使用的Token数量收费，聊天接口价格约为OpenAI的1.5倍（3.5元充值档位除外）。\n✲ 每次调用最低消耗1P，命中缓存免费。重复率高的聊天场景，甚至比OpenAI官方接口更省钱\n虽然Token和字符数并非一一对应，但你可以通过Token计算器来估算费用\n✲ 很多聊天工具为了让GPT了解上下文，会发送聊天记录从而导致费用增加。建议换话题时新建对话或者清空历史。\n一分钟开通\n简单三步 —— 注册、充值、复制Key\n1\n2\n3\n立刻注册\nFAQ\n哪些软件、网站和SDK可以使用API2D？\n\n所有使用OpenAI接口，又支持设置自定义API域名/地址的软件、网站和SDK都可以使用API2D。您可以在登录后左侧菜单的「兼容应用」页面找到数十种应用的使用教程。\n\nAPI2D 如何收费？\nAPI2D 支持哪些模型和接口？\nAPI2D 是否支持哪些充值方式？\n为什么API2D接口的GPT4聊天结果和ChatGPT的GPT4不一样？\n我可以代理销售你们的API吗？\n为什么 GPT-4 不知道自己是 GPT-4？\n点数有效期过期后会如何消失吗？\n支付成功但点数没有更新怎么办？\n为什么多次请求返回的内容是一样的？\nAPI2D的计费是精确的按照OpenAI官方的1.5倍吗？有哪些例外？\n小狐狸平台报错【key 已用尽，请等待平台处理】\nlangchain 设置\nAPI2D.com © 版权所有\nAPI文档\n·\n联系我们",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": true,
+        "has_free": true
+      }
+    },
+    "zzztoken": {
+      "name": "zzztoken",
+      "url": "https://zzztoken.cn/pricing",
+      "visited_url": "https://zzztoken.cn/pricing",
+      "status": "ok",
+      "pricing": [
+        "$0.200 /",
+        "$0.330 /",
+        "$0.230 /",
+        "$0.350 /",
+        "$0.500 /",
+        "$0.000 /",
+        "$0.010 /"
+      ],
+      "models": [
+        "minimax",
+        "mi",
+        "gpt-5.4",
+        "gpt-5.4-t",
+        "gpt-5.5",
+        "gpt-5.5-t",
+        "gpt-image-2",
+        "mimo-v2-omni",
+        "mimo-v2-pro",
+        "mimo-v2-tts",
+        "mimo-v2.5",
+        "mi-token-plan-sgp.",
+        "mimo-v2.5-pro",
+        "mimo-v2.5-tts",
+        "mimo-v2.5-tts-voiceclone",
+        "mimo-v2.5-tts-voicedesign",
+        "minimax-m2.5",
+        "minimax-m2.5-highspeed",
+        "minimax-coding-plan.",
+        "minimax-m2.7",
+        "minimax-m2.7-highspeed"
+      ],
+      "text_snapshot": "New API\n首页\n控制台\n模型广场\n1\n登录\n注册\n筛选\n重置\n供应商\n全部供应商\n17\nMiniMax\n4\nOpenAI\n5\nXiaomi Token Plan (Singapore)\n8\n可用令牌分组\n全部分组\ndefault\n1x\nvip\n1x\n计费类型\n全部类型\n17\n按量计费\n0\n按次计费\n17\n标签\n全部标签\n17\n194k\n1\n1m\n2\n204.8k\n3\naudio\n1\nfiles\n2\nopen weights\n6\nreasoning\n5\ntools\n6\nvision\n1\n端点类型\n全部端点\n17\nanthropic\n4\nopenai\n17\n全部供应商\n共 17 个模型\n\n查看所有可用的AI模型供应商，包括众多知名供应商的模型。\n\n复制\n充值价格显示\n倍率\n表格视图\nM\ngpt-5.4\n模型价格 $0.200 / 次\n\n按次计费\ngpt-5.4-T\n模型价格 $0.330 / 次\n\n官方高速通道，价格较高\n\n按次计费\ngpt-5.5\n模型价格 $0.230 / 次\n\n按次计费\ngpt-5.5-T\n模型价格 $0.350 / 次\n\n官方高速通道，价格较高\n\n按次计费\ngpt-image-2\n模型价格 $0.500 / 次\n\n地表最强文生图模型\n\n按次计费\nMI\nmimo-v2-omni\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2-pro\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2-tts\n模型价格 $0.000 / 次\n\n按次计费\nX\nmimo-v2.5\n模型价格 $0.000 / 次\n\nMiMo-V2.5 is an AI model provided by xiaomi-token-plan-sgp.\n\n按次计费\nReasoning\nTools\nFiles\n+4\nX\nmimo-v2.5-pro\n模型价格 $0.000 / 次\n\nMiMo-V2.5-Pro is an AI model provided by xiaomi-token-plan-sgp.\n\n按次计费\nReasoning\nTools\nFiles\n+2\nMI\nmimo-v2.5-tts\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2.5-tts-voiceclone\n模型价格 $0.000 / 次\n\n按次计费\nMI\nmimo-v2.5-tts-voicedesign\n模型价格 $0.000 / 次\n\n按次计费\nMiniMax-M2.5\n模型价格 $0.010 / 次\n\nMiniMax M2.5 is an AI model provided by vultr.\n\n按次计费\nTools\nOpen Weights\n194K\nMiniMax-M2.5-highspeed\n模型价格 $0.010 / 次\n\nMiniMax-M2.5-highspeed is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\nMiniMax-M2.7\n模型价格 $0.010 / 次\n\nMiniMax-M2.7 is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\nMiniMax-M2.7-highspeed\n模型价格 $0.010 / 次\n\nMiniMax-M2.7-highspeed is an AI model provided by minimax-coding-plan.\n\n按次计费\nReasoning\nTools\nOpen Weights\n+1\n1\n每页条数：20",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": true,
+        "has_free": false
+      }
+    },
+    "aihubmix": {
+      "name": "aihubmix",
+      "url": "https://aihubmix.com/pricing",
+      "visited_url": "https://aihubmix.com/pricing",
+      "status": "ok",
+      "pricing": [
+        "$0.009",
+        "$0.007",
+        "$0.005",
+        "$0.003"
+      ],
+      "models": [
+        "mix",
+        "ministrator.",
+        "qwen3.7-max",
+        "gemini-3.5-flash",
+        "gpt-5.5-pro",
+        "ernie-5.1",
+        "ernie-5.0",
+        "mimo-v2-omni-free",
+        "mi-mimo-v2-pro-free",
+        "mi-mimo-v2.5-free",
+        "mi-mimo-v2.5-pro-free",
+        "gemini-3.1-flash-lite",
+        "doubao-seed-2-0-lite-260428",
+        "doubao-seed-2-0-mini-260428",
+        "gpt-chat-latest",
+        "gpt-5.5",
+        "deepseek-v4-flash",
+        "deepseek-v4-pro",
+        "deepseek-v4-flash-think",
+        "mi-mimo-v2.5-pro",
+        "mi-mimo-v2.5",
+        "gpt-image-2",
+        "qwen3.6-max-preview",
+        "mi-k2.6",
+        "qwen3.6-flash",
+        "qwen3.6-35b-a3b",
+        "claude-opus-4-7-think",
+        "claude-opus-4-7",
+        "glm-5.1",
+        "glm-5v-turbo"
+      ],
+      "text_snapshot": "AIHubMix\nModels\nPlayground\nAppStore\nDocs\nSkills Registry\nEnglish\nSign in\nSign Up\npage not exist\nThe page you are looking for does not exist or has been deleted. Please return to the homepage or contact the administrator.\nback to home\nAIHubMix\n\n© 2023 - 2026 AIHubMix, LLC\n\nProduct\nModels\nPricing\nSkills\nCompany\nData Privacy\nPrivacy\nTerms of Service\nSupport\nDeveloper\nDocumentation\nAPI Reference\nStatus\nConnect\nX\nGitHub\nBusiness\nNotice\n\nMay 21:model added: qwen3.7-max\n\nMay 20:model added: gemini-3.5-flash\n\nMay 18:model added: gpt-5.5-pro\n\nMay 10:model added: ernie-5.1,ernie-5.0,mimo-v2-omni-free,xiaomi-mimo-v2-pro-free,xiaomi-mimo-v2.5-free,xiaomi-mimo-v2.5-pro-free\n\nMay 8:model added: gemini-3.1-flash-lite,doubao-seed-2-0-lite-260428,doubao-seed-2-0-mini-260428\n\nMay 7:model added: gpt-chat-latest\n\nMay 1:model added: grok-4.3.grok-4.3\n\nApril 25: model added:happyhorse-1.0-t2v,happyhorse-1.0-i2v,happyhorse-1.0-r2v,happyhorse-1.0-video-edit\n\nApril 25: model added:gpt-5.5\n\nApril 24: model added:deepseek-v4-flash,deepseek-v4-pro,deepseek-v4-flash-think\n\nApril 23: model added:xiaomi-mimo-v2.5-pro,xiaomi-mimo-v2.5\n\nApril 22: model added:gpt-image-2,cohere-rerank-v4.0-pro,cohere-rerank-v4.0-fast\n\nApril 21: model added:qwen3.6-max-preview\n\nApril 20: model added:kimi-k2.6,qwen3.6-flash,qwen3.6-35b-a3b\n\nApril 16:model added: claude-opus-4-7-think,claude-opus-4-7\n\nApril 8: model added:glm-5.1\n\nApril 4: model added:wan2.7-t2v,wan2.7-i2v,wan2.7-r2v,wan2.7-videoedit\n\nApril 2: model added:glm-5v-turbo,qwen3.6-plus,doubao-seedance-2-0-fast-260128,doubao-seedance-2-0-fast-260128\n\nApril 1: model added:glm-ocr.\n\nMarch 22: Added a new open-source tool: wechat-agent-sdk, which makes it simple to connect any AI to WeChat. GitHub: https://github.com/AIhubmix/wechat-agent-sdk.\n\nMarch 22: model added:：minimax-m2.7\n\nMarch 19: model added:mimo-v2-pro,mimo-v2-omni\n\nMarch 18: model added: GPT-5.4 mini,GPT-5.4 nano\n\nMarch 16: model added:glm-5-turbo\n\n﻿March 15:AIHubmix has added edge-node request routing that automatically assigns the server location nearest to you. This feature is now available for preview at api.aihubmix.com. If your API requests usually feel slow or occasionally time out, try changing the base URL to api.aihubmix.com.\n\nMarch 12: model added:nvidia-nemotron-3-super-120b-a12b\n\nMarch 10: Added a unified Responses interface, which can be used to call models such as GPT, Claude, Gemini, GLM, etc.﻿\n\nMarch 7:Temporarily take the OpenAI Pro series off sale; it will be restored next week.\n\nMarch 1: model added:gemini-3.1-flash-lite-preview\n\nMarch 2: The Status page is now live at https://status.aihubmix.com/, offering real-time system monitoring and access to historical incident records. Subscribe to receive automatic incident notifications and live updates.\n\nMarch 1: Google will discontinue Gemini 3 Pro Preview on March 9. At 11:00 PM (UTC−8) on March 8, traffic will be automatically rerouted to Gemini 3.1 Pro Preview.\n\nMarch 1: model added:doubao-seedream-5.0-lite\n\nFe",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": true,
+        "has_free": true
+      }
+    },
+    "siliconflow": {
+      "name": "siliconflow",
+      "url": "https://cloud.siliconflow.cn",
+      "visited_url": "https://account.siliconflow.cn/zh/login?redirect=https%3A%2F%2Fcloud.siliconflow.cn%2F%3F",
+      "status": "ok",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "CN\n硅基流动\n\n加速 AGI 普惠人类\n\n基于优秀的开源模型，提供高性价比的 GenAI 云服务\n\n文本对话 · 图像生成 · 视频生成 · 语音合成\n\n硅基流动「推荐官」计划开启\n\n邀请好友赢全平台通用代金券\n\n全模型随心用！立即邀请，奖励无限叠加！\n\n欢迎登录 SiliconFlow\n+86\n\t\n获取验证码\n我同意\n平台使用协议\n和\n隐私政策\n注册 / 登录\n30天内保持登录\n微信登录\n邮箱登录\n原 Google/GitHub 账号可直接用邮箱登录",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "deepseek": {
+      "name": "deepseek",
+      "url": "https://platform.deepseek.com/api-docs/pricing",
+      "visited_url": "https://api-docs.deepseek.com/",
+      "status": "ok",
+      "pricing": [],
+      "models": [
+        "deepseek",
+        "mit",
+        "deepseek.com",
+        "deepseek-v4-flash",
+        "deepseek-v4-pro",
+        "deepseek-chat",
+        "deepseek-reasoner",
+        "claude",
+        "deepseek_api_key"
+      ],
+      "text_snapshot": "Skip to main content\nDeepSeek API Docs\nEnglish\nDeepSeek Platform\nQuick Start\nYour First API Call\nModels & Pricing\nToken & Token Usage\nRate Limit & Isolation\nError Codes\nAgent Integrations\nAPI Guides\nThinking Mode\nMulti-round Conversation\nChat Prefix Completion (Beta)\nFIM Completion (Beta)\nJSON Output\nTool Calls\nContext Caching\nAnthropic API\nAPI Reference\nNews\nOther Resources\nFAQ\nChange Log\nQuick StartYour First API Call\nYour First API Call\n\nThe DeepSeek API uses an API format compatible with OpenAI/Anthropic. By modifying the configuration, you can use the OpenAI/Anthropic SDK or softwares compatible with the OpenAI/Anthropic API to access the DeepSeek API.\n\nPARAM\tVALUE\nbase_url (OpenAI)\thttps://api.deepseek.com\nbase_url (Anthropic)\thttps://api.deepseek.com/anthropic\napi_key\tapply for an API key\nmodel*\tdeepseek-v4-flash\ndeepseek-v4-pro\ndeepseek-chat (to be deprecated on 2026/07/24)\ndeepseek-reasoner (to be deprecated on 2026/07/24)\n\n* The model names deepseek-chat and deepseek-reasoner will be deprecated on 2026/07/24. For compatibility, they correspond to the non-thinking mode and thinking mode of deepseek-v4-flash, respectively.\n\nIntegrate with Agent Tools​\n\nThe DeepSeek API is supported by many popular AI agent and coding assistant tools. If you use tools like Claude Code, GitHub Copilot, or OpenCode, you can use DeepSeek as the backend model directly — no code required.\n\nSee the Agent Integrations Guide for details.\n\nInvoke The Chat API​\n\nOnce you have obtained an API key, you can access the DeepSeek model using the following example scripts in the OpenAI API format. This is a non-stream example, you can set the stream parameter to true to get stream response.\n\nFor examples using the Anthropic API format, please refer to Anthropic API.\n\ncurl\npython\nnodejs\ncurl https://api.deepseek.com/chat/completions \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer ${DEEPSEEK_API_KEY}\" \\\n  -d '{\n        \"model\": \"deepseek-v4-pro\",\n        \"messages\": [\n          {\"role\": \"system\", \"content\": \"You are a helpful assistant.\"},\n          {\"role\": \"user\", \"content\": \"Hello!\"}\n        ],\n        \"thinking\": {\"type\": \"enabled\"},\n        \"reasoning_effort\": \"high\",\n        \"stream\": false\n      }'\n\nNext\nModels & Pricing\nIntegrate with Agent Tools\nInvoke The Chat API\nWeChat Official Account\nCommunity\nEmail\nDiscord\nTwitter\nMore\nGitHub\nCopyright © 2026 DeepSeek, Inc.",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": true,
+        "has_free": false
+      }
+    },
+    "closeai": {
+      "name": "closeai",
+      "url": "https://closeai-asia.com/pricing",
+      "visited_url": null,
+      "status": "error",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "",
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://closeai-asia.com/pricing\nCall log:\n\u001b[2m  - navigating to \"https://closeai-asia.com/pricing\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    "api2gpt": {
+      "name": "api2gpt",
+      "url": "https://api2gpt.com/pricing",
+      "visited_url": "https://www.api2gpt.com/pricing",
+      "status": "ok",
+      "pricing": [],
+      "models": [
+        "gpt"
+      ],
+      "text_snapshot": "Skip to content\nApi2Gpt\nSearch\nK\nMain Navigation\n首页\n快速登录\n使用文档\nAI编程\n\n404\n\nPAGE NOT FOUND\nBut if you don't change your direction, and if you keep looking, you may end up where you are heading.\nTake me home\n\nPowered by vitepress\n\nCopyright © 2023-2026 api2gpt",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "chatanywhere": {
+      "name": "chatanywhere",
+      "url": "https://yunwu.ai/pricing",
+      "visited_url": "https://yunwu.ai/pricing",
+      "status": "ok",
+      "pricing": [],
+      "models": [
+        "deepseek",
+        "doubao",
+        "midjourney",
+        "glm",
+        "minimax",
+        "llama",
+        "mimimo",
+        "mistral",
+        "claude",
+        "gemini-cli",
+        "gemini",
+        "gemini-3.5-flash",
+        "gpt-image-2",
+        "gpt",
+        "qwen-image-2.0-2026-03-03",
+        "qwen-image-2.0",
+        "qwen3.7-max",
+        "qwen3.7",
+        "gemini-3.1-flash-lite",
+        "gpt-chat-latest",
+        "claude-opus-4-7",
+        "doubao-seed-2-0-lite-260428",
+        "doubao-seed-2-0-mini-260428",
+        "gpt-5.5-pro",
+        "gpt-5.5pro",
+        "qwen3.6-max-preview",
+        "qwen3.6",
+        "qwen3-max",
+        "qwen3.6-plus",
+        "deepseek-v4-flash"
+      ],
+      "text_snapshot": "云雾 API\n99+\n登录\n筛选\n重置\n供应商\n全部供应商\n479\nOpenAI\n103\nAnthropic\n15\nGoogle\n41\nOpenAI Plus\n28\nB\nBailian (阿里云百炼)\n97\nDeepSeek\n24\nG\nGrok (xAI)\n26\nDoubao (豆包)\n22\nMidjourney\n14\nC\nChatGLM (智谱)\n15\nKling (可灵)\n15\nMoonshot\n10\nMinimax\n13\nOllama\n19\nF\nFlux\n2\nX\nXiaomiMiMo\n3\nMistral\n3\nV\nVidu\n12\nWenxin (文心)\n9\nSiliconFlow（硅基流动）\n4\nSpark (讯飞星火)\n4\n展开更多\n模型类型\n全部类型\n479\n对话\n1\n检索\n11\n图像\n45\n文本\n334\n音视频\n83\n标签\n全部标签\n479\n参考生视频\n26\n对话\n340\n多模态\n15\n工具\n58\n绘画\n46\n联网\n16\n弃用\n2\n识图\n117\n视频\n49\n首尾帧\n21\n首帧\n3\n思考\n84\n搜索\n4\n文本\n1\n文本嵌入\n6\n异步\n53\n音频\n31\n重排序\n5\ndall-e-3格式\n13\n展开更多\n可用令牌分组\n全部分组\n全部\nClaude Code专属\nx5\nCodex专属\nx0.8\nMJ慢速\nx0.6\ndefault\nx1\ngemini-cli\nx1.5\nofficial_Claude\nx8\n企业级高可用大模型\nx1\n优质banana\nx1\n优质gemini\nx2.4\n优质grok\nx6\n优质官转OpenAI\nx8\n优质官转gemini\nx6\n官转\nx3\n官转OpenAI\nx6\n官转gemini\nx3\n官转克劳德1\nx4\n官转克劳德2\nx6\n官转克劳德3\nx12\n特价 Claude Code\nx1.2\n特价kling\nx0.7\n特价vidu\nx0.625\n直连克劳德\nx16\n纯AZ\nx1.5\n限时体验\nx1.4\n限时特价\nx0.6\n展开更多\n计费类型\n全部类型\n479\n按量计费\n363\n按次计费\n102\n按视频尺寸计费\n5\n按视频时间计费\n9\n全部供应商\nTotal 479 models\n\n查看所有可用的AI模型供应商，包括众多知名供应商的模型。\n\n复制\n倍率\n表格视图\nM\ngemini-3.5-flash\n文本\n输入价格 ⚡3.6000/M\n补全价格 ⚡21.6000/M\n缓存命中价格 ⚡0.3600/M\n\nGemini 3.5 Flash 已正式发布 (GA)，性能稳定，可大规模用于生产环境。作为我们最智能的 Flash 模型，它在智能体执行、编码和长期任务方面可大规模提供持续的领先性能。\n\n对话\n工具\n识图\n按量计费\ngpt-image-2\n图像\n输入价格 ⚡3.0000/M\n补全价格 ⚡18.0000/M\n\nGPT Image 2 是我们最先进的图像生成模型，支持快速、高质量的图像生成和编辑。它支持灵活的图像尺寸和高保真图像输入。\n\n绘画\ndall-e-3格式\n按量计费\nB\nqwen-image-2.0-2026-03-03\n图像\n模型价格 ⚡0.2600\n\nQwen-Image-2.0系列加速版模型，实现了图片生成和图片编辑的融合；具备更专业的文字渲染1k token指令支持能力、更细腻的真实质感，细腻刻画写实场景、更强的语义遵循能力。加速版有效实现了模型效果和性能的最佳平衡\n\n绘画\n按张计费\nB\nqwen3.7-max\n文本\n输入价格 ⚡12.0000/M\n补全价格 ⚡36.0000/M\n\nQwen3.7系列中规模最大、综合能力最强的Max模型，当前开放纯文本模型能力供体验。Qwen3.7是面向智能体时代的新一代旗舰模型，核心优势在于智能体能力的广度与深度：在编程、办公与生产力、长周期自主执行方面均能出色胜任各项任务。\n\n对话\n工具\n按量计费\nB\nwan2.7-image-pro\n图像\n模型价格 ⚡0.6500\n\n万相2.7-图像生成与编辑旗舰版模型，支持文生图、文生组图、图生组图、图像编辑、多图参考生成、交互式编辑，在文字渲染、主体一致性、复杂指令遵循上都有更强表现。\n\n绘画\n按张计费\ngemini-3.1-flash-lite\n文本\n输入价格 ⚡0.3750/M\n补全价格 ⚡2.2500/M\n缓存命中价格 ⚡0.0375/M\n\nGoogle 旗下最具成本效益的模型，针对高容量智能体任务、翻译和简单的数据处理进行了优化。\n\n对话\n工具\n识图\n按量计费\ngpt-chat-latest\n文本\n输入价格 ⚡7.5000/M\n补全价格 ⚡45.0000/M\n\ngpt-chat-latest指向当前在ChatGPT中使用的最新即时模型。\n\n对话\n工具\n按量计费\nG\ngrok-4.2-fast\n对话\n输入价格 ⚡0.4000/M\n补全价格 ⚡3.0000/M\n\nGrok-4.2-Fast 是 xAI 推出的 Grok 4 系列 中的一个快速、经济版模型\n\n文本\n按量计费\nclaude-opus-4-7\n文本\n输入价格 ⚡5.0000/M\n补全价格 ⚡25.0000/M\n缓存创建价格 ⚡6.2500/M\n缓存命中价格 ⚡0.5000/M\n\nClaude Opus 4.7 支持 100 万令牌上下文窗口 、128k 最大输出令牌、 自适应思维 ，以及与 Claude Opus 4.6 相同的工具和平台功能。\n\n对话\n识图\n工具\n按量计费\ndoubao-seed-2-0-lite-260428\n文本\n输入价格 ⚡0.9000/M\n补全价格 ⚡5.4000/M\n音频输入价格 ⚡13.5000/M\n\n豆包大模型家族首款全模态理解模型，支持视频、图像、音频、文本原生统一理解，同时升级Agent、Coding与GUI能力\n\n对话\n工具\n按量计费\ndoubao-seed-2-0-mini-260428\n文本\n输入价格 ⚡0.3000/M\n补全价格 ⚡3.0000/M\n音频输入价格 ⚡4.5000/M\n\n豆包大模型家族全模态理解模型，更短的思考长度，更高的tokens效率\n\n对话\n工具\n按量计费\ngpt-5.5-pro\n文本\n输入价格 ⚡180.0000/M\n补全价格 ⚡1080.0000/M\n\nGPT-5.5pro现可用于ResponsesAPI请求的处理，包括通过BBatch API进行操作，以在响应API请求之前支持多轮模型交互功能，并将在未来实现其他高级API特性。由于GPT-5.5pro旨在应对复杂问题，某些请求的处理过程可能需要数分钟才能完成。为避免超时情况发生，请尝试使用后台模式。\n\n对话\n工具\n按量计费\nB\nqwen3.6-max-preview\n文本\n输入价格 ⚡13.5000/M\n补全价格 ⚡81.0000/M\n\nQwen3.6系列中规模最大、综合能力最强的Max模型Preview版本，当前开放纯文本模型能力供体验。相较于此前发布的Qwen3-Max和Qwen3.6-Plus，本模型在vibe coding能力上进一步提升、coding agent执行更加高效、前端编程开发能力显著提升；长尾知识能力进一步升级。\n\n阶梯计费\n对话\n工具\n按量计费\ndeepseek-v4-",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": true,
+        "has_free": false
+      }
+    },
+    "oneapi": {
+      "name": "oneapi",
+      "url": "https://one-api.vercel.app",
+      "visited_url": "https://one-api.vercel.app/",
+      "status": "ok",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "gptapi": {
+      "name": "gptapi",
+      "url": "https://gptapi.io/pricing",
+      "visited_url": "https://forsale.godaddy.com/forsale/gptapi.io?utm_source=TDFS_BINNS&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns_base&traffic_type=TDFS_BINNS&traffic_id=binns&",
+      "status": "ok",
+      "pricing": [],
+      "models": [
+        "mission",
+        "gptapi.io"
+      ],
+      "text_snapshot": "Access Denied\nYou don't have permission to access \"http://forsale.godaddy.com/forsale/gptapi.io?\" on this server.\n\nReference #18.a6d4ce17.1779936656.b78364e0\n\nhttps://errors.edgesuite.net/18.a6d4ce17.1779936656.b78364e0",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "aiproxy": {
+      "name": "aiproxy",
+      "url": "https://aiproxy.io/pricing",
+      "visited_url": null,
+      "status": "error",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "",
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://aiproxy.io/pricing\nCall log:\n\u001b[2m  - navigating to \"https://aiproxy.io/pricing\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    "aihub": {
+      "name": "aihub",
+      "url": "https://ai-hub.io/pricing",
+      "visited_url": "https://forsale.godaddy.com/forsale/ai-hub.io?utm_source=TDFS_BINNS2&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns2_base&traffic_type=TDFS_BINNS2&traffic_id=binns2&",
+      "status": "ok",
+      "pricing": [],
+      "models": [
+        "mission"
+      ],
+      "text_snapshot": "Access Denied\nYou don't have permission to access \"http://forsale.godaddy.com/forsale/ai-hub.io?\" on this server.\n\nReference #18.a7d4ce17.1779936664.a3e93a5b\n\nhttps://errors.edgesuite.net/18.a7d4ce17.1779936664.a3e93a5b",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "nextapi": {
+      "name": "nextapi",
+      "url": "https://next-api.com/pricing",
+      "visited_url": "https://dash.apigrip.com/pricing",
+      "status": "ok",
+      "pricing": [
+        "$0",
+        "$50",
+        "$200",
+        "$500",
+        "$1,000"
+      ],
+      "models": [],
+      "text_snapshot": "API Grip\n首页\nAPI Keys\n工作空间\n交易记录\n接入文档\n模型列表\n价格方案\n账户\n简体中文\n价格方案\n\n灵活的定价，随用量自动升级。从免费开始，按需扩展。\n\nFree\n$0\n免费体验，快速上手\n免费额度体验\n25+ 免费模型\n3 req/s 并发\n无限工作空间\n社区支持\n免费开始\n推荐\nPay-as-you-go\n按量付费\n按实际使用量付费，无最低消费\n全部 50+ 模型\n并发随消费自动升级\n无限工作空间\n全部高级功能\n邮件支持\n立即充值\nEnterprise\n联系销售\n为企业客户定制的解决方案\n更高并发上限 (500+ req/s)\n批量折扣\n后付费 / 月结\nSLA 保障\n专属支持 & Slack/微信群\n联系销售\n用量等级\n根据累计消费自动升级，无需手动操作\n等级\t累计消费 \t并发上限\t价格折扣\nTier 1\t$0\t3 req/s\t-\nTier 2\t$50+\t10 req/s\t-\nTier 3\t$200+\t30 req/s\t5%\nTier 4\t$500+\t60 req/s\t8%\nTier 5\t$1,000+\t100 req/s\t10%\n功能对比\n功能\tFree\tPay-as-you-go\tEnterprise\n模型访问\n全部模型\t\t\t\n免费模型\t\t\t\n使用功能\nAPI 访问\t\t\t\nChat 界面\t\t\t\n活动日志 & 导出\t\t\t\n预算控制\t\t\t\n工作空间\n多工作空间\t\t\t\n团队成员\t\t\t\n管理员控制\t\t\t\n高级功能\n优先队列\t\t\t\n后付费 / 月结\t\t\t\nSLA 保障\t\t\t\n专属支持\t\t\t\n安全审计报告\t\t\t\n支持服务\n社区支持\t\t\t\n邮件支持\t\t\t\n优先支持\t\t\t\n免费开始\n立即充值\n联系销售\nEnterprise 专属权益\n\n为需要更高性能、更好服务和企业级保障的客户提供定制方案。\n\n更高并发上限 (500+ req/s)\n批量消费折扣\n后付费 / 月结支持\n专属技术支持\n99.9% SLA 保障\n安全审计报告\n联系销售团队\n常见问题\n如何从免费版升级到付费版？\n用量等级是如何计算的？\nEnterprise 方案适合什么样的客户？\n可以随时取消或降级吗？",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": true,
+        "has_free": true
+      }
+    },
+    "cherryai": {
+      "name": "cherryai",
+      "url": "https://cherry-ai.com/pricing",
+      "visited_url": null,
+      "status": "error",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "",
+      "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://cherry-ai.com/pricing\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    "jiekou_ai": {
+      "name": "jiekou_ai",
+      "url": "https://jiekou.ai/",
+      "visited_url": "https://jiekou.ai/",
+      "status": "ok",
+      "pricing": [
+        "$4.75/",
+        "$5/",
+        "$23.75/",
+        "$25/",
+        "$0.475/",
+        "$0.5/",
+        "$5.9375/",
+        "$6.25/",
+        "$9.5/",
+        "$10/",
+        "$2.75/",
+        "$13.75/",
+        "$0.275/",
+        "$3.4375/",
+        "$5.5/",
+        "$2.85/",
+        "$3/",
+        "$14.25/",
+        "$15/",
+        "$0.285/"
+      ],
+      "models": [
+        "claude",
+        "deepseek",
+        "minimax",
+        "hunyuan",
+        "llama",
+        "midjourney",
+        "mistral",
+        "mi",
+        "claude-opus-4-7",
+        "claude-opus-4-6",
+        "claude-opus-4-6-dd",
+        "claude-sonnet-4-6",
+        "claude-sonnet-4-6-dd",
+        "claude-opus-4-5-20251101",
+        "claude-opus-4-5-20251101-dd",
+        "claude-sonnet-4-5-20250929",
+        "claude-sonnet-4-5-20250929-dd",
+        "claude-haiku-4-5-20251001",
+        "claude-haiku-4-5-20251001-dd",
+        "claude-sonnet-4-20250514",
+        "gpt",
+        "claudecode",
+        "gemini"
+      ],
+      "text_snapshot": "新增国内直连 Base URL： https://api.highwayapi.ai/openai，原域名继续提供服务，详见产品文档\n接口AI\n体验中心\nCloud Code\n🔥 资源包\n渠道合作\n价格\n文档\n登录\n全新上线\nClaude Opus 4.7 上线！限时免费！\n\nAnthropic 目前最强的正式可用模型，面向复杂推理与 Agentic Coding，全方位能力进一步增强，限时免费体验\n\n免费体验\n邀请码绑定与获取\n所有模型\n精选\n文本\n图像\n视频\n音频\n嵌入\n重排序\n三方资源\n全部\nAnthropic\nGoogle\nOpenAI\nGrok\nDeepSeek\nMiniMax\nZ\nZhipuAI\nMoonshot\nB\nByteDance\nA\nAlibaba\nHunyuan\nBaidu\nKling\nVidu\nLlama\nMidjourney\nMistral\nFlux\nA\nAmazon\nPixVerse\nBAAI\nO\nOthers\nS\nStepFun\nX\nXiaomi\nZai-org\n免费体验\nNEW\n文本\n官方资源\nclaude-opus-4-7\n$4.75/Mt\n$5/Mt\n输入\n$23.75/Mt\n$25/Mt\n输出\n1000000\n上下文\n$0.475/Mt\n$0.5/Mt\nCached reads\n$5.9375/Mt\n$6.25/Mt\nCached writes(5m)\n$9.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-opus-4-6\n$4.75/Mt\n$5/Mt\n输入\n$23.75/Mt\n$25/Mt\n输出\n1000000\n上下文\n$0.475/Mt\n$0.5/Mt\nCached reads\n$5.9375/Mt\n$6.25/Mt\nCached writes(5m)\n$9.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-opus-4-6-dd\n$2.75/Mt\n$5/Mt\n输入\n$13.75/Mt\n$25/Mt\n输出\n1000000\n上下文\n$0.275/Mt\n$0.5/Mt\nCached reads\n$3.4375/Mt\n$6.25/Mt\nCached writes(5m)\n$5.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-sonnet-4-6\n$2.85/Mt\n$3/Mt\n输入\n$14.25/Mt\n$15/Mt\n输出\n1000000\n上下文\n$0.285/Mt\n$0.3/Mt\nCached reads\n$3.5625/Mt\n$3.75/Mt\nCached writes(5m)\n$5.7/Mt\n$6/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-sonnet-4-6-dd\n$1.65/Mt\n$3/Mt\n输入\n$8.25/Mt\n$15/Mt\n输出\n1000000\n上下文\n$0.165/Mt\n$0.3/Mt\nCached reads\n$2.0625/Mt\n$3.75/Mt\nCached writes(5m)\n$3.3/Mt\n$6/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-opus-4-5-20251101\n$4.75/Mt\n$5/Mt\n输入\n$23.75/Mt\n$25/Mt\n输出\n200000\n上下文\n$0.475/Mt\n$0.5/Mt\nCached reads\n$5.9375/Mt\n$6.25/Mt\nCached writes(5m)\n$9.5/Mt\n$10/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-opus-4-5-20251101-dd\n$2.75/Mt\n$5/Mt\n输入\n$13.75/Mt\n$25/Mt\n输出\n200000\n上下文\n$0.275/Mt\n$0.5/Mt\nCached reads\n$3.4375/Mt\n$6.25/Mt\nCached writes(5m)\n文本\n官方资源\nclaude-sonnet-4-5-20250929\n$2.85/Mt\n$3/Mt\n输入\n$14.25/Mt\n$15/Mt\n输出\n200000\n上下文\n$0.285/Mt\n$0.3/Mt\nCached reads\n$3.5625/Mt\n$3.75/Mt\nCached writes(5m)\n$5.7/Mt\n$6/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-sonnet-4-5-20250929-dd\n$1.65/Mt\n$3/Mt\n输入\n$8.25/Mt\n$15/Mt\n输出\n200000\n上下文\n$0.165/Mt\n$0.3/Mt\nCached reads\n$2.0625/Mt\n$3.75/Mt\nCached writes(5m)\n文本\n官方资源\nclaude-haiku-4-5-20251001\n$1/Mt\n输入\n$5/Mt\n输出\n20000\n上下文\n$0.1/Mt\nCached reads\n$1.25/Mt\nCached writes(5m)\n$2/Mt\nCached writes(1h)\n文本\n三方资源\nclaude-haiku-4-5-20251001-dd\n$0.55/Mt\n$1/Mt\n输入\n$2.75/Mt\n$5/Mt\n输出\n200000\n上下文\n$0.055/Mt\n$0.1/Mt\nCached reads\n$0.6875/Mt\n$1.25/Mt\nCached writes(5m)\n$1.1/Mt\n$2/Mt\nCached writes(1h)\n文本\n官方资源\nclaude-sonnet-4-20250514\n$2.85/Mt\n$3/Mt\n输入\n$14.25/Mt\n$15/Mt\n输出\n200000\n上下文\n$0.285/Mt\n$0.3/Mt\nCached reads\n$3.5625/Mt\n$3.75/Mt\nCached writes(5m)\n模型厂商\n多种模态\nOpenAI\n(42)\nGoogle\n(40)\nA\nAlibaba\n(33)\nKling\n(21)\nVidu\n(18)\nGrok\n(16)\nZ\nZhipuAI\n(14)\nMiniMax\n(13)\nAnthropic\n(12)\nB\nByteDance\n(10)\nO\nOthers\n(10)\nE\nElevenlabs\n(9)\nPixverse\n(8)\nDeepSeek\n(6)\nLlama\n(5)\nMoonshot\n(3)\nFlux\n(3)\nBaidu\n(2)\nMistral\n(2)\nBAAI\n(2)\nGPT\n(2)\nZai-org\n(1)\nO\nOther\n(1)\nA\nAmazon\n(1)\nX\nXiaomi\n(1)\nF\nFishAudio\n(1)\nH\nHeyGen\n(1)\n99.9%\n服务可用性\n100+\n支持模型\n1M+\n日调用量\n视频多模态生成统一接口\n\n集成主流视频生成模型：Sora 2、Veo系列、Wan系列、Seaweed、可灵、海螺视频、Seedream等\n\n查看文档\n原生能力支持\n\nLLM兼容ClaudeCode、Prompt caching等特性；\n提供Clau",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": true
+      }
+    },
+    "www_binance_com": {
+      "name": "www_binance_com",
+      "url": "https://www.binance.com/da-DK/square/post/315791705706337",
+      "visited_url": "https://www.binance.com/da-DK/square/post/315791705706337",
+      "status": "ok",
+      "pricing": [
+        "35元",
+        "0.8元",
+        "7.9元"
+      ],
+      "models": [
+        "claude",
+        "gpt-4",
+        "qwen3.5",
+        "gemini",
+        "glm-5",
+        "minimax",
+        "mi",
+        "gpt-4o-latest",
+        "misk"
+      ],
+      "text_snapshot": "Opdag\nNyheder\nNotifikation\nProfil\nBogmærker\nChats\nHistorik\nCenter for skabere\nIndstillinger\nArtikel\nAI“中转站”月入百万？五问揭开Token套利真相\nPANews\n--\n\n作者：Shouyi、Denise | Biteye内容团队\n\n过去一个月，“中转站”三个字频繁出现在了很多人的首页，过去一些币圈撸空投的玩家竟然悄然一变，成了“API中转站”商，做起了token进出口业务。\n\n所谓“中转站”，并不是什么新技术发明，而是一种基于全球AI服务价格差与访问壁垒的套利模式。尽管这个赛道面临隐私、安全、合规等多重问题，仍吸引了大量个人和小团队入场。\n\n那么，究竟什么是“API中转站”？它又是如何在全球AI价格差与访问壁垒中实现Token套利，并吸引大量个人和小团队入场的呢？\n\n下面我们就从它的本质和运作流程开始拆解。\n\n一、什么是中转站？\n\nAPI中转站的本质是搭建一个中间层服务，将国外AI厂商的API Token以更低价格、更便捷方式提供给国内用户，据称“全球Token搬运工”。\n\n其运作流程大致为：\n\n👉选择海外AI厂商模型（OpenAI/Claude等）\n\n👉资源方通过“灰色”手段或技术手段获取低价Token\n\n👉搭建中转站进行封装、计费、分发\n\n👉提供给终端用户如开发者/企业/个人\n\n从功能上看，它像一个“AI 转运站”；从商业上看，它更像一个 Token 二级市场的流动性中间商。\n\n这条链路成立的前提，不是技术壁垒，而是几个差异长期并存：\n\n• 官方 API 定价偏高\n\n• 订阅制和 API 制存在成本错配\n\n• 不同地区访问和支付条件不同\n\n• 用户对模型能力有强需求，但对官方接入路径不够友好\n\n这些因素叠加起来，才给了“中转站”生存空间。\n\n二、为什么会有人用中转站？\n\n“Token进口”之所以成为风口，核心驱动力源于AI角色转变带来的高昂成本，以及国内外模型的能力差距。\n\n1.好模型用起来很费Token\n\n随着Codex、Claude Code等桌面级AI代理的成熟，AI开始真正具备“干活”能力，例如辅助编程、视频剪辑、金融交易和办公自动化等。这些任务高度依赖高性能大模型，成本按Token计费。\n\n以Claude Code为例，其每百万Token的官方价格约为5美元（约35元人民币）。深度使用一小时可能消耗几十美元，而重度开发者或企业日均消耗可达100美元以上。这种成本远超许多人的预期，甚至高于雇佣初级程序员，使得“如何低成本使用顶级AI”成为刚需。\n\n2.海外头部模型优势明显\n\n尽管国产模型近一年进步很快，价格也极具竞争力，但在复杂代码任务、工具链协同、长链推理、多模态稳定性等场景下，海外头部模型依然拥有明显优势。\n\n这也是为什么很多开发者、研究者和内容团队，哪怕明知价格更高，仍然愿意优先使用 OpenAI、Anthropic、Google 的模型能力。\n\n简单说，用户不是非要“中转站”，用户只是想要：\n\n• 更强的模型\n\n• 更低的价格\n\n• 更简单的接入\n\n当这三件事没法同时从官方渠道获得时，中转站自然就出现了。\n\n3.订阅制与 API 制之间存在成本错配\n\n中转站火起来，还有一个被频繁讨论的原因：订阅权益与 API 计费之间并不总是线性对应。\n\n市场上一直存在一种常见做法：通过购买官方订阅、团队套餐、企业 credits 或其他优惠资源，再把其中的一部分能力封装后转售给终端用户。\n\n以OpenAI为例，购买Plus订阅可以使用codex的服务，通过Oauth登陆接入到OpenClaw，等同于调用api，plus 20美元的月订阅费用可以产生约2600万token，输出按照10-12美元/百万，相当于260-312美元。通过购买订阅反代出token使用极具性价比。\n\n从一些使用者的经验看，这种路径在某些阶段确实可能比直接走官方 API 更便宜。但要强调的是：\n\n• 这不是官方定价体系\n\n• 也不代表可以稳定、等价地替代 API 调用\n\n• 更不意味着这种方式长期可持续\n\n很多人看到的只是“便宜”，却忽略了这些便宜背后往往建立在不稳定资源、灰色边界或策略漏洞之上。\n\n三、中转站能不能用？\n\n能不能用，答案不是绝对的。\n\n真正的问题是：你愿意承担什么风险。\n\n中转站的盈利模式看起来很直白——低买高卖。但真正拆开看，它通常至少包含三层结构，而且每一层都带着不同风险。\n\n1. 上游：低成本 Token 资源从哪里来？\n\n这是整个生态的起点，也是最灰的一层。\n\n一些资源方会通过各种方式拿到远低于市场价的模型调用能力，比如：\n\n• 利用企业扶持计划和云 credits\n\n• 批量注册账号做轮换\n\n• 用订阅权益、团队账户或优惠资源做再分发\n\n• 在更激进的情况下，也可能涉及盗刷信用卡、欺诈开户等违法路径\n\n不同资源来源，决定了中转站的稳定性上限。如果上游资源本身就建立在不稳定甚至违法的方式上，那终端用户买到的不是便宜，只是一个随时会失效的临时接口。\n\n2. 中游：你的数据会经过谁的服务器？\n\n这往往是最容易被忽略的问题。\n\n当你通过中转站调用模型时，用户输入的 Prompt、上下文、文件内容，以及模型输出结果，通常都会先经过中转站自己的服务器。\n\n这些数据具有极高价值，反映真实用户意图、行业专属Prompt和模型输出质量，可用于评估或微调自有模型。中转站可能将这些数据匿名化打包，出售给国内大模型公司、数据经纪商或学术研究机构。用户在付费的同时无偿贡献了训练数据，成为“客户也是产品”的典型案例。\n\n最近OpenClaw创始人@steipete的吐槽就说明了这点：https://x.com/steipete/status/2046199257430888878\n\n此外，中转站还可能在请求链路中进行脚本注入（例如偷偷添加隐藏的System Prompt），从而改变模型行为、增加Token消耗，甚至引入额外安全隐患。这种风险在AI Agent场景下尤其需要警惕。\n\n3. 末端：你买的是旗舰版，拿到的真的是旗舰版吗？\n\n这是第三类常见风险：模型降级或模型偷换。\n\n用户付费时看到的是某个高端模型名称，但实际请求落到的，未必就是对应版本。原因很简单——对一部分商家来说，最直接的降本方式不是优化，而是替换。\n\n例如，用户购买的是旗舰版Opus 4.7，实际调用的是次旗舰Sonnet 4.6或轻量版Haiku。因为 API 格式可以保持兼容，普通用户很难第一时间察觉。\n\n只有当任务复杂到一定程度，才会明显感觉“效果不对”“稳定性不够”“上下文质量变差”，但无法举证。据研究团队对17个第三方API平台的测试，有45.83%的平台存在“身份不匹配”问题，即用户支付GPT-4价格，实际运行的是廉价开源模型，性能差距最高达40% 。\n\n综上，使用非官方中转站面临数据泄露、隐私风险、服务中断、模型不符、卷款跑路等问题。因此，敏感业务、商业项目或涉及个人隐私的任务，强烈建议使用官方API。\n\n四、中转站这门生意能不能做？\n\n尽管风险很高，这门生意并没有消失。相反，它还在不断演化。\n\n如果说早期的“Token",
+      "billing_features": {
+        "has_subscription": true,
+        "has_paygo": true,
+        "has_free": false
+      }
+    },
+    "m_techflowpost_com": {
+      "name": "m_techflowpost_com",
+      "url": "https://m.techflowpost.com/article/31291",
+      "visited_url": "https://www.techflowpost.com/zh-CN/article/31291",
+      "status": "ok",
+      "pricing": [
+        "35 元",
+        "0.8 元",
+        "7.9 元",
+        "$76K"
+      ],
+      "models": [
+        "claude",
+        "gpt-4",
+        "qwen3.5",
+        "gemini",
+        "glm-5",
+        "minimax",
+        "mi",
+        "gpt-4o-latest",
+        "micron"
+      ],
+      "text_snapshot": "简体中文\n登录\n/\n注册\nZEC\n540.25\n-4.24%\nHYPE\n58.11\n-3.06%\nVIRTUAL\n0.73\n-7.03%\nONDO\n0.37\n-8.31%\nTRUMP\n1.94\n-3.15%\nSUI\n0.95\n-4.65%\nTON\n1.81\n-6.62%\nDOGE\n0.10\n-0.91%\nSOL\n82.02\n-1.86%\nBNB\n644.12\n-1.60%\nETH\n2015.23\n-2.53%\nBTC\n74135.98\n-1.96%\nZEC\n540.25\n-4.24%\nHYPE\n58.11\n-3.06%\nVIRTUAL\n0.73\n-7.03%\nONDO\n0.37\n-8.31%\nTRUMP\n1.94\n-3.15%\nSUI\n0.95\n-4.65%\nTON\n1.81\n-6.62%\nDOGE\n0.10\n-0.91%\nSOL\n82.02\n-1.86%\nBNB\n644.12\n-1.60%\nETH\n2015.23\n-2.53%\nBTC\n74135.98\n-1.96%\nETH Gas\n0.13 Gwei\n恐惧\n34\n首页\n深潮精选\nResearch\n项目发现\n7x24h快讯\n最新活动\n\nTechFlow APP\n\n革新风气 发现价值\n\nDownload on the\nApp Store\nAI “中转站”月入百万？五问揭开 Token 套利真相\n2026.04.23\n- 34天前\n分享至\nTechFlow Selected 深潮精选\nAI “中转站”月入百万？五问\n揭开 Token 套利真相\n\n通过中转站“五问”，帮助你看清本质与风险。\n\n2026.04.23 - 16:29:19\nAI\n专注Web3行业深度报道，洞察潮水流动的方向\n通过中转站“五问”，帮助你看清本质与风险。\n\n作者：Shouyi、Denise | Biteye 内容团队\n\n过去一个月，“中转站”三个字频繁出现在了很多人的首页，过去一些币圈撸空投的玩家竟然悄然一变，成了“API 中转站”商，做起了 token 进出口业务。\n\n所谓“中转站”，并不是什么新技术发明，而是一种基于全球 AI 服务价格差与访问壁垒的套利模式。尽管这个赛道面临隐私、安全、合规等多重问题，仍吸引了大量个人和小团队入场。\n\n那么，究竟什么是“API 中转站”？它又是如何在全球 AI 价格差与访问壁垒中实现 Token 套利，并吸引大量个人和小团队入场的呢？\n\n下面我们就从它的本质和运作流程开始拆解。\n\n一、什么是中转站？\n\nAPI 中转站的本质是搭建一个中间层服务，将国外 AI 厂商的 API Token 以更低价格、更便捷方式提供给国内用户，据称“全球 Token 搬运工”。\n\n其运作流程大致为：\n\n👉选择海外 AI 厂商模型（OpenAI/Claude 等）\n\n👉资源方通过“灰色”手段或技术手段获取低价 Token\n\n👉搭建中转站进行封装、计费、分发\n\n👉提供给终端用户如开发者/企业/个人\n\n从功能上看，它像一个“AI 转运站”；从商业上看，它更像一个 Token 二级市场的流动性中间商。\n\n这条链路成立的前提，不是技术壁垒，而是几个差异长期并存：\n\n• 官方 API 定价偏高\n\n• 订阅制和 API 制存在成本错配\n\n• 不同地区访问和支付条件不同\n\n• 用户对模型能力有强需求，但对官方接入路径不够友好\n\n这些因素叠加起来，才给了“中转站”生存空间。\n\n二、为什么会有人用中转站？\n\n“Token 进口”之所以成为风口，核心驱动力源于 AI 角色转变带来的高昂成本，以及国内外模型的能力差距。\n\n1.好模型用起来很费 Token\n\n随着 Codex、Claude Code 等桌面级 AI 代理的成熟，AI 开始真正具备“干活”能力，例如辅助编程、视频剪辑、金融交易和办公自动化等。这些任务高度依赖高性能大模型，成本按 Token 计费。\n\n以 Claude Code 为例，其每百万 Token 的官方价格约为 5 美元（约 35 元人民币）。深度使用一小时可能消耗几十美元，而重度开发者或企业日均消耗可达 100 美元以上。这种成本远超许多人的预期，甚至高于雇佣初级程序员，使得“如何低成本使用顶级 AI”成为刚需。\n\n2.海外头部模型优势明显\n\n尽管国产模型近一年进步很快，价格也极具竞争力，但在复杂代码任务、工具链协同、长链推理、多模态稳定性等场景下，海外头部模型依然拥有明显优势。\n\n这也是为什么很多开发者、研究者和内容团队，哪怕明知价格更高，仍然愿意优先使用 OpenAI、Anthropic、Google 的模型能力。\n\n简单说，用户不是非要“中转站”，用户只是想要：\n\n• 更强的模型\n\n• 更低的价格\n\n• 更简单的接入\n\n当这三件事没法同时从官方渠道获得时，中转站自然就出现了。\n\n3.订阅制与 API 制之间存在成本错配\n\n中转站火起来，还有一个被频繁讨论的原因：订阅权益与 API 计费之间并不总是线性对应。\n\n市场上一直存在一种常见做法：通过购买官方订阅、团队套餐、企业 credits 或其他优惠资源，再把其中的一部分能力封装后转售给终端用户。\n\n以 OpenAI 为例，购买 Plus 订阅可以使用 codex 的服务，通过 Oauth 登陆接入到 OpenClaw，等同于调用 api，plus 20 美元的月订阅费用可以产生约 2600万 token，输出按照 10-12 美元/百万，相当于 260-312 美元。通过购买订阅反代出 token 使用极具性价比。\n\n从一些使用者的经验看，这种路径在某些阶段确实可能比直接走官方 API 更便宜。但要强调的是：\n\n• 这不是官方定价体系\n\n• 也不代表可以稳定、等价地替代 API 调用\n\n• 更不意味着这种方式长期可持续\n\n很多人看到的只是“便宜”，却忽略了这些便宜背后往往建立在不稳定资源、灰色边界或策略漏洞之上。\n\n三、中转站能不能用？\n\n能不能用，答案不是绝对的。\n\n真正的问题是：你愿意承担什么风险。\n\n中转站的盈利模式看起来很直白——低买高卖。但真正拆开看，它通常至少包含三层结构，而且每一层都带着不同风险。\n\n1. 上游：低成本 Token 资源从哪里来？\n\n这是整个生态的起点，也是最灰的一层。\n\n一些资源方会通过各种方式拿到远低于市场价的模型调用能力，比如：\n\n• 利用企业扶持计划和云 credits\n\n• 批量注册账号做轮换\n\n• 用订阅权益、团队账户或优惠资源做再分发\n\n• 在更激进的情况下，也可能涉及盗刷信用卡、欺诈开户等违法路径\n\n不同资源来源，决定了中转站的稳定性上限。如果上游资源本身就建立在不稳定甚至违法的方式上，那终端用户买到的不是便宜，只是一个随时会失效的临时接口。\n\n2. 中游：你的数据会经过谁的服务器？\n\n这往往是最容易被忽略的问题。\n\n当你通过中转站调用模型时，用户输入的 Prompt、上下文、文件内容，以及模型输出结果，通常都会先经过中转站自己的服务器。\n\n这些数据具有极高价值，反映真实用户意图、行业专属 Prompt 和模型输出质量，可用于评估或微调自有模型。中转站可能将这些数据匿名化打包，出售给国内大模型公司、数据经纪商或学术研究机构。用户在付费的同时无偿",
+      "billing_features": {
+        "has_subscription": true,
+        "has_paygo": true,
+        "has_free": false
+      }
+    },
+    "x_com": {
+      "name": "x_com",
+      "url": "https://x.com/PANews/status/2053051675100041634",
+      "visited_url": "https://x.com/PANewsCN/status/2053051675100041634",
+      "status": "ok",
+      "pricing": [],
+      "models": [
+        "claude",
+        "gpt",
+        "gemini"
+      ],
+      "text_snapshot": "新鲜事一网打尽\nX 上的用户能够抢先知道。\n登录\n注册\n帖子\n查看新帖子\n对话\nPANews丨APP全面升级\n@PANewsCN\n用AI中转站省钱，但你交出去的可能不只是钱。\n\n中转站确实能把官方API价格打到15%，还能一个入口接Claude、GPT、Gemini——但你每次调用，连带发出去的可能是代码、业务文档、客户数据，甚至整个项目上下文。\n\n用之前先问自己三件事：这个平台模型是真的吗？我的Key隔离了吗？这条数据能公开吗？\n引用\nPANews丨APP全面升级\n@PANewsCN\n·\n5月9日\nhttp://\nx.com/i/article/2053\n049750849802241\n…\n下午5:57 · 2026年5月9日\n2\n2\n11\n7\nX 的新用户？\n立即注册，获取你自己的个性化时间线！\n使用 Apple 注册\n创建账号\n注册即表示同意服务条款及隐私政策，其中包括 Cookie 使用条款。\n相关用户\nPANews丨APP全面升级\n@PANewsCN\n关注\nA leading crypto news outlet in Asia since 2018， 提供有价值的 #Crypto #Blockchain 资讯和研报。 Cofounders \n@web3stellakung\n \n@tongtongbee\n , CEO \n@SunnyNgPA\n Intern \n@PANewsLab\n服务条款\n |\n隐私政策\n |\nCookie 政策\n |\n辅助功能\n |\n广告信息\n |\n更多\n© 2026 X Corp.",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "www_eet-china_com": {
+      "name": "www_eet-china_com",
+      "url": "https://www.eet-china.com/mp/a487073.html",
+      "visited_url": null,
+      "status": "error",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "",
+      "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.eet-china.com/mp/a487073.html\nCall log:\n\u001b[2m  - navigating to \"https://www.eet-china.com/mp/a487073.html\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    },
+    "juejin_cn": {
+      "name": "juejin_cn",
+      "url": "https://juejin.cn/post/7479227620371152948",
+      "visited_url": "https://juejin.cn/post/7479227620371152948",
+      "status": "ok",
+      "pricing": [
+        "$200",
+        "$20",
+        "$8",
+        "¥39",
+        "$25",
+        "$30",
+        "$0.004 /",
+        "$50",
+        "$10"
+      ],
+      "models": [
+        "gpt",
+        "claude",
+        "mini",
+        "mium",
+        "gemini",
+        "microsoft",
+        "microsoft.com",
+        "deepseek",
+        "minimax.io",
+        "minimax-text-01",
+        "claude-3.7-sonnet",
+        "gpt-4o",
+        "gpt-4"
+      ],
+      "text_snapshot": "首页\n沸点\n课程\n数据标注\nHOT\nAI Coding\n更多\n创作者中心\n登录\n注册\n【答疑解惑】关于免费和包月限量，你想知道的一切：一文搞懂各大模型的最新会员限额【长期更新】\nAI时代人机协同\n2025-03-09\n2,370\n阅读6分钟\n专栏： \nAI\n\n原创长文，首发于 L 站 欢迎转载，请保留作者和原文链接 因为各模型包月限量经常变动，如有不符，感谢留言更正\n\n什么是限量？\n\n大模型是生意\n\n毛利 = 包月价格 - 用户月总用量 ×API 成本\n\n月总用量 = ①单位时间次数限制 × 时间 × ②上下文窗口 × 平均浪费率 (重置时间越短浪费率越高)\n\n因此控制你的总用量，尽量增加毛利，主要取决于对下面两个要素进行限量\n\n①单位时间次数限制\n\n②上下文窗口 = 最大输入 + 最大思考长度 + 最大最终输出。这个限量是很多人都没意识到的 尤其是最大思考长度，直接影响智力水平\n\n限量重置时间是怎样计算的？\n\nⒶ从最后一次重置之后，第一次用的时间起 ×× 小时：常见，GPT 等 这有个小技巧，比如 gpt 高级语音是 24 小时重置，你如果打算晚上 20 点用来练口语，就要第二天 20 点重置，但如果你早上 8 点一下语音然后退出，就可以第二天早上 8 点重置，相当于提前了 12 个小时。 其他模型同理\n\nⒷ每天固定时间重置：常见，例如某中转站是每天早上 8 点重置\n\nⒸ从第一次用起 ×× 小时内最后一个整点：比较少见，例如 Claude 是 4~5 小时整点\n\nⒹ每月付款日重置\n\n为什么很多模型的限量不透明？\n\nOpenAI 带头，各大公司故意搞限量不透明，就是对限量不做任何官方说明\n\nⒶ因为加入新模型，老模型可能缩减或下架，如果明示限量就是一种商业承诺，不明示就是不承诺，增减限量官方说的算\n\nⒷ应对竞争对手的政策，随时可能调整限量\n\nⒸ服务器紧张时，官方有权利降低限量，但一般不会这样做\n\nⒹ以后可能用缩减限量作为降智的一种手段（现在并没有用到）\n\n为什么 Chat 的上下文窗口和最大输出通常远少于 API？\n\n因为 Chat 是包月的，上下文越多，官方越亏。API 是你自己花钱，上下文越多，官方赚的越多\n\n在商言商，包月这种收费方式就决定了，绝大部分的 Chat 版，不管免费还是收费，上下文，最大思考，最大输出都不太可能是满血版，只有 $200 这种会员或者 Enterprise 版本，才会给与 API 一样的满血版上下文长度。\n\n如果你的工作特别在乎上下文长度和最大输出，比如整本书翻译，要么用 API，要么用 会员，或者来自200 会员的逆向\n\n限量的浪费率问题\n\n所有包月都存在严重浪费， 实际上这些包月服务，可能 80% 的限量，都是被浪费掉的，官方赚的就是这个浪费沉淀的钱。 如果你能每天把限量基本都用光了，按照 API 计价，价值肯定是包月月费的好几倍，官方铁定是亏的。\n\n①重置时间间隔短，很容易造成浪费。间隔越短，浪费率越高 浪费率：2 小时重置 (grok) > 3 小时 (4o@小时天高级语音20，多数 Chat@周20) > 一个月 (Deep research)\n\n②节省心理，造成 \"劣币驱逐良币\" 比如 gpt $20 会员里，一般的问题尽量用 4o，不舍得用有限量的推理模型。对话优先用标准语音，不舍得用高级语音。结果重置时间到了，攒了一堆推理模型，高级语音没用掉，在 deadline 前胡乱问一些问题都来不及消耗掉 有跟我一样的人吗？\n\n模型官网的限量\nGPT 限量\n\n250304 更新 OpenAI 的限量是最复杂，最不透明的，而且经常调整\n\n另外有佬友说，$200 的 o1pro 并不是真的无限，大概每天能用 100 多次，再多就容易触发降智\n\n佬友 LostMyHead 说，和30team 会员，4.5 限量是每周 50 次\n\n不同的会员，上下文和最大输出也不同\n\n大多数人可能不知道，官方也很少提及（有故意误导嫌疑），ChatGPT 相同模型不同会员的上下文窗口，最大思维链，最大输出都是差距巨大的\n\n$200 会员：官方说所有模型都是 128kt 上下文，最大输出根据各模型 我实测 Deep research 最终输出 66k+（不含思维链） 金主说 4o 实测 30k 金主说 4.5 实测输入 25k，输出 2k（可能是 preview 版特意控制了输出，正式版应该 16k）\n\n$20 会员：所有模型都是 32k 上下文，最大输出不确定\n\n免费会员：所有模型都是 8k 上下文，最大输出 4k\n\nAPI：4o/4omini/4.5 是 128k 上下文，16k 输出。但 4.5-preview 实测 2k 输出 o1/o3-mini 是 200k 上下文，100k 总输出（含推理），16k 最终输出\n\nGrok3 限量\n\n250303 更新\n\n免费会员：给的限量挺多的，而且深度搜索和推理都有 x.com/i/grok 与 Grok.com 的限量是分开计算的，就是一个 google 账号可以同时登录两个网站\n\n**x.com 的 premium\n8\n会员\n∗\n∗\n：一般如果想买会员，\n8会员∗∗：一般如果想买会员，8 就足够了，只是没有语音功能，grok 的语音虽然没有审查，但听不懂也不会说中文，现在并不实用\n\ngrok.com 的 SuperGrok 会员 ，的会员40：限量相同，只比 $8 多一点，性价比低\n\n买会员网页买就行，不要在 appstore 里买，贵很多（和50），因为有苹果税\n\n普通搜索：上下文 16k，思考 4k，最终输出 4k，20 来源\n\n深度搜索：50 来源\n\n推理：上下文 100k，思考 + 最终输出 26k\n\nAPI 版：还未上线，上下文 1m（现在开放 128k），最大输出不确定\n\n显示剩余限量插件：chromewebstore.google.com/detail/grok…\n\nClaude 限量\n\n免费会员：3.7 每 4~5 小时整点重置，10 条左右，取决于长度 取消了 3.5 和 haiku，没有 thinking 上下文 32k，最大输出 8k。\n\n$20 会员：每 5 小时 3050 次，有 3.7 和 thinking 除了次数，也考虑 token 消耗 所以经常重开新提问，可以显著减少 token 消耗（上下文清零） 上下文，最大输出暂不清楚 thinking 不能调，推测是 1632k（不确定）\n\nAPI：上下文 200k，最大输出（含思维链）128k\n\n显示剩余限量插件：chromewebstore.google.com/detail/clau… Claude 的限量计算很复杂，根据佬友花白的留言，可以装这个 Chrome 扩展显\n\nGemini 限量\n\nGemini 免费会员：无限量，有 2.0flash，2.0flash thinking，App 版有语音 有一个月 $20 会员试用\n\nGemini$20 会员：无限量，有 2.0pro 和 1.5 pro deep research\n\nAIStudio 免费：2.0flash-thinking-exp/2.0flash/lite：1500 次 / 天",
+      "billing_features": {
+        "has_subscription": true,
+        "has_paygo": true,
+        "has_free": true
+      }
+    },
+    "www_huxiu_com": {
+      "name": "www_huxiu_com",
+      "url": "https://www.huxiu.com/article/4854018.html",
+      "visited_url": "https://www.huxiu.com/article/4854018.html",
+      "status": "ok",
+      "pricing": [],
+      "models": [],
+      "text_snapshot": "访问验证\n\n别离开，为了更好的访问体验，请进行验证，通过后即可继续访问网页\n\n请按住滑块，拖动到最右边\n请求时间: 2026-05-28 10:52:53\nTraceID: 2f5e3b8017799367738488359e2fd7",
+      "billing_features": {
+        "has_subscription": false,
+        "has_paygo": false,
+        "has_free": false
+      }
+    },
+    "getgoapi_com": {
+      "name": "getgoapi_com",
+      "url": "https://getgoapi.com/en",
+      "visited_url": "https://getgoapi.com/en",
+      "status": "ok",
+      "pricing": [
+        "$99\nM",
+        "$10"
+      ],
+      "models": [
+        "minal",
+        "gpt-4",
+        "mium",
+        "mited",
+        "mization",
+        "mize"
+      ],
+      "text_snapshot": "GetGoAPI\nModels\nPricing\nEnterprise\nAPI Docs\nContact Sales\nEN\nConsole\nLatest AI Models Available\nBuild with 500+ AI Models.\n\nUnified API. No subscription. Pay as you go.\n\nGet Started\nView Documentation\nSSL Encrypted\nData Secure\n99.9% Uptime\n100K+ Developers\nterminal\n$ curl https://api.getgoapi.com/v1/chat/completions \\\n$ -H \"Authorization: Bearer YOUR_API_KEY\" \\\n$ -H \"Content-Type: application/json\" \\\n$ -d '{\"model\": \"gpt-4\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'\n\nOpenAI SDK compatible • 3 lines of code • No subscription\n\nOne Gateway, All AI Models\n\nConnect your application to all major AI providers through a single, unified API\n\nYour AI App\nApplications\nServices\nAI Agent\nGetGoAPI Gateway\nOne API for All Models\nGlobal Edge, Premium Performance\nPay-as-you-go\nEnterprise-Grade Security\nAI Providers\n∞\n🎨\nBigML™\n🔶\n🔥\n🔵\n💎\n⬡\n≋\n🎵\n🔷\nCustom Model\nFine-Tune\nWhy Choose GetGoAPI?\n\nEverything you need to build powerful AI applications with confidence and scale.\n\nUnified API Access\n\nGetGoAPI simplifies AI integration, providing fast, reliable, and affordable LLM API solutions to drive innovative applications.\n\nGlobal Scale & Speed\n\nUltra-low latency with unlimited TPM/RPM. Built for high-performance applications worldwide.\n\nEnterprise Security\n\nSOC2 compliant with enterprise-grade security. Your data is protected with industry-leading standards.\n\nCost Optimization\n\nSave up to 80% on AI costs with smart routing and competitive pricing across all models.\n\nA Simple, Step-by-Step Process\n\nGet started with GetGoAPI in just three easy steps. No complex setup required.\n\n1\nSignup\n\nCreate an account to get started.\n\n2\nBuy credits\n\nCredits can be used with any model or provider.\n\nApr 1\n$99\nMar 30\n$10\n3\nGet your API key\n\nCreate an API key and start making requests. Fully OpenAI compatible.\n\nGETGOAPI_API_KEY\nsk-••••••••••••••\nFully OpenAI compatible\nGetGoAPI\n\n500+ AI Models, One API.\nNo subscription. Pay as you go.\n\nProduct\nModels\nPricing\nEnterprise\nResources\nDocs\nAPI Reference\nStatus\nCompany\nPrivacy\nTerms\nContact\nSocial\nGitHub\nLinkedIn\n\n© 2025 GetGoAPI. All rights reserved.\n\nsupport@getgoapi.com\n\nCookies\n\nWe use cookies to enhance your browsing experience and analyze site traffic. Your privacy is important to us: we do not sell or share your personal data, and your information is securely stored. By continuing to use our site, you agree to our use of cookies. Learn more about how we handle your data in our Privacy Policy.\n\nCustomize\nDecline\nAccept All",
+      "billing_features": {
+        "has_subscription": true,
+        "has_paygo": true,
+        "has_free": false
+      }
+    }
+  },
+  "discovered_sites": [
+    {
+      "text": "中转API 老平台 10万+用户 - 200+模型API聚合 一个Key全搞定\njiekou.ai\nhttps://www.jiekou.ai",
+      "href": "https://jiekou.ai/"
+    },
+    {
+      "text": "AI“中转站”月入百万？五问揭开Token套利真相\n\nBinance\nhttps://www.binance.com › da-DK › square › po",
+      "href": "https://www.binance.com/da-DK/square/post/315791705706337"
+    },
+    {
+      "text": "AI “中转站”月入百万？五问揭开Token 套利真相 - TechFlow\n\ntechflowpost.com\nhttps://m.techflowpost.",
+      "href": "https://m.techflowpost.com/article/31291"
+    },
+    {
+      "text": "用AI中转站省钱，但你交出去的可能不只是 ...\n\nX · PANews\n10+ 个赞 · 2周前",
+      "href": "https://x.com/PANews/status/2053051675100041634"
+    },
+    {
+      "text": "免费中转，除了便宜全是坑\n\n电子工程专辑\nhttps://www.eet-china.com › ...",
+      "href": "https://www.eet-china.com/mp/a487073.html"
+    },
+    {
+      "text": "一文搞懂各大模型的最新会员限额【长期更新】【答疑解惑】 ...\n\n掘金\nhttps://juejin.cn › 人工智能",
+      "href": "https://juejin.cn/post/7479227620371152948"
+    },
+    {
+      "text": "Token 经济，人类史上“第一个叛徒”出现了\n\n虎嗅\nhttps://www.huxiu.com › 前沿科技",
+      "href": "https://www.huxiu.com/article/4854018.html"
+    },
+    {
+      "text": "优质稳定的LLM聚合 API接口 - 部分模型原厂2折\ngetgoapi.com\nhttps://www.getgoapi.com",
+      "href": "https://getgoapi.com/en"
+    },
+    {
+      "text": "评测一下自己用过的ai 第三方中转站\n\n小众软件官方论坛\nhttps://meta.appinn.net › topic",
+      "href": "https://meta.appinn.net/t/topic/82230"
+    },
+    {
+      "text": "ChatGPT — 版本說明\n\nOpenAI Help Center\nhttps://help.openai.com › articles › 68...",
+      "href": "https://help.openai.com/zh-hant/articles/6825453-chatgpt-%E7%89%88%E6%9C%AC%E8%AA%AA%E6%98%8E"
+    },
+    {
+      "text": "OpenAI发布GPT-5.4：新功能、中转API推荐\n\nBilibili\nhttps://www.bilibili.com › opus",
+      "href": "https://www.bilibili.com/opus/1176500385453441047"
+    }
+  ]
+}
