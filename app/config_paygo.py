@@ -112,7 +112,6 @@ IP_DAILY_LIMIT = 2000     # 单 IP 日请求上限
 USER_DAILY_CALLS = 5000   # 单账号日消耗上限
 RPM_LIMIT = 60            # 每分钟请求数
 TPM_LIMIT = 500000        # 每分钟 token 数
-PACKAGE_INPUT_TOKEN_MAX = 16000   # 次数包模型单次 input token 上限
 
 # ══════════════════════════════════════════════════════════
 # 五、私域引流
@@ -126,3 +125,8 @@ BACKEND_SERVICES = [
     {"name": "AI入门教程",   "price": 9.9,   "desc": "Prompt合集 + AI工具使用指南"},
     {"name": "全托管配置",   "price": 50,    "desc": "API接入 + 客户端配置一站式服务"},
 ]
+# 邀请裂变
+REFERRAL_REWARD_CALLS = 100      # 邀请人奖励次数
+REFERRAL_REFEREE_BONUS = 50      # 被邀请人额外奖励（叠加在验证赠送之上）
+REFERRAL_CODE_LENGTH = 8         # 邀请码长度
+REFERRAL_LINK_BASE = "https://www.skillai.top/register?ref="  # 邀请链接前缀

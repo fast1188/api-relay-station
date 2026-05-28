@@ -3,37 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>注册 - AI API Relay</title>
+    <title>注册 - SkillAI 国内大模型API中转站</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f5; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-        .card { background: white; border-radius: 12px; padding: 40px; width: 400px; box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
-        .logo { font-size: 22px; font-weight: 700; color: #1a73e8; text-align: center; margin-bottom: 8px; }
-        .subtitle { text-align: center; color: #666; font-size: 14px; margin-bottom: 28px; }
-        .form-group { margin-bottom: 18px; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f7fa; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .card { background: white; border-radius: 16px; padding: 40px; width: 420px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+        .logo { font-size: 22px; font-weight: 700; color: #1677ff; text-align: center; margin-bottom: 6px; }
+        .subtitle { text-align: center; color: #888; font-size: 13px; margin-bottom: 24px; }
+        .form-group { margin-bottom: 16px; }
         label { display: block; font-size: 14px; color: #333; margin-bottom: 6px; font-weight: 500; }
-        input { width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; outline: none; transition: 0.2s; }
-        input:focus { border-color: #1a73e8; box-shadow: 0 0 0 3px rgba(26,115,232,0.1); }
-        .btn { width: 100%; padding: 11px; background: #1a73e8; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: 0.2s; }
-        .btn:hover { background: #1557b0; }
-        .error { background: #fef2f2; color: #dc2626; padding: 10px 14px; border-radius: 8px; font-size: 13px; margin-bottom: 18px; }
-        .bonus-box { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 12px 16px; margin-bottom: 18px; font-size: 13px; color: #166534; text-align: center; }
+        input { width: 100%; padding: 10px 14px; border: 1px solid #d9d9d9; border-radius: 8px; font-size: 15px; outline: none; transition: 0.2s; }
+        input:focus { border-color: #1677ff; box-shadow: 0 0 0 3px rgba(22,119,255,0.1); }
+        .btn { width: 100%; padding: 11px; background: #1677ff; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; transition: 0.2s; }
+        .btn:hover { background: #0958d9; }
+        .btn:disabled { background: #d9d9d9; cursor: not-allowed; }
+        .error { background: #fff2f0; color: #ff4d4f; padding: 10px 14px; border-radius: 8px; font-size: 13px; margin-bottom: 16px; }
+        .bonus-box { background: #f6ffed; border: 1px solid #b7eb8f; border-radius: 8px; padding: 14px 16px; margin-bottom: 18px; font-size: 13px; color: #389e0d; line-height: 1.7; }
+        .bonus-box strong { color: #237804; }
         .footer { text-align: center; margin-top: 20px; font-size: 13px; color: #888; }
-        .footer a { color: #1a73e8; text-decoration: none; }
+        .footer a { color: #1677ff; text-decoration: none; }
         .footer a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
     <div class="card">
-        <div class="logo">⚡ AI API Relay</div>
-        <div class="subtitle">注册即送 ¥1，邀请好友再送 ¥2</div>
-        {% if error %}
-        <div class="error">{{ error }}</div>
-        {% endif %}
-        {% if ref %}
-        <div class="bonus-box">🎉 好友邀请链接！注册额外送 <strong>¥2</strong>，邀请人也得 <strong>¥2</strong></div>
-        {% endif %}
-        <form method="POST" action="/register{% if ref %}?ref={{ ref }}{% endif %}">
+        <div class="logo">⚡ SkillAI</div>
+        <div class="subtitle">国内大模型统一接入 · 一个 Key 调用 DeepSeek / 通义 / Kimi / 混元 / 文心 / 豆包</div>
+        {{bonus_html}}
+        <form id="regForm">
             <div class="form-group">
                 <label>邮箱</label>
                 <input type="email" name="email" placeholder="your@email.com" required>
@@ -44,13 +41,52 @@
             </div>
             <div class="form-group">
                 <label>确认密码</label>
-                <input type="password" name="confirm" placeholder="再次输入密码" minlength="6" required>
+                <input type="password" name="password2" placeholder="再次输入密码" minlength="6" required>
             </div>
-            <button type="submit" class="btn">注 册</button>
+            <button type="submit" class="btn" id="submitBtn">注 册</button>
         </form>
+        <div id="result" style="margin-top:16px;"></div>
         <div class="footer">
-            已有账号？ <a href="/login">登录</a>
+            已有账号？ <a href="/user/login">登录</a>
         </div>
     </div>
+
+<script>
+document.getElementById('regForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.disabled = true;
+    btn.textContent = '注册中...';
+
+    const formData = new URLSearchParams();
+    formData.append('email', this.email.value.trim());
+    formData.append('password', this.password.value);
+    formData.append('password2', this.password2.value);
+
+    try {
+        const resp = await fetch('/user/register', { method: 'POST', body: formData, credentials: 'include' });
+        const data = await resp.json();
+
+        if (data.ok) {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = '<div style="background:#f6ffed;border:1px solid #b7eb8f;border-radius:8px;padding:16px;color:#389e0d;line-height:1.8;">' +
+                '<p style="font-size:18px;margin-bottom:8px;">🎉 注册成功！</p>' +
+                '<p style="font-size:14px;">' + data.message + '</p>' +
+                (data.qq_group ? '<p style="font-size:13px;margin-top:8px;color:#888;">' + data.qq_group + '</p>' : '') +
+                '<p style="margin-top:12px;"><a href="/user/dashboard" style="color:#1677ff;font-size:14px;">进入控制台 →</a></p>' +
+                '</div>';
+            this.style.display = 'none';
+        } else {
+            document.getElementById('result').innerHTML = '<div class="error">' + (data.error || '注册失败') + '</div>';
+            btn.disabled = false;
+            btn.textContent = '注 册';
+        }
+    } catch(err) {
+        document.getElementById('result').innerHTML = '<div class="error">网络错误，请重试</div>';
+        btn.disabled = false;
+        btn.textContent = '注 册';
+    }
+});
+</script>
 </body>
 </html>

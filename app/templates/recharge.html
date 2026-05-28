@@ -1,0 +1,244 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>充值 - SkillAI</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#f5f7fa; color:#1a1a1a; }
+  .header { background:#fff; border-bottom:1px solid #e8e8e8; padding:16px 24px; display:flex; align-items:center; justify-content:space-between; }
+  .header a { color:#1677ff; text-decoration:none; font-size:14px; }
+  .container { max-width:640px; margin:32px auto; padding:0 16px; }
+  h2 { font-size:20px; margin-bottom:24px; }
+  h3 { font-size:16px; margin:24px 0 12px; }
+
+  /* 套餐卡片 */
+  .plans { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:28px; }
+  .plan { background:#fff; border:2px solid #e8e8e8; border-radius:12px; padding:18px 16px; cursor:pointer; transition:all .2s; text-align:center; }
+  .plan:hover { border-color:#b8d4fe; }
+  .plan.selected { border-color:#1677ff; background:#f0f7ff; }
+  .plan .name { font-size:15px; font-weight:600; }
+  .plan .price { font-size:24px; font-weight:700; color:#1677ff; margin:8px 0; }
+  .plan .calls { font-size:13px; color:#888; }
+  .plan .desc { font-size:12px; color:#999; margin-top:4px; }
+
+  /* 收款码区 */
+  .qr-section { background:#fff; border-radius:12px; padding:24px; text-align:center; margin-bottom:20px; }
+  .qr-section img { width:200px; height:200px; object-fit:contain; border:1px solid #eee; border-radius:8px; }
+  .qr-tabs { display:flex; gap:12px; justify-content:center; margin-bottom:16px; }
+  .qr-tab { padding:8px 20px; border-radius:6px; cursor:pointer; font-size:14px; border:1px solid #d9d9d9; background:#fff; }
+  .qr-tab.active { background:#1677ff; color:#fff; border-color:#1677ff; }
+  .qr-amount { font-size:28px; font-weight:700; color:#cf1322; margin:12px 0; }
+  .qr-hint { font-size:13px; color:#888; margin-bottom:8px; }
+
+  /* 表单 */
+  .form-section { background:#fff; border-radius:12px; padding:24px; }
+  .form-section label { font-size:14px; color:#555; display:block; margin-bottom:6px; }
+  .form-section input { width:100%; padding:10px 12px; border:1px solid #d9d9d9; border-radius:8px; font-size:15px; margin-bottom:16px; }
+  .form-section input:focus { outline:none; border-color:#1677ff; box-shadow:0 0 0 2px rgba(22,119,255,.15); }
+  .btn-submit { width:100%; padding:12px; background:#1677ff; color:#fff; border:none; border-radius:8px; font-size:16px; font-weight:600; cursor:pointer; }
+  .btn-submit:hover { background:#0958d9; }
+  .btn-submit:disabled { background:#d9d9d9; cursor:not-allowed; }
+
+  .refund-note { font-size:12px; color:#999; text-align:center; margin-top:16px; }
+  .status-badge { display:inline-block; padding:4px 12px; border-radius:12px; font-size:12px; }
+  .status-pending { background:#fffbe6; color:#d48806; }
+  .status-done { background:#f6ffed; color:#389e0d; }
+
+  .hidden { display:none; }
+  .alert { padding:12px 16px; border-radius:8px; margin-bottom:16px; font-size:14px; }
+  .alert-success { background:#f6ffed; border:1px solid #b7eb8f; color:#389e0d; }
+  .alert-info { background:#f0f7ff; border:1px solid #b8d4fe; color:#1677ff; }
+
+  @media (max-width:480px) {
+    .plans { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <span style="font-weight:700;font-size:16px;">SkillAI 充值</span>
+  <a href="/user/dashboard">← 返回控制台</a>
+</div>
+
+<div class="container">
+
+  <h2>💰 选择套餐</h2>
+
+  <div class="plans" id="packagePlans">
+    <div class="plan" data-mode="package" data-tier="trial" onclick="selectPlan(this)">
+      <div class="name">体验包</div>
+      <div class="price">¥9.9</div>
+      <div class="calls">300 次</div>
+      <div class="desc">拉新入门</div>
+    </div>
+    <div class="plan" data-mode="package" data-tier="basic" onclick="selectPlan(this)">
+      <div class="name">普通包</div>
+      <div class="price">¥29</div>
+      <div class="calls">1000 次</div>
+      <div class="desc">主力套餐</div>
+    </div>
+    <div class="plan" data-mode="package" data-tier="pro" onclick="selectPlan(this)">
+      <div class="name">进阶包</div>
+      <div class="price">¥68</div>
+      <div class="calls">2500 次</div>
+      <div class="desc">高频使用</div>
+    </div>
+    <div class="plan" data-mode="package" data-tier="max" onclick="selectPlan(this)">
+      <div class="name">重度包</div>
+      <div class="price">¥128</div>
+      <div class="calls">5000 次</div>
+      <div class="desc">工作室级别</div>
+    </div>
+  </div>
+
+  <h3>📱 开发者按量充值</h3>
+  <div class="plans" id="paygoPlans">
+    <div class="plan" data-mode="paygo" data-tier="10" onclick="selectPlan(this)">
+      <div class="name">小额</div>
+      <div class="price">¥10</div>
+      <div class="calls">1.60x</div>
+      <div class="desc">按量</div>
+    </div>
+    <div class="plan" data-mode="paygo" data-tier="50" onclick="selectPlan(this)">
+      <div class="name">常规</div>
+      <div class="price">¥50</div>
+      <div class="calls">1.45x</div>
+      <div class="desc">按量</div>
+    </div>
+    <div class="plan" data-mode="paygo" data-tier="100" onclick="selectPlan(this)">
+      <div class="name">进阶</div>
+      <div class="price">¥100</div>
+      <div class="calls">1.30x</div>
+      <div class="desc">按量</div>
+    </div>
+    <div class="plan" data-mode="paygo" data-tier="300" onclick="selectPlan(this)">
+      <div class="name">大额</div>
+      <div class="price">¥300</div>
+      <div class="calls">1.15x</div>
+      <div class="desc">按量</div>
+    </div>
+  </div>
+
+  <!-- 收款码 -->
+  <div class="qr-section" id="qrSection">
+    <div class="qr-tabs">
+      <button class="qr-tab active" onclick="switchQR('wechat')">微信支付</button>
+      <button class="qr-tab" onclick="switchQR('alipay')">支付宝</button>
+    </div>
+    <div id="qrWechat">
+      <img src="{{wechat_qr}}" alt="微信收款码" onerror="this.parentElement.innerHTML='<p style=color:#999;padding:40px;>收款码未配置<br>请联系管理员获取</p>'">
+    </div>
+    <div id="qrAlipay" class="hidden">
+      <img src="{{alipay_qr}}" alt="支付宝收款码" onerror="this.parentElement.innerHTML='<p style=color:#999;padding:40px;>收款码未配置<br>请联系管理员获取</p>'">
+    </div>
+    <div class="qr-amount" id="qrAmount">请先选择套餐</div>
+    <div class="qr-hint">{{payment_remark}}</div>
+    <div class="qr-hint">客服QQ：{{admin_qq}}</div>
+  </div>
+
+  <!-- 付款凭证提交 -->
+  <div class="form-section">
+    <label>📋 付款交易参考号</label>
+    <input type="text" id="txnRef" placeholder="微信/支付宝账单里的商户单号后4位，或转账备注" maxlength="50">
+    <label>📝 备注（选填）</label>
+    <input type="text" id="txnNote" placeholder="你的付款昵称或金额，方便核对" maxlength="100">
+    <button class="btn-submit" id="submitBtn" disabled onclick="submitRecharge()">确认已付款，提交审核</button>
+  </div>
+
+  <div class="refund-note">{{refund_policy}}</div>
+  <div class="refund-note">{{compliance_text}}</div>
+
+  <!-- 最近充值记录 -->
+  <div id="recentOrders" style="margin-top:24px;"></div>
+
+</div>
+
+<script>
+let selectedMode = '', selectedTier = '';
+
+function selectPlan(el) {
+  document.querySelectorAll('.plan').forEach(p => p.classList.remove('selected'));
+  el.classList.add('selected');
+  selectedMode = el.dataset.mode;
+  selectedTier = el.dataset.tier;
+
+  const price = el.querySelector('.price').textContent.replace('¥','');
+  document.getElementById('qrAmount').textContent = '¥' + price;
+  document.getElementById('submitBtn').disabled = false;
+}
+
+function switchQR(type) {
+  document.querySelectorAll('.qr-tab').forEach(t => t.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('qrWechat').classList.toggle('hidden', type !== 'wechat');
+  document.getElementById('qrAlipay').classList.toggle('hidden', type !== 'alipay');
+}
+
+async function submitRecharge() {
+  const txnRef = document.getElementById('txnRef').value.trim();
+  if (!txnRef) {
+    alert('请填写交易参考号（微信/支付宝账单里的商户单号后4位）');
+    return;
+  }
+
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = '提交中...';
+
+  try {
+    const formData = new URLSearchParams();
+    formData.append('mode', selectedMode);
+    formData.append('tier', selectedTier);
+    formData.append('txn_ref', txnRef);
+    formData.append('note', document.getElementById('txnNote').value.trim());
+
+    const resp = await fetch('/user/recharge/manual', {
+      method: 'POST',
+      body: formData,
+      credentials: 'include'
+    });
+    const data = await resp.json();
+
+    if (data.ok) {
+      btn.textContent = '已提交，等待管理员审核';
+      btn.style.background = '#52c41a';
+      document.getElementById('qrSection').insertAdjacentHTML('afterend',
+        '<div class="alert alert-info">✅ 付款凭证已提交！管理员核对后到账，通常 30 分钟内完成。请留意控制台余额变化。</div>');
+      loadRecentOrders();
+    } else {
+      alert(data.error || '提交失败');
+      btn.disabled = false;
+      btn.textContent = '确认已付款，提交审核';
+    }
+  } catch(e) {
+    alert('网络错误，请重试');
+    btn.disabled = false;
+    btn.textContent = '确认已付款，提交审核';
+  }
+}
+
+async function loadRecentOrders() {
+  try {
+    const resp = await fetch('/user/recharge/history', { credentials: 'include' });
+    const data = await resp.json();
+    if (data.orders && data.orders.length > 0) {
+      let html = '<h3>📋 充值记录</h3>';
+      data.orders.forEach(o => {
+        const statusClass = o.status === 'approved' ? 'status-done' : 'status-pending';
+        html += `<div style="background:#fff;border-radius:8px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;">
+          <div><b>${o.detail}</b><br><span style="font-size:12px;color:#888;">${o.txn_ref || ''}</span></div>
+          <div><span class="status-badge ${statusClass}">${o.status === 'approved' ? '已到账' : '审核中'}</span></div>
+        </div>`;
+      });
+      document.getElementById('recentOrders').innerHTML = html;
+    }
+  } catch(e) {}
+}
+
+loadRecentOrders();
+</script>
+</body>
+</html>
