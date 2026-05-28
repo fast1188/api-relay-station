@@ -2,6 +2,29 @@
 """计费配置 — 次数资源包（主推） + 按量计费（开发者模式）"""
 
 # ══════════════════════════════════════════════════════════
+# 零、注册风控（批量注册防刷）
+# ══════════════════════════════════════════════════════════
+
+REGISTER_IP_HOURLY_LIMIT = 3      # 同一IP每小时最多注册数
+REGISTER_IP_DAILY_LIMIT = 5       # 同一IP每天最多注册数
+REGISTER_COOLDOWN_SECONDS = 30    # 同IP两次注册最小间隔
+ENABLE_EMAIL_VERIFY = True        # 开启邮箱验证才送次数
+ENABLE_INVITE_CODE = False        # 是否开启邀请码模式（二选一：邮箱验证 or 邀请码）
+INVITE_CODES = {}                 # {\"code\": {\"used\": False, \"created_by\": user_id}}
+SIGNUP_FREE_CALLS = 50            # 新用户赠送次数（需验证后才能激活）
+SIGNUP_BONUS_DESC = "注册需邮箱验证后激活 50 次免费调用"
+UNVERIFIED_GRACE_DAYS = 2         # 未验证账号保留天数
+
+# ══════════════════════════════════════════════════════════
+# 零-A、Key 泄露防护
+# ══════════════════════════════════════════════════════════
+
+KEY_ANOMALY_IP_COUNT = 5          # 同一Key短时间内从超过N个不同IP调用=异常
+KEY_ANOMALY_MINUTES = 60          # 异常检测窗口（分钟）
+KEY_ANOMALY_AUTO_FREEZE = True    # 异常时自动冻结Key并邮件通知
+KEY_LEAK_CHECK_INTERVAL = 300     # GitHub泄露扫描间隔（秒），接入GitHub Secret Scanning
+
+# ══════════════════════════════════════════════════════════
 # 一、次数资源包（主推）
 # ══════════════════════════════════════════════════════════
 
@@ -25,6 +48,10 @@ PACKAGE_MODELS = [
 SOFT_LIMIT = 8000          # ≤8000 tokens = 1次
 SOFT_LIMIT_TIER2 = 32000   # 8001-32000 tokens = 2次
 # >32000 tokens = 3次（或引导到按量模式）
+
+# 次数包模型单次 input token 硬上限
+PACKAGE_INPUT_TOKEN_MAX = 16000   # 超过此值拒绝，引导到按量模式
+PACKAGE_LONG_REJECT_MSG = "当前请求内容过长（超过16000 token），请切换到开发者按量模式使用长文本模型（kimi-k2 / deepseek-v4-pro 等）"
 
 def calc_call_cost(total_tokens: int) -> int:
     """根据 token 消耗计算扣除次数"""
@@ -75,8 +102,7 @@ UPSTREAM_COST = {
 # 三、注册福利
 # ══════════════════════════════════════════════════════════
 
-SIGNUP_FREE_CALLS = 50   # 新用户送 50 次
-SIGNUP_BONUS_DESC = "新用户赠送 50 次免费调用，覆盖所有对话模型"
+# SIGNUP_FREE_CALLS 在顶部已定义
 
 # ══════════════════════════════════════════════════════════
 # 四、风控限制
@@ -86,6 +112,7 @@ IP_DAILY_LIMIT = 2000     # 单 IP 日请求上限
 USER_DAILY_CALLS = 5000   # 单账号日消耗上限
 RPM_LIMIT = 60            # 每分钟请求数
 TPM_LIMIT = 500000        # 每分钟 token 数
+PACKAGE_INPUT_TOKEN_MAX = 16000   # 次数包模型单次 input token 上限
 
 # ══════════════════════════════════════════════════════════
 # 五、私域引流
