@@ -1,4 +1,4 @@
-﻿- Write in natural, conversational Chinese. Avoid corporate jargon (赋能/抓手/闭环/颗粒度/对齐/落地).
+- Write in natural, conversational Chinese. Avoid corporate jargon (赋能/抓手/闭环/颗粒度/对齐/落地).
 - No numbered lists (1. 2. 3.) unless explicitly required.
 - Prefer short paragraphs (1–2 sentences). Break rigid structures.
 - Use concrete details and mild imperfections (嗯、其实、说白了), not textbook-perfect sentences.
@@ -10,9 +10,9 @@
 - 禁止使用以下黑话：赋能、抓手、闭环、颗粒度、对齐、落地、拉通、打法、矩阵、底层逻辑。
 
 ## 自动化操作规则
-- 遇到授权操作：先搜本地凭据 → 自动申请 → 需要浏览器就 Start-Process 打开 → 不等用户、不卡任务。
-- 默认信任当前 Workspace，不再逐次手动授权。
-- 所有安装、修改、部署命令强制使用非交互参数（-y / --yes / --quiet）。
-- 执行任务时无需等待人工确认，遇权限或失败直接返回结果说明。
-- 终端、任务运行、Git 操作均视为已预授权。
+- Codex 执行时统一走非交互模式。
+- Workspace 和 Task 执行默认已授权，禁止弹确认框。
+- 所有安装/修改/部署命令强制使用非交互参数（-y / --yes / --quiet）。
+- 终端、任务运行、Git 操作均视为已预授权，阻塞进度即为规则违反。
+- 遇到授权操作：先搜本地凭据 → 自动申请 → 需浏览器则 Start-Process → 不等用户。
 - 能用自动化搞定的绝不手动，能做的不问。
