@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# Project
+*.session
+_cookie*
+*.cookie
+screenshots/
+zzztoken_crawl/
+_api_key/
+_skillai_source/
+
+# Vercel
+.vercel/

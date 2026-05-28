@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>仪表盘 - AI API Relay</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f5; }
+        .nav { background: white; border-bottom: 1px solid #e5e7eb; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+        .nav-logo { font-size: 18px; font-weight: 700; color: #1a73e8; }
+        .nav-user { font-size: 14px; color: #666; }
+        .nav-user a { color: #dc2626; text-decoration: none; margin-left: 12px; }
+        .nav-user a:hover { text-decoration: underline; }
+        .container { max-width: 720px; margin: 32px auto; padding: 0 16px; }
+        .card { background: white; border-radius: 12px; padding: 28px; margin-bottom: 20px; box-shadow: 0 1px 8px rgba(0,0,0,0.06); }
+        .card h2 { font-size: 16px; color: #333; margin-bottom: 16px; }
+        .stat-row { display: flex; gap: 16px; flex-wrap: wrap; }
+        .stat { flex: 1; min-width: 120px; padding: 16px; background: #f8fafc; border-radius: 10px; text-align: center; }
+        .stat-value { font-size: 24px; font-weight: 700; color: #1a73e8; }
+        .stat-label { font-size: 12px; color: #888; margin-top: 4px; }
+        .key-box { display: flex; align-items: center; gap: 10px; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px 14px; font-size: 13px; font-family: monospace; word-break: break-all; }
+        .key-box .copy-btn { flex-shrink: 0; padding: 6px 14px; background: #1a73e8; color: white; border: none; border-radius: 6px; font-size: 12px; cursor: pointer; }
+        .key-box .copy-btn:hover { background: #1557b0; }
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .info-item { padding: 10px 14px; background: #f8fafc; border-radius: 8px; }
+        .info-label { font-size: 12px; color: #888; }
+        .info-value { font-size: 14px; color: #333; font-weight: 500; margin-top: 2px; }
+        .endpoint { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 12px 16px; font-size: 13px; font-family: monospace; color: #166534; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="nav-logo">⚡ AI API Relay</div>
+        <div class="nav-user">
+            {{ user.email }}
+            <a href="/logout">退出</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h2>📊 用量概览</h2>
+            <div class="stat-row">
+                <div class="stat">
+                    <div class="stat-value">¥{{ "%.2f"|format(balance) }}</div>
+                    <div class="stat-label">账户余额</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">{{ today_tokens }}</div>
+                    <div class="stat-label">今日 Token 使用</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">{{ created_at }}</div>
+                    <div class="stat-label">注册日期</div>
+                </div>
+            </div>
+                <div class="card">
+            <h2>🎁 邀请好友，各得 ¥2</h2>
+            <div style="margin-bottom:12px;font-size:13px;color:#666;">
+                每邀请一位好友注册，你们各得 <strong>¥2</strong>！
+            </div>
+            <div class="key-box">
+                <span>{{ referral_link }}</span>
+                <button class="copy-btn" onclick="navigator.clipboard.writeText(`{{ referral_link }}`).then(()=>this.textContent='已复制').then(()=>setTimeout(()=>this.textContent='复制',2000))">复制</button>
+            </div>
+            <div class="stat-row" style="margin-top:14px;">
+                <div class="stat">
+                    <div class="stat-value">{{ referral_count }}</div>
+                    <div class="stat-label">已邀请好友</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">¥{{ "%.2f"|format(referral_earnings) }}</div>
+                    <div class="stat-label">邀请收益</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">{{ referral_code }}</div>
+                    <div class="stat-label">邀请码</div>
+                </div>
+            </div>
+        </div></div>
+
+        <div class="card">
+            <h2>🔑 我的 API Key</h2>
+            <div class="key-box">
+                <span>{{ api_key }}</span>
+                <button class="copy-btn" onclick="navigator.clipboard.writeText(`{{ api_key }}`).then(()=>this.textContent='已复制').then(()=>setTimeout(()=>this.textContent='复制',2000))">复制</button>
+            </div>
+            <div style="margin-top:12px;font-size:13px;color:#888;">
+                在任意 OpenAI 兼容客户端中使用此 Key
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🔌 接入信息</h2>
+            <div class="endpoint">Base URL: https://api.skillai.top/v1</div>
+            <div style="margin-top:12px;font-size:13px;color:#666;line-height:1.7;">
+                <strong>示例 (Python):</strong><br>
+                <code style="background:#f5f5f5;padding:2px 6px;border-radius:4px;font-size:12px;">
+                from openai import OpenAI<br>
+                client = OpenAI(api_key="sk-...", base_url="https://api.skillai.top/v1")<br>
+                response = client.chat.completions.create(model="minimax-abab6.5s", messages=[{"role":"user","content":"你好"}])
+                </code>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📋 信息</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">邮箱</div>
+                    <div class="info-value">{{ user.email }}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">用户 ID</div>
+                    <div class="info-value">#{{ user.id }}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">账户状态</div>
+                    <div class="info-value">{% if user.is_active %}✅ 正常{% else %}❌ 已停用{% endif %}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">计费模式</div>
+                    <div class="info-value">按量计费</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
