@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang=\"zh-CN\">
+<head>
+<meta charset=\"UTF-8\">
+<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
+<title>领取成功 - {{site_name}}</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:#f5f7fa; display:flex; justify-content:center; align-items:center; min-height:100vh; }
+  .card { background:#fff; border-radius:16px; padding:40px 36px; max-width:440px; width:90%; text-align:center; box-shadow:0 8px 30px rgba(0,0,0,0.08); }
+  .icon { font-size:56px; margin-bottom:16px; }
+  h1 { font-size:22px; color:#1a1a1a; margin-bottom:8px; }
+  .sub { font-size:14px; color:#666; margin-bottom:24px; }
+  .key-box { background:#f0f7ff; border:1px solid #b8d4fe; border-radius:10px; padding:14px 16px; margin-bottom:20px; word-break:break-all; }
+  .key-label { font-size:12px; color:#888; margin-bottom:4px; }
+  .key-value { font-size:14px; font-family: 'SF Mono', 'Fira Code', monospace; color:#1a56db; font-weight:600; }
+  .tips { background:#fffbe6; border:1px solid #ffe58f; border-radius:10px; padding:16px; text-align:left; margin-bottom:20px; }
+  .tips p { font-size:13px; color:#5c4e1f; line-height:1.7; margin-bottom:4px; }
+  .tips strong { color:#d48806; }
+  .btn-upgrade { display:inline-block; background:#1677ff; color:#fff; padding:12px 28px; border-radius:8px; text-decoration:none; font-size:15px; font-weight:600; transition:background .2s; }
+  .btn-upgrade:hover { background:#0958d9; }
+  .btn-secondary { display:inline-block; color:#1677ff; border:1px solid #1677ff; padding:10px 24px; border-radius:8px; text-decoration:none; font-size:14px; margin-top:12px; }
+  .footer-text { font-size:12px; color:#999; margin-top:20px; }
+</style>
+</head>
+<body>
+<div class=\"card\">
+  <div class=\"icon\">🎉</div>
+  <h1>领取成功！50 次额度已到账！</h1>
+  <p class=\"sub\">你的专属 API Key</p>
+
+  <div class=\"key-box\">
+    <div class=\"key-label\">🔑 API Key</div>
+    <div class=\"key-value\">{{api_key}}</div>
+  </div>
+
+  <div class=\"tips\">
+    <p>💡 <strong>小贴士：</strong></p>
+    <p>50 次大概能用一周。如果需要长期使用，推荐 <strong>¥29 = 1000 次</strong> 的畅享包，性价比更高 👇</p>
+  </div>
+
+  <a href=\"/dashboard\" class=\"btn-upgrade\">立即升级</a>
+  <br>
+  <a href=\"/user/dashboard\" class=\"btn-secondary\">进入控制台</a>
+
+  <p class=\"footer-text\">{{qq_group_text}}</p>
+</div>
+</body>
+</html>

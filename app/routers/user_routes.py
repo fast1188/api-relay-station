@@ -95,15 +95,21 @@ async def register(request: Request, email: str = Form(...), password: str = For
 
 
 # ── 邮箱验证接口 ──
-@router.get("/verify-email")
+@router.get("/verify-email", response_class=HTMLResponse)
 async def verify_email_route(token: str = ""):
     if not token:
-        return JSONResponse({"error": "缺少验证令牌"}, status_code=400)
+        return HTMLResponse("<h2>缺少验证令牌</h2>", status_code=400)
     with get_db() as db:
         ok = verify_email(db, token)
         if ok:
-            return JSONResponse({"ok": True, "message": f"邮箱验证成功，已赠送 {SIGNUP_FREE_CALLS} 次免费调用！"})
-        return JSONResponse({"error": "验证链接无效或已过期"}, status_code=400)
+            user = db.execute(
+                "SELECT * FROM users WHERE email_verify_token = ?", (token,)
+            ).fetchone()
+            return render("verify_success.html",
+                          api_key=user["api_key"] if user else "",
+                          site_name="SkillAI",
+                          qq_group_text=QQ_GROUP_TEXT)
+        return HTMLResponse("<h2>验证链接无效或已过期</h2><p>请重新登录后发送验证邮件。</p>", status_code=400)
 
 
 # ── 邀请码激活 ──
