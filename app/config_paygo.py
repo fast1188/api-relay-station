@@ -37,7 +37,7 @@ PACKAGES = {
 
 # 次数包适用模型（对话模型）
 PACKAGE_MODELS = [
-    "deepseek-v4-flash",
+    "sensenova-u1-fast",\n    "deepseek-chat",\n    "deepseek-v4-flash",
     "qwen-plus", "qwen-turbo",
     "hunyuan-turbo",
     "ernie-speed",
@@ -84,7 +84,7 @@ PAYGO_ONLY_MODELS = [
 
 # 上游官方成本（¥/百万token，blended 1:3 输入输出比）
 UPSTREAM_COST = {
-    "deepseek-v4-flash": 1.625,
+    "sensenova-u1-fast",\n    "deepseek-chat",\n    "sensenova-u1-fast": 1.0,\n    "deepseek-chat": 1.0,\n    "deepseek-v4-flash": 1.625,
     "deepseek-v4-pro":   6.5,
     "qwen-plus":         1.0,
     "qwen-max":          2.45,
@@ -130,3 +130,4 @@ REFERRAL_REWARD_CALLS = 100      # 邀请人奖励次数
 REFERRAL_REFEREE_BONUS = 50      # 被邀请人额外奖励（叠加在验证赠送之上）
 REFERRAL_CODE_LENGTH = 8         # 邀请码长度
 REFERRAL_LINK_BASE = "https://www.skillai.top/register?ref="  # 邀请链接前缀
+
